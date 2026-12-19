@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.pdf binary
+*.docx binary
+*.png binary
+*.csv text eol=lf
+*.bat text eol=crlf
+/docs/data.js linguist-generated
+/docs/general.js linguist-generated

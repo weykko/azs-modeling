@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+tmp/
+out/
+~$*
+.DS_Store
+Thumbs.db
+/ЛР5 Безнутров.docx

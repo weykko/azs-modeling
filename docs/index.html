@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Сеть АЗС — результаты моделирования</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="mode.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="general.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside>
+    <a class="brand" href="#overview"><img src="icon.svg" width="37" height="37" alt="">Сеть АЗС</a>
+    <nav aria-label="Разделы">
+      <a href="#overview" data-icon="overview">Обзор</a>
+      <a href="#stations" data-icon="pump">Станции</a>
+      <a href="#supplies" data-icon="truck">Поставки</a>
+      <a href="#compare" data-icon="compare">Сравнение</a>
+    </nav>
+    <div class="sidebar-info">
+      <h2>В сети</h2>
+      <dl>
+        <dt>АЗС</dt><dd>8</dd>
+        <dt>Мини-ААЗС</dt><dd>12</dd>
+        <dt>Колонок</dt><dd>56</dd>
+      </dl>
+    </div>
+    <button class="about" data-icon="info">О модели</button>
+  </aside>
+  <main>
+    <header>
+      <h1 id="title" tabindex="-1">Обзор сети</h1>
+      <div class="actions">
+        <label class="period" data-icon="calendar">
+          <select id="period" aria-label="Период"></select>
+        </label>
+        <button id="options" data-icon="adjust"><span>Параметры</span></button>
+        <button id="export" class="round" data-icon="download" aria-label="Скачать данные" title="Скачать данные"></button>
+        <button class="about round" data-icon="info" aria-label="О модели"></button>
+      </div>
+    </header>
+    <div class="context">
+      <div class="segmented" role="group" aria-label="Стратегия снабжения">
+        <button data-mode="critical">По уровню</button>
+        <button data-mode="periodic">По времени</button>
+      </div>
+      <span id="rule"></span>
+    </div>
+    <div id="content"></div>
+    <noscript>Чтобы посмотреть результаты, включите JavaScript в браузере.</noscript>
+  </main>
+  <dialog id="settings" aria-labelledby="configTitle">
+    <div class="top"><h2 id="configTitle">Параметры модели</h2>
+      <button data-close data-icon="close" class="round" aria-label="Закрыть"></button></div>
+    <form id="setup">
+      <label>Ёмкости резервуаров
+        <select name="capacity">
+          <option value="detailed">По маркам топлива</option>
+          <option value="general">42 и 24 тыс. л на марку</option>
+        </select>
+      </label>
+      <label>Критический уровень, %<input type="number" name="threshold" required min="1" max="100"></label>
+      <label>Интервал заказа, мин<input type="number" name="interval" required min="1" max="1440"></label>
+      <label>Доставка, мин<input type="number" name="delay" required min="0" max="1440"></label>
+      <label>Скорость, л/мин<input type="number" name="rate" required min="1" max="500"></label>
+      <label>Зерно генератора<input type="number" name="seed" required min="0" max="2147483647"></label>
+      <p id="help"></p>
+      <p id="status" role="status"></p>
+      <div class="top"><button type="button" id="defaults">Сбросить</button>
+        <button class="primary" type="submit">Рассчитать</button></div>
+    </form>
+  </dialog>
+  <dialog id="details" aria-labelledby="detailTitle">
+    <div class="top"><h2 id="detailTitle"></h2>
+      <button data-close data-icon="close" class="round" aria-label="Закрыть"></button></div>
+    <div id="body"></div>
+  </dialog>
+</body>
+</html>
