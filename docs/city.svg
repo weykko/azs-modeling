@@ -1,0 +1,1918 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 600" preserveAspectRatio="none" stroke-linecap="round" stroke-linejoin="round">
+<style>:root{--road:#fff;--roadline:#d4d8da;--plot:#edebe6;--built:#e2e1dc;--built2:#e7e5df;--shade:#d9d9d3;--park:#bde4b6;--lawn:#d0ebc3;--trees:#aad9a6;--river:#9fd7f8;--waterline:#8acadf;--field:#91c999;--path:#f4fae4;--artery:#fff4cf;--edge:#ebd7a6;--train:#babdc3;--white:#fff}@media (prefers-color-scheme:dark){:root{--road:#454e5c;--roadline:#23272e;--plot:#2b2e36;--built:#343941;--built2:#31363e;--shade:#383e45;--park:#25463e;--lawn:#283f38;--trees:#235247;--river:#19405f;--waterline:#163958;--field:#3b695a;--path:#456458;--artery:#747378;--edge:#343a44;--train:#515969;--white:#839491}}</style>
+<defs>
+<g id="block0">
+<path fill="var(--built)" stroke="var(--shade)" stroke-width="0.4" d="M6 6h41v6H14v12h14v6H6Z M33 17h14v13H33Z" />
+</g><g id="block1">
+<path fill="var(--built)" stroke="var(--shade)" stroke-width="0.4" d="M5 6h10v25H5z M26 5h21v6H26z M26 16h21v6H26z M26 26h21v5H26z" />
+</g><g id="block2">
+<path fill="var(--built)" stroke="var(--shade)" stroke-width="0.4" d="M6 6h41v25H6z M13 13v11h25V13Z" />
+<path fill="var(--lawn)" d="M14 14h23v9H14z" />
+</g><g id="block3">
+<path fill="var(--built2)" stroke="var(--shade)" stroke-width="0.4" d="M6 6h18v9H6z M29 6h18v9H29z M6 20h18v10H6z M29 20h18v10H29z" />
+</g><g id="block4">
+<path fill="var(--built2)" stroke="var(--shade)" stroke-width="0.4" d="M5 6h21v6H12v13h13v5H5z M31 6h16v24H31Z" />
+</g></defs>
+<path fill="var(--plot)" d="M0 0H930V600H0Z" />
+<clipPath id="clip0"><path d="M-50-50H980V660H-50Z"/></clipPath>
+<g clip-path="url(#clip0)"><g transform="translate(446 300) rotate(-14) scale(1)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block0" transform="translate(-576 161) scale(0.89 1.11)"/>
+<use href="#block3" transform="translate(-576 202) scale(0.89 1.30)"/>
+<use href="#block4" transform="translate(-529 -70) scale(1.21 1.08)"/>
+<path fill="var(--lawn)" d="M-527 -28h60v39h-60Z" />
+<use href="#block3" transform="translate(-529 13) scale(1.21 1.00)"/>
+<use href="#block3" transform="translate(-529 50) scale(1.21 0.92)"/>
+<use href="#block1" transform="translate(-529 84) scale(1.21 0.89)"/>
+<use href="#block3" transform="translate(-529 117) scale(1.21 1.19)"/>
+<use href="#block4" transform="translate(-529 161) scale(1.21 1.11)"/>
+<use href="#block1" transform="translate(-529 202) scale(1.21 1.30)"/>
+<use href="#block1" transform="translate(-465 -331) scale(1.17 1.19)"/>
+<use href="#block3" transform="translate(-465 -287) scale(1.17 1.16)"/>
+<use href="#block0" transform="translate(-465 -244) scale(1.17 1.30)"/>
+<use href="#block0" transform="translate(-465 -196) scale(1.17 1.22)"/>
+<use href="#block2" transform="translate(-465 -151) scale(1.17 1.24)"/>
+<use href="#block1" transform="translate(-465 -105) scale(1.17 0.95)"/>
+<use href="#block1" transform="translate(-465 -70) scale(1.17 1.08)"/>
+<use href="#block2" transform="translate(-465 -30) scale(1.17 1.16)"/>
+<path fill="var(--lawn)" d="M-463 15h58v33h-58Z" />
+<use href="#block0" transform="translate(-465 50) scale(1.17 0.92)"/>
+<use href="#block2" transform="translate(-465 84) scale(1.17 0.89)"/>
+<use href="#block0" transform="translate(-465 117) scale(1.17 1.19)"/>
+<use href="#block3" transform="translate(-465 161) scale(1.17 1.11)"/>
+<use href="#block4" transform="translate(-465 202) scale(1.17 1.30)"/>
+<use href="#block1" transform="translate(-403 -441) scale(0.92 0.86)"/>
+<use href="#block0" transform="translate(-403 -409) scale(0.92 1.16)"/>
+<use href="#block3" transform="translate(-403 -366) scale(0.92 0.95)"/>
+<use href="#block1" transform="translate(-403 -331) scale(0.92 1.19)"/>
+<use href="#block3" transform="translate(-403 -287) scale(0.92 1.16)"/>
+<path fill="var(--lawn)" d="M-401 -242h45v44h-45Z" />
+<use href="#block2" transform="translate(-403 -196) scale(0.92 1.22)"/>
+<use href="#block2" transform="translate(-403 -151) scale(0.92 1.24)"/>
+<use href="#block4" transform="translate(-403 -105) scale(0.92 0.95)"/>
+<use href="#block4" transform="translate(-403 -70) scale(0.92 1.08)"/>
+<use href="#block1" transform="translate(-403 -30) scale(0.92 1.16)"/>
+<use href="#block0" transform="translate(-403 13) scale(0.92 1.00)"/>
+<use href="#block0" transform="translate(-403 50) scale(0.92 0.92)"/>
+<use href="#block2" transform="translate(-403 84) scale(0.92 0.89)"/>
+<use href="#block0" transform="translate(-403 117) scale(0.92 1.19)"/>
+<use href="#block4" transform="translate(-403 161) scale(0.92 1.11)"/>
+<use href="#block0" transform="translate(-403 202) scale(0.92 1.30)"/>
+<use href="#block4" transform="translate(-354 -441) scale(1.00 0.86)"/>
+<use href="#block2" transform="translate(-354 -409) scale(1.00 1.16)"/>
+<use href="#block4" transform="translate(-354 -366) scale(1.00 0.95)"/>
+<use href="#block1" transform="translate(-354 -331) scale(1.00 1.19)"/>
+<use href="#block0" transform="translate(-354 -287) scale(1.00 1.16)"/>
+<use href="#block2" transform="translate(-354 -244) scale(1.00 1.30)"/>
+<use href="#block1" transform="translate(-354 -196) scale(1.00 1.22)"/>
+<use href="#block0" transform="translate(-354 -151) scale(1.00 1.24)"/>
+<use href="#block1" transform="translate(-354 -105) scale(1.00 0.95)"/>
+<use href="#block0" transform="translate(-354 -70) scale(1.00 1.08)"/>
+<path fill="var(--lawn)" d="M-352 -28h49v39h-49Z" />
+<use href="#block1" transform="translate(-354 13) scale(1.00 1.00)"/>
+<use href="#block4" transform="translate(-354 50) scale(1.00 0.92)"/>
+<use href="#block1" transform="translate(-354 84) scale(1.00 0.89)"/>
+<use href="#block0" transform="translate(-354 117) scale(1.00 1.19)"/>
+<use href="#block2" transform="translate(-354 161) scale(1.00 1.11)"/>
+<use href="#block4" transform="translate(-354 202) scale(1.00 1.30)"/>
+<use href="#block2" transform="translate(-354 250) scale(1.00 1.16)"/>
+<use href="#block4" transform="translate(-301 -441) scale(0.91 0.86)"/>
+<use href="#block3" transform="translate(-301 -409) scale(0.91 1.16)"/>
+<use href="#block0" transform="translate(-301 -366) scale(0.91 0.95)"/>
+<use href="#block3" transform="translate(-301 -331) scale(0.91 1.19)"/>
+<use href="#block1" transform="translate(-301 -287) scale(0.91 1.16)"/>
+<use href="#block0" transform="translate(-301 -244) scale(0.91 1.30)"/>
+<use href="#block1" transform="translate(-301 -196) scale(0.91 1.22)"/>
+<use href="#block1" transform="translate(-301 -151) scale(0.91 1.24)"/>
+<use href="#block0" transform="translate(-301 -105) scale(0.91 0.95)"/>
+<use href="#block1" transform="translate(-301 -70) scale(0.91 1.08)"/>
+<use href="#block3" transform="translate(-301 -30) scale(0.91 1.16)"/>
+<use href="#block3" transform="translate(-301 13) scale(0.91 1.00)"/>
+<use href="#block0" transform="translate(-301 50) scale(0.91 0.92)"/>
+<path fill="var(--lawn)" d="M-299 86h44v29h-44Z" />
+<use href="#block4" transform="translate(-301 117) scale(0.91 1.19)"/>
+<use href="#block1" transform="translate(-301 161) scale(0.91 1.11)"/>
+<use href="#block2" transform="translate(-301 202) scale(0.91 1.30)"/>
+<use href="#block0" transform="translate(-301 250) scale(0.91 1.16)"/>
+<use href="#block4" transform="translate(-253 -409) scale(1.08 1.16)"/>
+<use href="#block1" transform="translate(-253 -366) scale(1.08 0.95)"/>
+<use href="#block4" transform="translate(-253 -331) scale(1.08 1.19)"/>
+<use href="#block4" transform="translate(-253 -287) scale(1.08 1.16)"/>
+<use href="#block4" transform="translate(-253 -244) scale(1.08 1.30)"/>
+<use href="#block1" transform="translate(-253 -196) scale(1.08 1.22)"/>
+<use href="#block3" transform="translate(-253 -151) scale(1.08 1.24)"/>
+<use href="#block0" transform="translate(-253 -105) scale(1.08 0.95)"/>
+<use href="#block2" transform="translate(-253 -70) scale(1.08 1.08)"/>
+<use href="#block0" transform="translate(-253 -30) scale(1.08 1.16)"/>
+<use href="#block1" transform="translate(-253 13) scale(1.08 1.00)"/>
+<use href="#block3" transform="translate(-253 50) scale(1.08 0.92)"/>
+<use href="#block2" transform="translate(-253 84) scale(1.08 0.89)"/>
+<use href="#block3" transform="translate(-253 117) scale(1.08 1.19)"/>
+<use href="#block4" transform="translate(-253 161) scale(1.08 1.11)"/>
+<use href="#block4" transform="translate(-253 202) scale(1.08 1.30)"/>
+<use href="#block3" transform="translate(-253 250) scale(1.08 1.16)"/>
+<use href="#block4" transform="translate(-253 293) scale(1.08 0.89)"/>
+<use href="#block1" transform="translate(-196 -409) scale(1.21 1.16)"/>
+<use href="#block1" transform="translate(-196 -366) scale(1.21 0.95)"/>
+<use href="#block0" transform="translate(-196 -331) scale(1.21 1.19)"/>
+<use href="#block0" transform="translate(-196 -287) scale(1.21 1.16)"/>
+<path fill="var(--lawn)" d="M-194 -242h60v44h-60Z" />
+<use href="#block2" transform="translate(-196 -196) scale(1.21 1.22)"/>
+<use href="#block0" transform="translate(-196 -151) scale(1.21 1.24)"/>
+<use href="#block3" transform="translate(-196 -105) scale(1.21 0.95)"/>
+<use href="#block4" transform="translate(-196 -70) scale(1.21 1.08)"/>
+<use href="#block0" transform="translate(-196 -30) scale(1.21 1.16)"/>
+<use href="#block1" transform="translate(-196 13) scale(1.21 1.00)"/>
+<use href="#block3" transform="translate(-196 50) scale(1.21 0.92)"/>
+<use href="#block2" transform="translate(-196 84) scale(1.21 0.89)"/>
+<use href="#block2" transform="translate(-196 117) scale(1.21 1.19)"/>
+<use href="#block0" transform="translate(-196 161) scale(1.21 1.11)"/>
+<use href="#block2" transform="translate(-196 202) scale(1.21 1.30)"/>
+<use href="#block2" transform="translate(-196 250) scale(1.21 1.16)"/>
+<use href="#block3" transform="translate(-196 293) scale(1.21 0.89)"/>
+<use href="#block4" transform="translate(-132 -409) scale(0.92 1.16)"/>
+<use href="#block1" transform="translate(-132 -366) scale(0.92 0.95)"/>
+<use href="#block3" transform="translate(-132 -331) scale(0.92 1.19)"/>
+<use href="#block4" transform="translate(-132 -287) scale(0.92 1.16)"/>
+<use href="#block1" transform="translate(-132 -244) scale(0.92 1.30)"/>
+<use href="#block4" transform="translate(-132 -196) scale(0.92 1.22)"/>
+<use href="#block0" transform="translate(-132 -151) scale(0.92 1.24)"/>
+<use href="#block1" transform="translate(-132 -105) scale(0.92 0.95)"/>
+<use href="#block1" transform="translate(-132 -70) scale(0.92 1.08)"/>
+<use href="#block2" transform="translate(-132 -30) scale(0.92 1.16)"/>
+<use href="#block0" transform="translate(-132 13) scale(0.92 1.00)"/>
+<use href="#block4" transform="translate(-132 50) scale(0.92 0.92)"/>
+<use href="#block1" transform="translate(-132 84) scale(0.92 0.89)"/>
+<use href="#block3" transform="translate(-132 117) scale(0.92 1.19)"/>
+<use href="#block0" transform="translate(-132 161) scale(0.92 1.11)"/>
+<use href="#block0" transform="translate(-132 202) scale(0.92 1.30)"/>
+<use href="#block1" transform="translate(-132 250) scale(0.92 1.16)"/>
+<use href="#block1" transform="translate(-132 293) scale(0.92 0.89)"/>
+<use href="#block2" transform="translate(-83 -366) scale(0.89 0.95)"/>
+<use href="#block3" transform="translate(-83 -331) scale(0.89 1.19)"/>
+<path fill="var(--lawn)" d="M-81 -285h43v39h-43Z" />
+<use href="#block2" transform="translate(-83 -244) scale(0.89 1.30)"/>
+<use href="#block1" transform="translate(-83 -196) scale(0.89 1.22)"/>
+<use href="#block3" transform="translate(-83 -151) scale(0.89 1.24)"/>
+<use href="#block2" transform="translate(-83 -105) scale(0.89 0.95)"/>
+<use href="#block1" transform="translate(-83 -70) scale(0.89 1.08)"/>
+<use href="#block3" transform="translate(-83 -30) scale(0.89 1.16)"/>
+<use href="#block2" transform="translate(-83 13) scale(0.89 1.00)"/>
+<use href="#block3" transform="translate(-83 50) scale(0.89 0.92)"/>
+<use href="#block0" transform="translate(-83 84) scale(0.89 0.89)"/>
+<use href="#block2" transform="translate(-83 117) scale(0.89 1.19)"/>
+<use href="#block2" transform="translate(-83 161) scale(0.89 1.11)"/>
+<use href="#block4" transform="translate(-83 202) scale(0.89 1.30)"/>
+<use href="#block3" transform="translate(-83 250) scale(0.89 1.16)"/>
+<use href="#block1" transform="translate(-83 293) scale(0.89 0.89)"/>
+<use href="#block0" transform="translate(-83 326) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(-36 -366) scale(0.94 0.95)"/>
+<use href="#block1" transform="translate(-36 -331) scale(0.94 1.19)"/>
+<use href="#block0" transform="translate(-36 -287) scale(0.94 1.16)"/>
+<use href="#block0" transform="translate(-36 -244) scale(0.94 1.30)"/>
+<use href="#block2" transform="translate(-36 -196) scale(0.94 1.22)"/>
+<use href="#block2" transform="translate(-36 -151) scale(0.94 1.24)"/>
+<use href="#block0" transform="translate(-36 -105) scale(0.94 0.95)"/>
+<use href="#block0" transform="translate(-36 -70) scale(0.94 1.08)"/>
+<use href="#block3" transform="translate(-36 -30) scale(0.94 1.16)"/>
+<use href="#block4" transform="translate(-36 13) scale(0.94 1.00)"/>
+<use href="#block0" transform="translate(-36 50) scale(0.94 0.92)"/>
+<use href="#block1" transform="translate(-36 84) scale(0.94 0.89)"/>
+<use href="#block1" transform="translate(-36 117) scale(0.94 1.19)"/>
+<use href="#block0" transform="translate(-36 161) scale(0.94 1.11)"/>
+<use href="#block1" transform="translate(-36 202) scale(0.94 1.30)"/>
+<use href="#block4" transform="translate(-36 250) scale(0.94 1.16)"/>
+<use href="#block3" transform="translate(-36 293) scale(0.94 0.89)"/>
+<use href="#block2" transform="translate(-36 326) scale(0.94 0.95)"/>
+<use href="#block4" transform="translate(14 -366) scale(1.11 0.95)"/>
+<path fill="var(--lawn)" d="M16 -329h55v40h-55Z" />
+<use href="#block2" transform="translate(14 -287) scale(1.11 1.16)"/>
+<use href="#block1" transform="translate(14 -244) scale(1.11 1.30)"/>
+<use href="#block0" transform="translate(14 -196) scale(1.11 1.22)"/>
+<use href="#block3" transform="translate(14 -151) scale(1.11 1.24)"/>
+<use href="#block0" transform="translate(14 -105) scale(1.11 0.95)"/>
+<use href="#block3" transform="translate(14 -70) scale(1.11 1.08)"/>
+<use href="#block1" transform="translate(14 -30) scale(1.11 1.16)"/>
+<use href="#block2" transform="translate(14 13) scale(1.11 1.00)"/>
+<use href="#block0" transform="translate(14 50) scale(1.11 0.92)"/>
+<use href="#block3" transform="translate(14 84) scale(1.11 0.89)"/>
+<use href="#block3" transform="translate(14 117) scale(1.11 1.19)"/>
+<use href="#block4" transform="translate(14 161) scale(1.11 1.11)"/>
+<use href="#block0" transform="translate(14 202) scale(1.11 1.30)"/>
+<use href="#block0" transform="translate(14 250) scale(1.11 1.16)"/>
+<use href="#block0" transform="translate(14 293) scale(1.11 0.89)"/>
+<use href="#block0" transform="translate(14 326) scale(1.11 0.95)"/>
+<use href="#block0" transform="translate(73 -331) scale(1.00 1.19)"/>
+<use href="#block2" transform="translate(73 -287) scale(1.00 1.16)"/>
+<use href="#block2" transform="translate(73 -244) scale(1.00 1.30)"/>
+<use href="#block2" transform="translate(73 -196) scale(1.00 1.22)"/>
+<use href="#block1" transform="translate(73 -151) scale(1.00 1.24)"/>
+<use href="#block4" transform="translate(73 -105) scale(1.00 0.95)"/>
+<use href="#block2" transform="translate(73 -70) scale(1.00 1.08)"/>
+<use href="#block1" transform="translate(73 -30) scale(1.00 1.16)"/>
+<use href="#block4" transform="translate(73 13) scale(1.00 1.00)"/>
+<use href="#block0" transform="translate(73 50) scale(1.00 0.92)"/>
+<use href="#block1" transform="translate(73 84) scale(1.00 0.89)"/>
+<use href="#block2" transform="translate(73 117) scale(1.00 1.19)"/>
+<use href="#block3" transform="translate(73 161) scale(1.00 1.11)"/>
+<use href="#block4" transform="translate(73 202) scale(1.00 1.30)"/>
+<use href="#block1" transform="translate(73 250) scale(1.00 1.16)"/>
+<use href="#block0" transform="translate(73 293) scale(1.00 0.89)"/>
+<use href="#block0" transform="translate(73 326) scale(1.00 0.95)"/>
+<use href="#block1" transform="translate(73 361) scale(1.00 1.30)"/>
+<use href="#block0" transform="translate(126 -331) scale(1.23 1.19)"/>
+<use href="#block2" transform="translate(126 -287) scale(1.23 1.16)"/>
+<use href="#block2" transform="translate(126 -244) scale(1.23 1.30)"/>
+<use href="#block4" transform="translate(126 -196) scale(1.23 1.22)"/>
+<use href="#block4" transform="translate(126 -151) scale(1.23 1.24)"/>
+<use href="#block2" transform="translate(126 -105) scale(1.23 0.95)"/>
+<path fill="var(--lawn)" d="M128 -68h61v36h-61Z" />
+<use href="#block0" transform="translate(126 -30) scale(1.23 1.16)"/>
+<use href="#block3" transform="translate(126 13) scale(1.23 1.00)"/>
+<use href="#block1" transform="translate(126 50) scale(1.23 0.92)"/>
+<use href="#block4" transform="translate(126 84) scale(1.23 0.89)"/>
+<use href="#block2" transform="translate(126 117) scale(1.23 1.19)"/>
+<use href="#block3" transform="translate(126 161) scale(1.23 1.11)"/>
+<use href="#block0" transform="translate(126 202) scale(1.23 1.30)"/>
+<use href="#block0" transform="translate(126 250) scale(1.23 1.16)"/>
+<use href="#block3" transform="translate(126 293) scale(1.23 0.89)"/>
+<use href="#block0" transform="translate(126 326) scale(1.23 0.95)"/>
+<use href="#block3" transform="translate(126 361) scale(1.23 1.30)"/>
+<use href="#block2" transform="translate(191 -331) scale(0.96 1.19)"/>
+<use href="#block0" transform="translate(191 -287) scale(0.96 1.16)"/>
+<use href="#block2" transform="translate(191 -244) scale(0.96 1.30)"/>
+<use href="#block0" transform="translate(191 -196) scale(0.96 1.22)"/>
+<use href="#block2" transform="translate(191 -151) scale(0.96 1.24)"/>
+<use href="#block0" transform="translate(191 -105) scale(0.96 0.95)"/>
+<use href="#block4" transform="translate(191 -70) scale(0.96 1.08)"/>
+<use href="#block4" transform="translate(191 -30) scale(0.96 1.16)"/>
+<use href="#block2" transform="translate(191 13) scale(0.96 1.00)"/>
+<path fill="var(--lawn)" d="M193 52h47v30h-47Z" />
+<use href="#block0" transform="translate(191 84) scale(0.96 0.89)"/>
+<use href="#block1" transform="translate(191 117) scale(0.96 1.19)"/>
+<use href="#block3" transform="translate(191 161) scale(0.96 1.11)"/>
+<use href="#block4" transform="translate(191 202) scale(0.96 1.30)"/>
+<use href="#block0" transform="translate(191 250) scale(0.96 1.16)"/>
+<use href="#block2" transform="translate(191 293) scale(0.96 0.89)"/>
+<use href="#block4" transform="translate(191 326) scale(0.96 0.95)"/>
+<use href="#block0" transform="translate(191 361) scale(0.96 1.30)"/>
+<use href="#block0" transform="translate(242 -287) scale(1.11 1.16)"/>
+<use href="#block2" transform="translate(242 -244) scale(1.11 1.30)"/>
+<use href="#block1" transform="translate(242 -196) scale(1.11 1.22)"/>
+<use href="#block4" transform="translate(242 -151) scale(1.11 1.24)"/>
+<use href="#block2" transform="translate(242 -105) scale(1.11 0.95)"/>
+<use href="#block1" transform="translate(242 -70) scale(1.11 1.08)"/>
+<use href="#block3" transform="translate(242 -30) scale(1.11 1.16)"/>
+<use href="#block0" transform="translate(242 13) scale(1.11 1.00)"/>
+<use href="#block3" transform="translate(242 50) scale(1.11 0.92)"/>
+<use href="#block4" transform="translate(242 84) scale(1.11 0.89)"/>
+<use href="#block3" transform="translate(242 117) scale(1.11 1.19)"/>
+<use href="#block0" transform="translate(242 161) scale(1.11 1.11)"/>
+<use href="#block0" transform="translate(242 202) scale(1.11 1.30)"/>
+<use href="#block3" transform="translate(242 250) scale(1.11 1.16)"/>
+<use href="#block1" transform="translate(242 293) scale(1.11 0.89)"/>
+<use href="#block3" transform="translate(242 326) scale(1.11 0.95)"/>
+<use href="#block3" transform="translate(242 361) scale(1.11 1.30)"/>
+<use href="#block0" transform="translate(242 409) scale(1.11 1.11)"/>
+<use href="#block0" transform="translate(301 -287) scale(1.15 1.16)"/>
+<use href="#block0" transform="translate(301 -244) scale(1.15 1.30)"/>
+<use href="#block0" transform="translate(301 -196) scale(1.15 1.22)"/>
+<use href="#block2" transform="translate(301 -151) scale(1.15 1.24)"/>
+<use href="#block0" transform="translate(301 -105) scale(1.15 0.95)"/>
+<use href="#block4" transform="translate(301 -70) scale(1.15 1.08)"/>
+<use href="#block4" transform="translate(301 -30) scale(1.15 1.16)"/>
+<use href="#block0" transform="translate(301 13) scale(1.15 1.00)"/>
+<use href="#block0" transform="translate(301 50) scale(1.15 0.92)"/>
+<use href="#block0" transform="translate(301 84) scale(1.15 0.89)"/>
+<use href="#block4" transform="translate(301 117) scale(1.15 1.19)"/>
+<use href="#block2" transform="translate(301 161) scale(1.15 1.11)"/>
+<use href="#block3" transform="translate(301 202) scale(1.15 1.30)"/>
+<use href="#block2" transform="translate(301 250) scale(1.15 1.16)"/>
+<use href="#block4" transform="translate(301 293) scale(1.15 0.89)"/>
+<use href="#block3" transform="translate(301 326) scale(1.15 0.95)"/>
+<use href="#block2" transform="translate(301 361) scale(1.15 1.30)"/>
+<use href="#block0" transform="translate(301 409) scale(1.15 1.11)"/>
+<use href="#block2" transform="translate(362 -287) scale(1.08 1.16)"/>
+<use href="#block0" transform="translate(362 -244) scale(1.08 1.30)"/>
+<use href="#block2" transform="translate(362 -196) scale(1.08 1.22)"/>
+<use href="#block3" transform="translate(362 -151) scale(1.08 1.24)"/>
+<use href="#block0" transform="translate(362 -105) scale(1.08 0.95)"/>
+<use href="#block1" transform="translate(362 -70) scale(1.08 1.08)"/>
+<use href="#block0" transform="translate(362 -30) scale(1.08 1.16)"/>
+<use href="#block2" transform="translate(362 13) scale(1.08 1.00)"/>
+<use href="#block2" transform="translate(362 50) scale(1.08 0.92)"/>
+<use href="#block0" transform="translate(362 84) scale(1.08 0.89)"/>
+<use href="#block1" transform="translate(362 117) scale(1.08 1.19)"/>
+<use href="#block1" transform="translate(362 161) scale(1.08 1.11)"/>
+<use href="#block1" transform="translate(362 202) scale(1.08 1.30)"/>
+<use href="#block4" transform="translate(362 250) scale(1.08 1.16)"/>
+<use href="#block1" transform="translate(362 293) scale(1.08 0.89)"/>
+<use href="#block0" transform="translate(362 326) scale(1.08 0.95)"/>
+<use href="#block0" transform="translate(362 361) scale(1.08 1.30)"/>
+<use href="#block2" transform="translate(362 409) scale(1.08 1.11)"/>
+<use href="#block1" transform="translate(419 -244) scale(1.25 1.30)"/>
+<use href="#block3" transform="translate(419 -196) scale(1.25 1.22)"/>
+<use href="#block0" transform="translate(419 -151) scale(1.25 1.24)"/>
+<use href="#block4" transform="translate(419 -105) scale(1.25 0.95)"/>
+<use href="#block1" transform="translate(419 -70) scale(1.25 1.08)"/>
+<use href="#block1" transform="translate(419 -30) scale(1.25 1.16)"/>
+<use href="#block0" transform="translate(419 13) scale(1.25 1.00)"/>
+<use href="#block0" transform="translate(419 50) scale(1.25 0.92)"/>
+<use href="#block3" transform="translate(419 84) scale(1.25 0.89)"/>
+<use href="#block4" transform="translate(419 117) scale(1.25 1.19)"/>
+<use href="#block4" transform="translate(419 161) scale(1.25 1.11)"/>
+<use href="#block1" transform="translate(419 202) scale(1.25 1.30)"/>
+<use href="#block0" transform="translate(419 250) scale(1.25 1.16)"/>
+<use href="#block0" transform="translate(419 293) scale(1.25 0.89)"/>
+<use href="#block1" transform="translate(419 326) scale(1.25 0.95)"/>
+<use href="#block4" transform="translate(419 361) scale(1.25 1.30)"/>
+<use href="#block2" transform="translate(485 -244) scale(0.89 1.30)"/>
+<use href="#block4" transform="translate(485 -196) scale(0.89 1.22)"/>
+<use href="#block3" transform="translate(485 -151) scale(0.89 1.24)"/>
+<use href="#block2" transform="translate(485 -105) scale(0.89 0.95)"/>
+<use href="#block0" transform="translate(485 -70) scale(0.89 1.08)"/>
+<use href="#block3" transform="translate(485 -30) scale(0.89 1.16)"/>
+<use href="#block4" transform="translate(485 13) scale(0.89 1.00)"/>
+<use href="#block3" transform="translate(485 50) scale(0.89 0.92)"/>
+<use href="#block2" transform="translate(485 84) scale(0.89 0.89)"/>
+<path fill="var(--lawn)" d="M487 119h43v40h-43Z" />
+<use href="#block1" transform="translate(485 161) scale(0.89 1.11)"/>
+<use href="#block0" transform="translate(532 -244) scale(0.96 1.30)"/>
+<use href="#block4" transform="translate(532 -196) scale(0.96 1.22)"/>
+<path fill="var(--lawn)" d="M534 -149h47v42h-47Z" />
+<use href="#block0" transform="translate(532 -105) scale(0.96 0.95)"/>
+<use href="#block0" transform="translate(532 -70) scale(0.96 1.08)"/>
+<path fill="var(--lawn)" d="M534 -28h47v39h-47Z" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-627 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-576 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-529 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-465 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-403 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-354 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-301 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-253 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-196 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-132 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-83 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-36 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M14 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M73 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M126 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M191 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M242 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M301 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M362 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M419 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M485 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M532 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M583 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M637 -482v964" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 -482h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -441h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -409h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -366h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 -331h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -287h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -244h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -196h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 -151h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -105h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -70h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 -30h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 13h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 50h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 84h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 117h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 161h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 202h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 250h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 293h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-687 326h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 361h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 409h1374" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-687 450h1374" />
+</g></g>
+<clipPath id="clip1"><path d="M-50 344 Q71 288 129 247 T245 116 L356 -50H-50Z"/></clipPath>
+<g clip-path="url(#clip1)"><g transform="translate(122 120) rotate(27) scale(1.05)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block3" transform="translate(-192 -116) scale(1.25 1.22)"/>
+<use href="#block2" transform="translate(-192 -71) scale(1.25 1.03)"/>
+<use href="#block1" transform="translate(-192 -33) scale(1.25 0.86)"/>
+<use href="#block1" transform="translate(-192 -1) scale(1.25 1.22)"/>
+<use href="#block0" transform="translate(-126 -157) scale(1.21 1.11)"/>
+<use href="#block2" transform="translate(-126 -116) scale(1.21 1.22)"/>
+<use href="#block4" transform="translate(-126 -71) scale(1.21 1.03)"/>
+<use href="#block2" transform="translate(-126 -33) scale(1.21 0.86)"/>
+<use href="#block0" transform="translate(-126 -1) scale(1.21 1.22)"/>
+<use href="#block4" transform="translate(-126 44) scale(1.21 0.92)"/>
+<use href="#block4" transform="translate(-126 78) scale(1.21 0.95)"/>
+<use href="#block3" transform="translate(-126 113) scale(1.21 1.24)"/>
+<use href="#block3" transform="translate(-126 159) scale(1.21 0.89)"/>
+<use href="#block3" transform="translate(-62 -157) scale(1.23 1.11)"/>
+<use href="#block3" transform="translate(-62 -116) scale(1.23 1.22)"/>
+<use href="#block0" transform="translate(-62 -71) scale(1.23 1.03)"/>
+<use href="#block2" transform="translate(-62 -33) scale(1.23 0.86)"/>
+<use href="#block4" transform="translate(-62 -1) scale(1.23 1.22)"/>
+<use href="#block4" transform="translate(-62 44) scale(1.23 0.92)"/>
+<use href="#block4" transform="translate(-62 78) scale(1.23 0.95)"/>
+<use href="#block1" transform="translate(-62 113) scale(1.23 1.24)"/>
+<use href="#block2" transform="translate(-62 159) scale(1.23 0.89)"/>
+<use href="#block0" transform="translate(-62 192) scale(1.23 1.19)"/>
+<use href="#block1" transform="translate(-62 236) scale(1.23 1.00)"/>
+<use href="#block2" transform="translate(3 -198) scale(1.19 1.11)"/>
+<use href="#block1" transform="translate(3 -157) scale(1.19 1.11)"/>
+<use href="#block1" transform="translate(3 -116) scale(1.19 1.22)"/>
+<path fill="var(--lawn)" d="M5 -69h59v34h-59Z" />
+<use href="#block3" transform="translate(3 -33) scale(1.19 0.86)"/>
+<use href="#block1" transform="translate(3 -1) scale(1.19 1.22)"/>
+<use href="#block4" transform="translate(3 44) scale(1.19 0.92)"/>
+<path fill="var(--lawn)" d="M5 80h59v31h-59Z" />
+<use href="#block2" transform="translate(3 113) scale(1.19 1.24)"/>
+<use href="#block3" transform="translate(3 159) scale(1.19 0.89)"/>
+<use href="#block1" transform="translate(3 192) scale(1.19 1.19)"/>
+<use href="#block0" transform="translate(3 236) scale(1.19 1.00)"/>
+<use href="#block4" transform="translate(66 -230) scale(0.98 0.86)"/>
+<use href="#block0" transform="translate(66 -198) scale(0.98 1.11)"/>
+<use href="#block0" transform="translate(66 -157) scale(0.98 1.11)"/>
+<use href="#block4" transform="translate(66 -116) scale(0.98 1.22)"/>
+<use href="#block1" transform="translate(66 -71) scale(0.98 1.03)"/>
+<use href="#block2" transform="translate(66 -33) scale(0.98 0.86)"/>
+<use href="#block2" transform="translate(66 -1) scale(0.98 1.22)"/>
+<use href="#block1" transform="translate(66 44) scale(0.98 0.92)"/>
+<use href="#block2" transform="translate(66 78) scale(0.98 0.95)"/>
+<path fill="var(--lawn)" d="M68 115h48v42h-48Z" />
+<use href="#block3" transform="translate(66 159) scale(0.98 0.89)"/>
+<use href="#block4" transform="translate(66 192) scale(0.98 1.19)"/>
+<use href="#block1" transform="translate(66 236) scale(0.98 1.00)"/>
+<use href="#block3" transform="translate(118 -273) scale(1.19 1.16)"/>
+<use href="#block0" transform="translate(118 -230) scale(1.19 0.86)"/>
+<use href="#block0" transform="translate(118 -198) scale(1.19 1.11)"/>
+<use href="#block4" transform="translate(118 -157) scale(1.19 1.11)"/>
+<use href="#block1" transform="translate(118 -116) scale(1.19 1.22)"/>
+<use href="#block4" transform="translate(118 -71) scale(1.19 1.03)"/>
+<use href="#block4" transform="translate(118 -33) scale(1.19 0.86)"/>
+<use href="#block1" transform="translate(118 -1) scale(1.19 1.22)"/>
+<use href="#block4" transform="translate(118 44) scale(1.19 0.92)"/>
+<use href="#block2" transform="translate(118 78) scale(1.19 0.95)"/>
+<use href="#block1" transform="translate(118 113) scale(1.19 1.24)"/>
+<path fill="var(--lawn)" d="M120 161h59v29h-59Z" />
+<use href="#block2" transform="translate(118 192) scale(1.19 1.19)"/>
+<use href="#block1" transform="translate(118 236) scale(1.19 1.00)"/>
+<use href="#block1" transform="translate(181 -273) scale(1.17 1.16)"/>
+<use href="#block0" transform="translate(181 -230) scale(1.17 0.86)"/>
+<use href="#block2" transform="translate(181 -198) scale(1.17 1.11)"/>
+<use href="#block1" transform="translate(181 -157) scale(1.17 1.11)"/>
+<use href="#block0" transform="translate(181 -116) scale(1.17 1.22)"/>
+<use href="#block4" transform="translate(181 -71) scale(1.17 1.03)"/>
+<use href="#block1" transform="translate(181 -33) scale(1.17 0.86)"/>
+<use href="#block1" transform="translate(181 -1) scale(1.17 1.22)"/>
+<use href="#block0" transform="translate(181 44) scale(1.17 0.92)"/>
+<use href="#block3" transform="translate(181 78) scale(1.17 0.95)"/>
+<use href="#block3" transform="translate(181 113) scale(1.17 1.24)"/>
+<use href="#block4" transform="translate(181 159) scale(1.17 0.89)"/>
+<use href="#block0" transform="translate(181 192) scale(1.17 1.19)"/>
+<use href="#block1" transform="translate(181 236) scale(1.17 1.00)"/>
+<use href="#block2" transform="translate(243 -273) scale(1.08 1.16)"/>
+<use href="#block0" transform="translate(243 -230) scale(1.08 0.86)"/>
+<use href="#block3" transform="translate(243 -198) scale(1.08 1.11)"/>
+<use href="#block1" transform="translate(243 -157) scale(1.08 1.11)"/>
+<use href="#block0" transform="translate(243 -116) scale(1.08 1.22)"/>
+<use href="#block3" transform="translate(243 -71) scale(1.08 1.03)"/>
+<use href="#block0" transform="translate(243 -33) scale(1.08 0.86)"/>
+<use href="#block0" transform="translate(243 -1) scale(1.08 1.22)"/>
+<use href="#block3" transform="translate(243 44) scale(1.08 0.92)"/>
+<use href="#block2" transform="translate(243 78) scale(1.08 0.95)"/>
+<path fill="var(--lawn)" d="M245 115h53v42h-53Z" />
+<use href="#block0" transform="translate(243 159) scale(1.08 0.89)"/>
+<use href="#block3" transform="translate(243 192) scale(1.08 1.19)"/>
+<use href="#block2" transform="translate(243 236) scale(1.08 1.00)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-300 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-248 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-192 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-126 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-62 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M3 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M66 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M118 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M181 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M243 -273v546" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-300 -273h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 -230h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 -198h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 -157h600" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-300 -116h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 -71h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 -33h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 -1h600" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-300 44h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 78h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 113h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 159h600" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-300 192h600" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-300 236h600" />
+</g></g>
+<clipPath id="clip2"><path d="M456 -50 L513 72 Q534 116 601 140 L790 193 Q826 203 859 254 L980 436V-50Z"/></clipPath>
+<g clip-path="url(#clip2)"><g transform="translate(720 99) rotate(-24) scale(1)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block4" transform="translate(-422 -289) scale(0.89 0.97)"/>
+<use href="#block2" transform="translate(-422 -253) scale(0.89 1.27)"/>
+<use href="#block4" transform="translate(-422 -206) scale(0.89 1.27)"/>
+<use href="#block4" transform="translate(-422 -159) scale(0.89 1.00)"/>
+<use href="#block2" transform="translate(-422 -122) scale(0.89 1.00)"/>
+<use href="#block1" transform="translate(-422 -85) scale(0.89 0.92)"/>
+<use href="#block2" transform="translate(-422 -51) scale(0.89 1.14)"/>
+<use href="#block4" transform="translate(-422 -9) scale(0.89 1.22)"/>
+<use href="#block1" transform="translate(-422 36) scale(0.89 1.22)"/>
+<use href="#block2" transform="translate(-422 81) scale(0.89 1.24)"/>
+<use href="#block4" transform="translate(-422 127) scale(0.89 1.19)"/>
+<use href="#block2" transform="translate(-422 171) scale(0.89 1.22)"/>
+<use href="#block0" transform="translate(-422 216) scale(0.89 1.05)"/>
+<use href="#block1" transform="translate(-422 255) scale(0.89 0.95)"/>
+<use href="#block3" transform="translate(-375 -289) scale(1.25 0.97)"/>
+<use href="#block1" transform="translate(-375 -253) scale(1.25 1.27)"/>
+<use href="#block4" transform="translate(-375 -206) scale(1.25 1.27)"/>
+<use href="#block3" transform="translate(-375 -159) scale(1.25 1.00)"/>
+<use href="#block0" transform="translate(-375 -122) scale(1.25 1.00)"/>
+<use href="#block1" transform="translate(-375 -85) scale(1.25 0.92)"/>
+<use href="#block2" transform="translate(-375 -51) scale(1.25 1.14)"/>
+<use href="#block0" transform="translate(-375 -9) scale(1.25 1.22)"/>
+<use href="#block4" transform="translate(-375 36) scale(1.25 1.22)"/>
+<use href="#block1" transform="translate(-375 81) scale(1.25 1.24)"/>
+<use href="#block3" transform="translate(-375 127) scale(1.25 1.19)"/>
+<use href="#block2" transform="translate(-375 171) scale(1.25 1.22)"/>
+<path fill="var(--lawn)" d="M-373 218h62v35h-62Z" />
+<use href="#block1" transform="translate(-375 255) scale(1.25 0.95)"/>
+<use href="#block0" transform="translate(-309 -289) scale(1.25 0.97)"/>
+<use href="#block4" transform="translate(-309 -253) scale(1.25 1.27)"/>
+<use href="#block0" transform="translate(-309 -206) scale(1.25 1.27)"/>
+<use href="#block3" transform="translate(-309 -159) scale(1.25 1.00)"/>
+<use href="#block1" transform="translate(-309 -122) scale(1.25 1.00)"/>
+<use href="#block2" transform="translate(-309 -85) scale(1.25 0.92)"/>
+<use href="#block0" transform="translate(-309 -51) scale(1.25 1.14)"/>
+<use href="#block1" transform="translate(-309 -9) scale(1.25 1.22)"/>
+<use href="#block2" transform="translate(-309 36) scale(1.25 1.22)"/>
+<use href="#block1" transform="translate(-309 81) scale(1.25 1.24)"/>
+<use href="#block4" transform="translate(-309 127) scale(1.25 1.19)"/>
+<use href="#block1" transform="translate(-309 171) scale(1.25 1.22)"/>
+<use href="#block0" transform="translate(-309 216) scale(1.25 1.05)"/>
+<use href="#block1" transform="translate(-309 255) scale(1.25 0.95)"/>
+<use href="#block4" transform="translate(-243 -253) scale(1.26 1.27)"/>
+<use href="#block3" transform="translate(-243 -206) scale(1.26 1.27)"/>
+<use href="#block1" transform="translate(-243 -159) scale(1.26 1.00)"/>
+<use href="#block4" transform="translate(-243 -122) scale(1.26 1.00)"/>
+<use href="#block2" transform="translate(-243 -85) scale(1.26 0.92)"/>
+<use href="#block3" transform="translate(-243 -51) scale(1.26 1.14)"/>
+<use href="#block0" transform="translate(-243 -9) scale(1.26 1.22)"/>
+<use href="#block0" transform="translate(-243 36) scale(1.26 1.22)"/>
+<use href="#block2" transform="translate(-243 81) scale(1.26 1.24)"/>
+<use href="#block0" transform="translate(-243 127) scale(1.26 1.19)"/>
+<use href="#block0" transform="translate(-243 171) scale(1.26 1.22)"/>
+<use href="#block1" transform="translate(-243 216) scale(1.26 1.05)"/>
+<use href="#block1" transform="translate(-243 255) scale(1.26 0.95)"/>
+<use href="#block2" transform="translate(-176 -253) scale(1.21 1.27)"/>
+<use href="#block2" transform="translate(-176 -206) scale(1.21 1.27)"/>
+<use href="#block1" transform="translate(-176 -159) scale(1.21 1.00)"/>
+<use href="#block4" transform="translate(-176 -122) scale(1.21 1.00)"/>
+<use href="#block2" transform="translate(-176 -85) scale(1.21 0.92)"/>
+<use href="#block0" transform="translate(-176 -51) scale(1.21 1.14)"/>
+<use href="#block0" transform="translate(-176 -9) scale(1.21 1.22)"/>
+<use href="#block2" transform="translate(-176 36) scale(1.21 1.22)"/>
+<use href="#block4" transform="translate(-176 81) scale(1.21 1.24)"/>
+<use href="#block0" transform="translate(-176 127) scale(1.21 1.19)"/>
+<use href="#block0" transform="translate(-176 171) scale(1.21 1.22)"/>
+<use href="#block2" transform="translate(-176 216) scale(1.21 1.05)"/>
+<use href="#block3" transform="translate(-176 255) scale(1.21 0.95)"/>
+<use href="#block4" transform="translate(-112 -206) scale(1.17 1.27)"/>
+<use href="#block3" transform="translate(-112 -159) scale(1.17 1.00)"/>
+<path fill="var(--lawn)" d="M-110 -120h58v33h-58Z" />
+<use href="#block0" transform="translate(-112 -85) scale(1.17 0.92)"/>
+<use href="#block0" transform="translate(-112 -51) scale(1.17 1.14)"/>
+<use href="#block1" transform="translate(-112 -9) scale(1.17 1.22)"/>
+<use href="#block0" transform="translate(-112 36) scale(1.17 1.22)"/>
+<use href="#block3" transform="translate(-112 81) scale(1.17 1.24)"/>
+<use href="#block1" transform="translate(-112 127) scale(1.17 1.19)"/>
+<use href="#block1" transform="translate(-112 171) scale(1.17 1.22)"/>
+<use href="#block3" transform="translate(-112 216) scale(1.17 1.05)"/>
+<use href="#block1" transform="translate(-112 255) scale(1.17 0.95)"/>
+<use href="#block2" transform="translate(-50 -159) scale(1.17 1.00)"/>
+<use href="#block0" transform="translate(-50 -122) scale(1.17 1.00)"/>
+<use href="#block3" transform="translate(-50 -85) scale(1.17 0.92)"/>
+<use href="#block2" transform="translate(-50 -51) scale(1.17 1.14)"/>
+<use href="#block0" transform="translate(-50 -9) scale(1.17 1.22)"/>
+<use href="#block1" transform="translate(-50 36) scale(1.17 1.22)"/>
+<use href="#block1" transform="translate(-50 81) scale(1.17 1.24)"/>
+<use href="#block2" transform="translate(-50 127) scale(1.17 1.19)"/>
+<use href="#block2" transform="translate(-50 171) scale(1.17 1.22)"/>
+<use href="#block4" transform="translate(-50 216) scale(1.17 1.05)"/>
+<use href="#block1" transform="translate(-50 255) scale(1.17 0.95)"/>
+<use href="#block2" transform="translate(12 -159) scale(1.25 1.00)"/>
+<use href="#block3" transform="translate(12 -122) scale(1.25 1.00)"/>
+<use href="#block2" transform="translate(12 -85) scale(1.25 0.92)"/>
+<use href="#block1" transform="translate(12 -51) scale(1.25 1.14)"/>
+<use href="#block3" transform="translate(12 -9) scale(1.25 1.22)"/>
+<use href="#block2" transform="translate(12 36) scale(1.25 1.22)"/>
+<use href="#block1" transform="translate(12 81) scale(1.25 1.24)"/>
+<use href="#block0" transform="translate(12 127) scale(1.25 1.19)"/>
+<use href="#block0" transform="translate(12 171) scale(1.25 1.22)"/>
+<use href="#block1" transform="translate(12 216) scale(1.25 1.05)"/>
+<use href="#block3" transform="translate(12 255) scale(1.25 0.95)"/>
+<path fill="var(--lawn)" d="M80 -120h46v33h-46Z" />
+<use href="#block0" transform="translate(78 -85) scale(0.94 0.92)"/>
+<use href="#block2" transform="translate(78 -51) scale(0.94 1.14)"/>
+<use href="#block0" transform="translate(78 -9) scale(0.94 1.22)"/>
+<use href="#block4" transform="translate(78 36) scale(0.94 1.22)"/>
+<use href="#block4" transform="translate(78 81) scale(0.94 1.24)"/>
+<use href="#block3" transform="translate(78 127) scale(0.94 1.19)"/>
+<use href="#block1" transform="translate(78 171) scale(0.94 1.22)"/>
+<use href="#block3" transform="translate(78 216) scale(0.94 1.05)"/>
+<use href="#block0" transform="translate(78 255) scale(0.94 0.95)"/>
+<use href="#block0" transform="translate(128 -85) scale(1.26 0.92)"/>
+<use href="#block0" transform="translate(128 -51) scale(1.26 1.14)"/>
+<path fill="var(--lawn)" d="M130 -7h63v41h-63Z" />
+<use href="#block1" transform="translate(128 36) scale(1.26 1.22)"/>
+<path fill="var(--lawn)" d="M130 83h63v42h-63Z" />
+<use href="#block1" transform="translate(128 127) scale(1.26 1.19)"/>
+<use href="#block0" transform="translate(128 171) scale(1.26 1.22)"/>
+<use href="#block3" transform="translate(128 216) scale(1.26 1.05)"/>
+<use href="#block1" transform="translate(128 255) scale(1.26 0.95)"/>
+<use href="#block3" transform="translate(195 -85) scale(1.15 0.92)"/>
+<use href="#block1" transform="translate(195 -51) scale(1.15 1.14)"/>
+<use href="#block4" transform="translate(195 -9) scale(1.15 1.22)"/>
+<use href="#block0" transform="translate(195 36) scale(1.15 1.22)"/>
+<use href="#block3" transform="translate(195 81) scale(1.15 1.24)"/>
+<use href="#block3" transform="translate(256 -51) scale(1.04 1.14)"/>
+<use href="#block4" transform="translate(256 -9) scale(1.04 1.22)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-422 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-375 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-309 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-243 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-176 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-112 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-50 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M12 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M78 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M128 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M195 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M256 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M311 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M375 -289v579" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-422 -289h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 -253h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 -206h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 -159h845" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-422 -122h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 -85h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 -51h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 -9h845" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-422 36h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 81h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 127h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 171h845" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-422 216h845" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-422 255h845" />
+</g></g>
+<clipPath id="clip3"><path d="M-50 473 L181 458 Q278 452 348 430 L573 361 Q619 347 688 362 L980 427V660H-50Z"/></clipPath>
+<g clip-path="url(#clip3)"><g transform="translate(451 540) rotate(18) scale(1)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block1" transform="translate(-635 -396) scale(1.09 1.08)"/>
+<use href="#block3" transform="translate(-635 -356) scale(1.09 0.86)"/>
+<use href="#block4" transform="translate(-635 -324) scale(1.09 0.92)"/>
+<use href="#block2" transform="translate(-635 -290) scale(1.09 0.92)"/>
+<use href="#block2" transform="translate(-635 -256) scale(1.09 0.97)"/>
+<use href="#block4" transform="translate(-577 -396) scale(1.11 1.08)"/>
+<use href="#block4" transform="translate(-577 -356) scale(1.11 0.86)"/>
+<use href="#block3" transform="translate(-577 -324) scale(1.11 0.92)"/>
+<use href="#block1" transform="translate(-577 -290) scale(1.11 0.92)"/>
+<use href="#block4" transform="translate(-577 -256) scale(1.11 0.97)"/>
+<use href="#block1" transform="translate(-577 -220) scale(1.11 0.92)"/>
+<use href="#block4" transform="translate(-577 -186) scale(1.11 1.19)"/>
+<use href="#block0" transform="translate(-577 -142) scale(1.11 1.19)"/>
+<use href="#block3" transform="translate(-577 -98) scale(1.11 1.30)"/>
+<use href="#block3" transform="translate(-518 -396) scale(1.11 1.08)"/>
+<use href="#block0" transform="translate(-518 -356) scale(1.11 0.86)"/>
+<use href="#block2" transform="translate(-518 -324) scale(1.11 0.92)"/>
+<use href="#block0" transform="translate(-518 -290) scale(1.11 0.92)"/>
+<use href="#block3" transform="translate(-518 -256) scale(1.11 0.97)"/>
+<use href="#block4" transform="translate(-518 -220) scale(1.11 0.92)"/>
+<use href="#block0" transform="translate(-518 -186) scale(1.11 1.19)"/>
+<use href="#block0" transform="translate(-518 -142) scale(1.11 1.19)"/>
+<use href="#block4" transform="translate(-518 -98) scale(1.11 1.30)"/>
+<use href="#block1" transform="translate(-518 -50) scale(1.11 1.16)"/>
+<use href="#block3" transform="translate(-518 -7) scale(1.11 0.95)"/>
+<use href="#block4" transform="translate(-518 28) scale(1.11 1.14)"/>
+<use href="#block0" transform="translate(-518 70) scale(1.11 1.30)"/>
+<use href="#block0" transform="translate(-459 -396) scale(1.25 1.08)"/>
+<use href="#block3" transform="translate(-459 -356) scale(1.25 0.86)"/>
+<path fill="var(--lawn)" d="M-457 -322h62v30h-62Z" />
+<use href="#block4" transform="translate(-459 -290) scale(1.25 0.92)"/>
+<use href="#block1" transform="translate(-459 -256) scale(1.25 0.97)"/>
+<use href="#block0" transform="translate(-459 -220) scale(1.25 0.92)"/>
+<use href="#block1" transform="translate(-459 -186) scale(1.25 1.19)"/>
+<use href="#block2" transform="translate(-459 -142) scale(1.25 1.19)"/>
+<use href="#block3" transform="translate(-459 -98) scale(1.25 1.30)"/>
+<use href="#block2" transform="translate(-459 -50) scale(1.25 1.16)"/>
+<use href="#block3" transform="translate(-459 -7) scale(1.25 0.95)"/>
+<use href="#block4" transform="translate(-459 28) scale(1.25 1.14)"/>
+<use href="#block4" transform="translate(-459 70) scale(1.25 1.30)"/>
+<use href="#block3" transform="translate(-459 118) scale(1.25 0.92)"/>
+<use href="#block1" transform="translate(-459 152) scale(1.25 1.19)"/>
+<use href="#block3" transform="translate(-459 196) scale(1.25 0.86)"/>
+<use href="#block3" transform="translate(-459 228) scale(1.25 1.11)"/>
+<use href="#block3" transform="translate(-393 -396) scale(1.11 1.08)"/>
+<use href="#block2" transform="translate(-393 -356) scale(1.11 0.86)"/>
+<use href="#block1" transform="translate(-393 -324) scale(1.11 0.92)"/>
+<use href="#block2" transform="translate(-393 -290) scale(1.11 0.92)"/>
+<use href="#block0" transform="translate(-393 -256) scale(1.11 0.97)"/>
+<use href="#block1" transform="translate(-393 -220) scale(1.11 0.92)"/>
+<path fill="var(--lawn)" d="M-391 -184h55v40h-55Z" />
+<use href="#block0" transform="translate(-393 -142) scale(1.11 1.19)"/>
+<use href="#block4" transform="translate(-393 -98) scale(1.11 1.30)"/>
+<use href="#block0" transform="translate(-393 -50) scale(1.11 1.16)"/>
+<path fill="var(--lawn)" d="M-391 -5h55v31h-55Z" />
+<use href="#block4" transform="translate(-393 28) scale(1.11 1.14)"/>
+<use href="#block4" transform="translate(-393 70) scale(1.11 1.30)"/>
+<use href="#block4" transform="translate(-393 118) scale(1.11 0.92)"/>
+<use href="#block3" transform="translate(-393 152) scale(1.11 1.19)"/>
+<use href="#block2" transform="translate(-393 196) scale(1.11 0.86)"/>
+<use href="#block1" transform="translate(-334 -396) scale(1.06 1.08)"/>
+<use href="#block2" transform="translate(-334 -356) scale(1.06 0.86)"/>
+<use href="#block0" transform="translate(-334 -324) scale(1.06 0.92)"/>
+<use href="#block3" transform="translate(-334 -290) scale(1.06 0.92)"/>
+<use href="#block1" transform="translate(-334 -256) scale(1.06 0.97)"/>
+<use href="#block1" transform="translate(-334 -220) scale(1.06 0.92)"/>
+<use href="#block4" transform="translate(-334 -186) scale(1.06 1.19)"/>
+<use href="#block0" transform="translate(-334 -142) scale(1.06 1.19)"/>
+<use href="#block0" transform="translate(-334 -98) scale(1.06 1.30)"/>
+<use href="#block1" transform="translate(-334 -50) scale(1.06 1.16)"/>
+<use href="#block0" transform="translate(-334 -7) scale(1.06 0.95)"/>
+<use href="#block0" transform="translate(-334 28) scale(1.06 1.14)"/>
+<use href="#block3" transform="translate(-334 70) scale(1.06 1.30)"/>
+<use href="#block2" transform="translate(-334 118) scale(1.06 0.92)"/>
+<use href="#block0" transform="translate(-334 152) scale(1.06 1.19)"/>
+<use href="#block1" transform="translate(-334 196) scale(1.06 0.86)"/>
+<use href="#block0" transform="translate(-278 -396) scale(1.02 1.08)"/>
+<use href="#block2" transform="translate(-278 -356) scale(1.02 0.86)"/>
+<use href="#block3" transform="translate(-278 -324) scale(1.02 0.92)"/>
+<use href="#block4" transform="translate(-278 -290) scale(1.02 0.92)"/>
+<use href="#block3" transform="translate(-278 -256) scale(1.02 0.97)"/>
+<use href="#block0" transform="translate(-278 -220) scale(1.02 0.92)"/>
+<use href="#block0" transform="translate(-278 -186) scale(1.02 1.19)"/>
+<use href="#block4" transform="translate(-278 -142) scale(1.02 1.19)"/>
+<use href="#block2" transform="translate(-278 -98) scale(1.02 1.30)"/>
+<use href="#block4" transform="translate(-278 -50) scale(1.02 1.16)"/>
+<use href="#block4" transform="translate(-278 -7) scale(1.02 0.95)"/>
+<use href="#block4" transform="translate(-278 28) scale(1.02 1.14)"/>
+<path fill="var(--lawn)" d="M-276 72h50v44h-50Z" />
+<use href="#block3" transform="translate(-278 118) scale(1.02 0.92)"/>
+<use href="#block1" transform="translate(-278 152) scale(1.02 1.19)"/>
+<path fill="var(--lawn)" d="M-222 -394h43v36h-43Z" />
+<path fill="var(--lawn)" d="M-222 -354h43v28h-43Z" />
+<use href="#block4" transform="translate(-224 -324) scale(0.89 0.92)"/>
+<use href="#block2" transform="translate(-224 -290) scale(0.89 0.92)"/>
+<use href="#block0" transform="translate(-224 -256) scale(0.89 0.97)"/>
+<use href="#block2" transform="translate(-224 -220) scale(0.89 0.92)"/>
+<use href="#block0" transform="translate(-224 -186) scale(0.89 1.19)"/>
+<path fill="var(--lawn)" d="M-222 -140h43v40h-43Z" />
+<use href="#block0" transform="translate(-224 -98) scale(0.89 1.30)"/>
+<path fill="var(--lawn)" d="M-222 -48h43v39h-43Z" />
+<use href="#block3" transform="translate(-224 -7) scale(0.89 0.95)"/>
+<use href="#block1" transform="translate(-224 28) scale(0.89 1.14)"/>
+<use href="#block0" transform="translate(-224 70) scale(0.89 1.30)"/>
+<use href="#block1" transform="translate(-224 118) scale(0.89 0.92)"/>
+<use href="#block0" transform="translate(-224 152) scale(0.89 1.19)"/>
+<use href="#block3" transform="translate(-177 -396) scale(1.17 1.08)"/>
+<path fill="var(--lawn)" d="M-175 -354h58v28h-58Z" />
+<path fill="var(--lawn)" d="M-175 -322h58v30h-58Z" />
+<use href="#block0" transform="translate(-177 -290) scale(1.17 0.92)"/>
+<use href="#block3" transform="translate(-177 -256) scale(1.17 0.97)"/>
+<use href="#block2" transform="translate(-177 -220) scale(1.17 0.92)"/>
+<use href="#block4" transform="translate(-177 -186) scale(1.17 1.19)"/>
+<use href="#block2" transform="translate(-177 -142) scale(1.17 1.19)"/>
+<use href="#block3" transform="translate(-177 -98) scale(1.17 1.30)"/>
+<use href="#block1" transform="translate(-177 -50) scale(1.17 1.16)"/>
+<use href="#block1" transform="translate(-177 -7) scale(1.17 0.95)"/>
+<use href="#block0" transform="translate(-177 28) scale(1.17 1.14)"/>
+<use href="#block0" transform="translate(-177 70) scale(1.17 1.30)"/>
+<use href="#block2" transform="translate(-177 118) scale(1.17 0.92)"/>
+<use href="#block1" transform="translate(-115 -396) scale(0.91 1.08)"/>
+<use href="#block1" transform="translate(-115 -356) scale(0.91 0.86)"/>
+<use href="#block1" transform="translate(-115 -324) scale(0.91 0.92)"/>
+<use href="#block4" transform="translate(-115 -290) scale(0.91 0.92)"/>
+<use href="#block1" transform="translate(-115 -256) scale(0.91 0.97)"/>
+<use href="#block1" transform="translate(-115 -220) scale(0.91 0.92)"/>
+<use href="#block4" transform="translate(-115 -186) scale(0.91 1.19)"/>
+<use href="#block1" transform="translate(-115 -142) scale(0.91 1.19)"/>
+<path fill="var(--lawn)" d="M-113 -96h44v44h-44Z" />
+<use href="#block0" transform="translate(-115 -50) scale(0.91 1.16)"/>
+<use href="#block4" transform="translate(-115 -7) scale(0.91 0.95)"/>
+<use href="#block3" transform="translate(-115 28) scale(0.91 1.14)"/>
+<use href="#block0" transform="translate(-115 70) scale(0.91 1.30)"/>
+<use href="#block4" transform="translate(-115 118) scale(0.91 0.92)"/>
+<use href="#block1" transform="translate(-67 -396) scale(1.02 1.08)"/>
+<path fill="var(--lawn)" d="M-65 -354h50v28h-50Z" />
+<use href="#block2" transform="translate(-67 -324) scale(1.02 0.92)"/>
+<use href="#block3" transform="translate(-67 -290) scale(1.02 0.92)"/>
+<use href="#block1" transform="translate(-67 -256) scale(1.02 0.97)"/>
+<use href="#block3" transform="translate(-67 -220) scale(1.02 0.92)"/>
+<use href="#block1" transform="translate(-67 -186) scale(1.02 1.19)"/>
+<path fill="var(--lawn)" d="M-65 -140h50v40h-50Z" />
+<use href="#block2" transform="translate(-67 -98) scale(1.02 1.30)"/>
+<use href="#block4" transform="translate(-67 -50) scale(1.02 1.16)"/>
+<use href="#block1" transform="translate(-67 -7) scale(1.02 0.95)"/>
+<use href="#block4" transform="translate(-67 28) scale(1.02 1.14)"/>
+<use href="#block3" transform="translate(-67 70) scale(1.02 1.30)"/>
+<use href="#block2" transform="translate(-13 -396) scale(0.91 1.08)"/>
+<use href="#block4" transform="translate(-13 -356) scale(0.91 0.86)"/>
+<use href="#block1" transform="translate(-13 -324) scale(0.91 0.92)"/>
+<use href="#block1" transform="translate(-13 -290) scale(0.91 0.92)"/>
+<use href="#block3" transform="translate(-13 -256) scale(0.91 0.97)"/>
+<use href="#block3" transform="translate(-13 -220) scale(0.91 0.92)"/>
+<use href="#block2" transform="translate(-13 -186) scale(0.91 1.19)"/>
+<use href="#block1" transform="translate(-13 -142) scale(0.91 1.19)"/>
+<use href="#block3" transform="translate(-13 -98) scale(0.91 1.30)"/>
+<use href="#block3" transform="translate(-13 -50) scale(0.91 1.16)"/>
+<use href="#block1" transform="translate(-13 -7) scale(0.91 0.95)"/>
+<use href="#block3" transform="translate(-13 28) scale(0.91 1.14)"/>
+<use href="#block1" transform="translate(-13 70) scale(0.91 1.30)"/>
+<use href="#block0" transform="translate(35 -396) scale(0.98 1.08)"/>
+<use href="#block1" transform="translate(35 -356) scale(0.98 0.86)"/>
+<use href="#block4" transform="translate(35 -324) scale(0.98 0.92)"/>
+<use href="#block2" transform="translate(35 -290) scale(0.98 0.92)"/>
+<use href="#block0" transform="translate(35 -256) scale(0.98 0.97)"/>
+<use href="#block1" transform="translate(35 -220) scale(0.98 0.92)"/>
+<use href="#block2" transform="translate(35 -186) scale(0.98 1.19)"/>
+<use href="#block1" transform="translate(35 -142) scale(0.98 1.19)"/>
+<use href="#block2" transform="translate(35 -98) scale(0.98 1.30)"/>
+<use href="#block1" transform="translate(35 -50) scale(0.98 1.16)"/>
+<use href="#block0" transform="translate(35 -7) scale(0.98 0.95)"/>
+<use href="#block1" transform="translate(35 28) scale(0.98 1.14)"/>
+<use href="#block0" transform="translate(35 70) scale(0.98 1.30)"/>
+<use href="#block0" transform="translate(87 -396) scale(1.02 1.08)"/>
+<use href="#block1" transform="translate(87 -356) scale(1.02 0.86)"/>
+<use href="#block3" transform="translate(87 -324) scale(1.02 0.92)"/>
+<use href="#block0" transform="translate(87 -290) scale(1.02 0.92)"/>
+<use href="#block0" transform="translate(87 -256) scale(1.02 0.97)"/>
+<use href="#block0" transform="translate(87 -220) scale(1.02 0.92)"/>
+<use href="#block0" transform="translate(87 -186) scale(1.02 1.19)"/>
+<use href="#block1" transform="translate(87 -142) scale(1.02 1.19)"/>
+<use href="#block0" transform="translate(87 -98) scale(1.02 1.30)"/>
+<use href="#block4" transform="translate(87 -50) scale(1.02 1.16)"/>
+<use href="#block3" transform="translate(87 -7) scale(1.02 0.95)"/>
+<use href="#block3" transform="translate(87 28) scale(1.02 1.14)"/>
+<use href="#block0" transform="translate(141 -396) scale(1.23 1.08)"/>
+<use href="#block2" transform="translate(141 -356) scale(1.23 0.86)"/>
+<use href="#block4" transform="translate(141 -324) scale(1.23 0.92)"/>
+<use href="#block2" transform="translate(141 -290) scale(1.23 0.92)"/>
+<use href="#block4" transform="translate(141 -256) scale(1.23 0.97)"/>
+<use href="#block3" transform="translate(141 -220) scale(1.23 0.92)"/>
+<use href="#block0" transform="translate(141 -186) scale(1.23 1.19)"/>
+<use href="#block1" transform="translate(141 -142) scale(1.23 1.19)"/>
+<use href="#block0" transform="translate(141 -98) scale(1.23 1.30)"/>
+<use href="#block3" transform="translate(141 -50) scale(1.23 1.16)"/>
+<use href="#block4" transform="translate(141 -7) scale(1.23 0.95)"/>
+<use href="#block0" transform="translate(141 28) scale(1.23 1.14)"/>
+<use href="#block3" transform="translate(206 -396) scale(0.89 1.08)"/>
+<use href="#block2" transform="translate(206 -356) scale(0.89 0.86)"/>
+<use href="#block2" transform="translate(206 -324) scale(0.89 0.92)"/>
+<use href="#block0" transform="translate(206 -290) scale(0.89 0.92)"/>
+<path fill="var(--lawn)" d="M208 -254h43v32h-43Z" />
+<use href="#block3" transform="translate(206 -220) scale(0.89 0.92)"/>
+<use href="#block2" transform="translate(206 -186) scale(0.89 1.19)"/>
+<use href="#block4" transform="translate(206 -142) scale(0.89 1.19)"/>
+<use href="#block4" transform="translate(206 -98) scale(0.89 1.30)"/>
+<use href="#block2" transform="translate(206 -50) scale(0.89 1.16)"/>
+<use href="#block2" transform="translate(206 -7) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(253 -396) scale(1.25 1.08)"/>
+<use href="#block3" transform="translate(253 -356) scale(1.25 0.86)"/>
+<use href="#block3" transform="translate(253 -324) scale(1.25 0.92)"/>
+<use href="#block3" transform="translate(253 -290) scale(1.25 0.92)"/>
+<use href="#block2" transform="translate(253 -256) scale(1.25 0.97)"/>
+<use href="#block2" transform="translate(253 -220) scale(1.25 0.92)"/>
+<use href="#block0" transform="translate(253 -186) scale(1.25 1.19)"/>
+<use href="#block3" transform="translate(253 -142) scale(1.25 1.19)"/>
+<use href="#block1" transform="translate(253 -98) scale(1.25 1.30)"/>
+<path fill="var(--lawn)" d="M255 -48h62v39h-62Z" />
+<use href="#block1" transform="translate(253 -7) scale(1.25 0.95)"/>
+<path fill="var(--lawn)" d="M321 -394h48v36h-48Z" />
+<use href="#block0" transform="translate(319 -356) scale(0.98 0.86)"/>
+<use href="#block1" transform="translate(319 -324) scale(0.98 0.92)"/>
+<use href="#block3" transform="translate(319 -290) scale(0.98 0.92)"/>
+<use href="#block4" transform="translate(319 -256) scale(0.98 0.97)"/>
+<use href="#block3" transform="translate(319 -220) scale(0.98 0.92)"/>
+<use href="#block0" transform="translate(319 -186) scale(0.98 1.19)"/>
+<path fill="var(--lawn)" d="M321 -140h48v40h-48Z" />
+<use href="#block0" transform="translate(319 -98) scale(0.98 1.30)"/>
+<use href="#block1" transform="translate(319 -50) scale(0.98 1.16)"/>
+<use href="#block2" transform="translate(371 -396) scale(0.92 1.08)"/>
+<use href="#block2" transform="translate(371 -356) scale(0.92 0.86)"/>
+<use href="#block1" transform="translate(371 -324) scale(0.92 0.92)"/>
+<use href="#block3" transform="translate(371 -290) scale(0.92 0.92)"/>
+<use href="#block4" transform="translate(371 -256) scale(0.92 0.97)"/>
+<use href="#block4" transform="translate(371 -220) scale(0.92 0.92)"/>
+<use href="#block2" transform="translate(371 -186) scale(0.92 1.19)"/>
+<use href="#block2" transform="translate(371 -142) scale(0.92 1.19)"/>
+<use href="#block1" transform="translate(371 -98) scale(0.92 1.30)"/>
+<use href="#block1" transform="translate(371 -50) scale(0.92 1.16)"/>
+<use href="#block3" transform="translate(420 -356) scale(1.02 0.86)"/>
+<use href="#block0" transform="translate(420 -324) scale(1.02 0.92)"/>
+<use href="#block1" transform="translate(420 -290) scale(1.02 0.92)"/>
+<use href="#block1" transform="translate(420 -256) scale(1.02 0.97)"/>
+<use href="#block2" transform="translate(420 -220) scale(1.02 0.92)"/>
+<use href="#block3" transform="translate(420 -186) scale(1.02 1.19)"/>
+<use href="#block1" transform="translate(420 -142) scale(1.02 1.19)"/>
+<use href="#block1" transform="translate(420 -98) scale(1.02 1.30)"/>
+<use href="#block3" transform="translate(420 -50) scale(1.02 1.16)"/>
+<use href="#block4" transform="translate(474 -186) scale(1.17 1.19)"/>
+<use href="#block0" transform="translate(474 -142) scale(1.17 1.19)"/>
+<use href="#block3" transform="translate(474 -98) scale(1.17 1.30)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-635 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-577 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-518 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-459 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-393 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-334 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-278 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-224 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-177 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-115 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-67 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-13 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M35 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M87 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M141 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M206 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M253 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M319 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M371 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M420 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M474 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M536 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M586 -396v792" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-635 -396h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -356h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -324h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -290h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-635 -256h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -220h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -186h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -142h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-635 -98h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -50h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 -7h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 28h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-635 70h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 118h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 152h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 196h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-635 228h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 269h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 310h1270" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-635 349h1270" />
+</g></g>
+<clipPath id="clip4"><path d="M297 640 L432 460 Q457 430 459 370 L462 268 Q462 239 443 215 L306 -50H-50V670Z"/></clipPath>
+<g clip-path="url(#clip4)"><g transform="translate(218 286) rotate(-14) scale(0.92)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block3" transform="translate(-357 105) scale(1.09 1.27)"/>
+<use href="#block0" transform="translate(-357 152) scale(1.09 1.16)"/>
+<use href="#block1" transform="translate(-357 195) scale(1.09 0.89)"/>
+<use href="#block2" transform="translate(-357 228) scale(1.09 0.95)"/>
+<use href="#block3" transform="translate(-357 263) scale(1.09 0.95)"/>
+<use href="#block1" transform="translate(-357 298) scale(1.09 1.22)"/>
+<use href="#block2" transform="translate(-299 -174) scale(1.25 1.00)"/>
+<use href="#block0" transform="translate(-299 -137) scale(1.25 1.16)"/>
+<use href="#block0" transform="translate(-299 -94) scale(1.25 1.08)"/>
+<use href="#block4" transform="translate(-299 -54) scale(1.25 1.05)"/>
+<use href="#block3" transform="translate(-299 -15) scale(1.25 1.16)"/>
+<use href="#block1" transform="translate(-299 28) scale(1.25 1.11)"/>
+<use href="#block4" transform="translate(-299 69) scale(1.25 0.97)"/>
+<use href="#block4" transform="translate(-299 105) scale(1.25 1.27)"/>
+<use href="#block2" transform="translate(-299 152) scale(1.25 1.16)"/>
+<use href="#block3" transform="translate(-299 195) scale(1.25 0.89)"/>
+<use href="#block1" transform="translate(-299 228) scale(1.25 0.95)"/>
+<use href="#block3" transform="translate(-299 263) scale(1.25 0.95)"/>
+<use href="#block4" transform="translate(-299 298) scale(1.25 1.22)"/>
+<use href="#block1" transform="translate(-233 -365) scale(0.89 1.05)"/>
+<use href="#block0" transform="translate(-233 -326) scale(0.89 1.22)"/>
+<use href="#block3" transform="translate(-233 -281) scale(0.89 0.86)"/>
+<use href="#block0" transform="translate(-233 -249) scale(0.89 1.14)"/>
+<use href="#block3" transform="translate(-233 -207) scale(0.89 0.89)"/>
+<use href="#block0" transform="translate(-233 -174) scale(0.89 1.00)"/>
+<use href="#block3" transform="translate(-233 -137) scale(0.89 1.16)"/>
+<use href="#block4" transform="translate(-233 -94) scale(0.89 1.08)"/>
+<use href="#block0" transform="translate(-233 -54) scale(0.89 1.05)"/>
+<use href="#block2" transform="translate(-233 -15) scale(0.89 1.16)"/>
+<use href="#block0" transform="translate(-233 28) scale(0.89 1.11)"/>
+<use href="#block4" transform="translate(-233 69) scale(0.89 0.97)"/>
+<use href="#block0" transform="translate(-233 105) scale(0.89 1.27)"/>
+<use href="#block1" transform="translate(-233 152) scale(0.89 1.16)"/>
+<use href="#block4" transform="translate(-233 195) scale(0.89 0.89)"/>
+<use href="#block4" transform="translate(-233 228) scale(0.89 0.95)"/>
+<use href="#block4" transform="translate(-233 263) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(-233 298) scale(0.89 1.22)"/>
+<use href="#block3" transform="translate(-233 343) scale(0.89 0.86)"/>
+<use href="#block0" transform="translate(-186 -411) scale(1.11 1.24)"/>
+<use href="#block4" transform="translate(-186 -365) scale(1.11 1.05)"/>
+<use href="#block2" transform="translate(-186 -326) scale(1.11 1.22)"/>
+<use href="#block4" transform="translate(-186 -281) scale(1.11 0.86)"/>
+<use href="#block2" transform="translate(-186 -249) scale(1.11 1.14)"/>
+<use href="#block3" transform="translate(-186 -207) scale(1.11 0.89)"/>
+<use href="#block0" transform="translate(-186 -174) scale(1.11 1.00)"/>
+<use href="#block2" transform="translate(-186 -137) scale(1.11 1.16)"/>
+<use href="#block0" transform="translate(-186 -94) scale(1.11 1.08)"/>
+<use href="#block4" transform="translate(-186 -54) scale(1.11 1.05)"/>
+<use href="#block4" transform="translate(-186 -15) scale(1.11 1.16)"/>
+<use href="#block2" transform="translate(-186 28) scale(1.11 1.11)"/>
+<use href="#block0" transform="translate(-186 69) scale(1.11 0.97)"/>
+<use href="#block4" transform="translate(-186 105) scale(1.11 1.27)"/>
+<use href="#block2" transform="translate(-186 152) scale(1.11 1.16)"/>
+<use href="#block2" transform="translate(-186 195) scale(1.11 0.89)"/>
+<path fill="var(--lawn)" d="M-184 230h55v31h-55Z" />
+<use href="#block0" transform="translate(-186 263) scale(1.11 0.95)"/>
+<use href="#block3" transform="translate(-186 298) scale(1.11 1.22)"/>
+<use href="#block2" transform="translate(-186 343) scale(1.11 0.86)"/>
+<use href="#block2" transform="translate(-127 -411) scale(0.89 1.24)"/>
+<use href="#block3" transform="translate(-127 -365) scale(0.89 1.05)"/>
+<use href="#block2" transform="translate(-127 -326) scale(0.89 1.22)"/>
+<use href="#block2" transform="translate(-127 -281) scale(0.89 0.86)"/>
+<use href="#block3" transform="translate(-127 -249) scale(0.89 1.14)"/>
+<use href="#block0" transform="translate(-127 -207) scale(0.89 0.89)"/>
+<use href="#block4" transform="translate(-127 -174) scale(0.89 1.00)"/>
+<use href="#block4" transform="translate(-127 -137) scale(0.89 1.16)"/>
+<use href="#block3" transform="translate(-127 -94) scale(0.89 1.08)"/>
+<use href="#block1" transform="translate(-127 -54) scale(0.89 1.05)"/>
+<use href="#block4" transform="translate(-127 -15) scale(0.89 1.16)"/>
+<use href="#block4" transform="translate(-127 28) scale(0.89 1.11)"/>
+<use href="#block0" transform="translate(-127 69) scale(0.89 0.97)"/>
+<use href="#block4" transform="translate(-127 105) scale(0.89 1.27)"/>
+<use href="#block4" transform="translate(-127 152) scale(0.89 1.16)"/>
+<path fill="var(--lawn)" d="M-125 197h43v29h-43Z" />
+<use href="#block1" transform="translate(-127 228) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(-127 263) scale(0.89 0.95)"/>
+<use href="#block0" transform="translate(-127 298) scale(0.89 1.22)"/>
+<use href="#block1" transform="translate(-127 343) scale(0.89 0.86)"/>
+<use href="#block0" transform="translate(-80 -411) scale(0.89 1.24)"/>
+<use href="#block4" transform="translate(-80 -365) scale(0.89 1.05)"/>
+<use href="#block1" transform="translate(-80 -326) scale(0.89 1.22)"/>
+<use href="#block2" transform="translate(-80 -281) scale(0.89 0.86)"/>
+<use href="#block2" transform="translate(-80 -249) scale(0.89 1.14)"/>
+<use href="#block1" transform="translate(-80 -207) scale(0.89 0.89)"/>
+<use href="#block2" transform="translate(-80 -174) scale(0.89 1.00)"/>
+<use href="#block3" transform="translate(-80 -137) scale(0.89 1.16)"/>
+<use href="#block2" transform="translate(-80 -94) scale(0.89 1.08)"/>
+<use href="#block3" transform="translate(-80 -54) scale(0.89 1.05)"/>
+<use href="#block0" transform="translate(-80 -15) scale(0.89 1.16)"/>
+<use href="#block2" transform="translate(-80 28) scale(0.89 1.11)"/>
+<use href="#block4" transform="translate(-80 69) scale(0.89 0.97)"/>
+<use href="#block3" transform="translate(-80 105) scale(0.89 1.27)"/>
+<use href="#block1" transform="translate(-80 152) scale(0.89 1.16)"/>
+<use href="#block0" transform="translate(-80 195) scale(0.89 0.89)"/>
+<use href="#block4" transform="translate(-80 228) scale(0.89 0.95)"/>
+<use href="#block4" transform="translate(-80 263) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(-80 298) scale(0.89 1.22)"/>
+<use href="#block0" transform="translate(-80 343) scale(0.89 0.86)"/>
+<use href="#block4" transform="translate(-80 375) scale(0.89 1.16)"/>
+<use href="#block3" transform="translate(-33 -365) scale(1.00 1.05)"/>
+<use href="#block4" transform="translate(-33 -326) scale(1.00 1.22)"/>
+<use href="#block1" transform="translate(-33 -281) scale(1.00 0.86)"/>
+<use href="#block3" transform="translate(-33 -249) scale(1.00 1.14)"/>
+<use href="#block1" transform="translate(-33 -207) scale(1.00 0.89)"/>
+<use href="#block2" transform="translate(-33 -174) scale(1.00 1.00)"/>
+<use href="#block4" transform="translate(-33 -137) scale(1.00 1.16)"/>
+<use href="#block3" transform="translate(-33 -94) scale(1.00 1.08)"/>
+<path fill="var(--lawn)" d="M-31 -52h49v35h-49Z" />
+<use href="#block4" transform="translate(-33 -15) scale(1.00 1.16)"/>
+<use href="#block4" transform="translate(-33 28) scale(1.00 1.11)"/>
+<use href="#block2" transform="translate(-33 69) scale(1.00 0.97)"/>
+<use href="#block3" transform="translate(-33 105) scale(1.00 1.27)"/>
+<use href="#block4" transform="translate(-33 152) scale(1.00 1.16)"/>
+<use href="#block2" transform="translate(-33 195) scale(1.00 0.89)"/>
+<use href="#block1" transform="translate(-33 228) scale(1.00 0.95)"/>
+<use href="#block0" transform="translate(-33 263) scale(1.00 0.95)"/>
+<use href="#block4" transform="translate(-33 298) scale(1.00 1.22)"/>
+<use href="#block4" transform="translate(-33 343) scale(1.00 0.86)"/>
+<use href="#block2" transform="translate(-33 375) scale(1.00 1.16)"/>
+<use href="#block2" transform="translate(20 -365) scale(0.94 1.05)"/>
+<use href="#block3" transform="translate(20 -326) scale(0.94 1.22)"/>
+<use href="#block0" transform="translate(20 -281) scale(0.94 0.86)"/>
+<use href="#block0" transform="translate(20 -249) scale(0.94 1.14)"/>
+<use href="#block1" transform="translate(20 -207) scale(0.94 0.89)"/>
+<use href="#block0" transform="translate(20 -174) scale(0.94 1.00)"/>
+<path fill="var(--lawn)" d="M22 -135h46v39h-46Z" />
+<use href="#block3" transform="translate(20 -94) scale(0.94 1.08)"/>
+<use href="#block4" transform="translate(20 -54) scale(0.94 1.05)"/>
+<use href="#block0" transform="translate(20 -15) scale(0.94 1.16)"/>
+<use href="#block4" transform="translate(20 28) scale(0.94 1.11)"/>
+<use href="#block3" transform="translate(20 69) scale(0.94 0.97)"/>
+<use href="#block0" transform="translate(20 105) scale(0.94 1.27)"/>
+<use href="#block0" transform="translate(20 152) scale(0.94 1.16)"/>
+<use href="#block1" transform="translate(20 195) scale(0.94 0.89)"/>
+<use href="#block4" transform="translate(20 228) scale(0.94 0.95)"/>
+<use href="#block4" transform="translate(20 263) scale(0.94 0.95)"/>
+<use href="#block4" transform="translate(20 298) scale(0.94 1.22)"/>
+<use href="#block0" transform="translate(20 343) scale(0.94 0.86)"/>
+<use href="#block4" transform="translate(20 375) scale(0.94 1.16)"/>
+<use href="#block1" transform="translate(70 -365) scale(1.06 1.05)"/>
+<use href="#block3" transform="translate(70 -326) scale(1.06 1.22)"/>
+<use href="#block1" transform="translate(70 -281) scale(1.06 0.86)"/>
+<use href="#block0" transform="translate(70 -249) scale(1.06 1.14)"/>
+<use href="#block3" transform="translate(70 -207) scale(1.06 0.89)"/>
+<use href="#block1" transform="translate(70 -174) scale(1.06 1.00)"/>
+<use href="#block3" transform="translate(70 -137) scale(1.06 1.16)"/>
+<use href="#block4" transform="translate(70 -94) scale(1.06 1.08)"/>
+<use href="#block4" transform="translate(70 -54) scale(1.06 1.05)"/>
+<use href="#block1" transform="translate(70 -15) scale(1.06 1.16)"/>
+<use href="#block0" transform="translate(70 28) scale(1.06 1.11)"/>
+<use href="#block3" transform="translate(70 69) scale(1.06 0.97)"/>
+<use href="#block1" transform="translate(70 105) scale(1.06 1.27)"/>
+<use href="#block1" transform="translate(70 152) scale(1.06 1.16)"/>
+<use href="#block1" transform="translate(70 195) scale(1.06 0.89)"/>
+<use href="#block0" transform="translate(70 228) scale(1.06 0.95)"/>
+<use href="#block4" transform="translate(70 263) scale(1.06 0.95)"/>
+<use href="#block3" transform="translate(70 298) scale(1.06 1.22)"/>
+<path fill="var(--lawn)" d="M72 345h52v28h-52Z" />
+<use href="#block2" transform="translate(70 375) scale(1.06 1.16)"/>
+<use href="#block1" transform="translate(70 418) scale(1.06 0.92)"/>
+<use href="#block2" transform="translate(126 -326) scale(1.13 1.22)"/>
+<use href="#block3" transform="translate(126 -281) scale(1.13 0.86)"/>
+<path fill="var(--lawn)" d="M128 -247h56v38h-56Z" />
+<use href="#block3" transform="translate(126 -207) scale(1.13 0.89)"/>
+<use href="#block3" transform="translate(126 -174) scale(1.13 1.00)"/>
+<use href="#block4" transform="translate(126 -137) scale(1.13 1.16)"/>
+<use href="#block4" transform="translate(126 -94) scale(1.13 1.08)"/>
+<use href="#block0" transform="translate(126 -54) scale(1.13 1.05)"/>
+<use href="#block0" transform="translate(126 -15) scale(1.13 1.16)"/>
+<use href="#block4" transform="translate(126 28) scale(1.13 1.11)"/>
+<use href="#block1" transform="translate(126 69) scale(1.13 0.97)"/>
+<use href="#block4" transform="translate(126 105) scale(1.13 1.27)"/>
+<use href="#block4" transform="translate(126 152) scale(1.13 1.16)"/>
+<use href="#block4" transform="translate(126 195) scale(1.13 0.89)"/>
+<use href="#block2" transform="translate(126 228) scale(1.13 0.95)"/>
+<use href="#block0" transform="translate(126 263) scale(1.13 0.95)"/>
+<use href="#block0" transform="translate(126 298) scale(1.13 1.22)"/>
+<use href="#block3" transform="translate(126 343) scale(1.13 0.86)"/>
+<use href="#block0" transform="translate(126 375) scale(1.13 1.16)"/>
+<use href="#block4" transform="translate(126 418) scale(1.13 0.92)"/>
+<use href="#block4" transform="translate(186 -326) scale(1.15 1.22)"/>
+<use href="#block1" transform="translate(186 -281) scale(1.15 0.86)"/>
+<use href="#block4" transform="translate(186 -249) scale(1.15 1.14)"/>
+<use href="#block0" transform="translate(186 -207) scale(1.15 0.89)"/>
+<use href="#block3" transform="translate(186 -174) scale(1.15 1.00)"/>
+<use href="#block4" transform="translate(186 -137) scale(1.15 1.16)"/>
+<use href="#block4" transform="translate(186 -94) scale(1.15 1.08)"/>
+<use href="#block0" transform="translate(186 -54) scale(1.15 1.05)"/>
+<use href="#block4" transform="translate(186 -15) scale(1.15 1.16)"/>
+<use href="#block4" transform="translate(186 28) scale(1.15 1.11)"/>
+<use href="#block4" transform="translate(186 69) scale(1.15 0.97)"/>
+<use href="#block1" transform="translate(186 105) scale(1.15 1.27)"/>
+<use href="#block0" transform="translate(186 152) scale(1.15 1.16)"/>
+<use href="#block4" transform="translate(186 195) scale(1.15 0.89)"/>
+<use href="#block3" transform="translate(186 228) scale(1.15 0.95)"/>
+<use href="#block0" transform="translate(186 263) scale(1.15 0.95)"/>
+<use href="#block0" transform="translate(186 298) scale(1.15 1.22)"/>
+<use href="#block4" transform="translate(186 343) scale(1.15 0.86)"/>
+<path fill="var(--lawn)" d="M188 377h57v39h-57Z" />
+<use href="#block2" transform="translate(186 418) scale(1.15 0.92)"/>
+<use href="#block1" transform="translate(247 -326) scale(0.89 1.22)"/>
+<use href="#block3" transform="translate(247 -281) scale(0.89 0.86)"/>
+<use href="#block3" transform="translate(247 -249) scale(0.89 1.14)"/>
+<use href="#block4" transform="translate(247 -207) scale(0.89 0.89)"/>
+<use href="#block4" transform="translate(247 -174) scale(0.89 1.00)"/>
+<use href="#block3" transform="translate(247 -137) scale(0.89 1.16)"/>
+<use href="#block0" transform="translate(247 -94) scale(0.89 1.08)"/>
+<use href="#block2" transform="translate(247 -54) scale(0.89 1.05)"/>
+<use href="#block0" transform="translate(247 -15) scale(0.89 1.16)"/>
+<use href="#block3" transform="translate(247 28) scale(0.89 1.11)"/>
+<use href="#block2" transform="translate(247 69) scale(0.89 0.97)"/>
+<use href="#block0" transform="translate(247 105) scale(0.89 1.27)"/>
+<use href="#block3" transform="translate(247 152) scale(0.89 1.16)"/>
+<use href="#block2" transform="translate(247 195) scale(0.89 0.89)"/>
+<use href="#block1" transform="translate(247 228) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(247 263) scale(0.89 0.95)"/>
+<use href="#block2" transform="translate(247 298) scale(0.89 1.22)"/>
+<use href="#block4" transform="translate(247 343) scale(0.89 0.86)"/>
+<use href="#block3" transform="translate(247 375) scale(0.89 1.16)"/>
+<use href="#block4" transform="translate(247 418) scale(0.89 0.92)"/>
+<use href="#block0" transform="translate(294 -281) scale(1.11 0.86)"/>
+<use href="#block0" transform="translate(294 -249) scale(1.11 1.14)"/>
+<use href="#block1" transform="translate(294 -207) scale(1.11 0.89)"/>
+<use href="#block0" transform="translate(294 -174) scale(1.11 1.00)"/>
+<use href="#block2" transform="translate(294 -137) scale(1.11 1.16)"/>
+<use href="#block1" transform="translate(294 -94) scale(1.11 1.08)"/>
+<use href="#block0" transform="translate(294 -54) scale(1.11 1.05)"/>
+<use href="#block1" transform="translate(294 -15) scale(1.11 1.16)"/>
+<use href="#block4" transform="translate(294 28) scale(1.11 1.11)"/>
+<use href="#block2" transform="translate(294 69) scale(1.11 0.97)"/>
+<use href="#block0" transform="translate(294 105) scale(1.11 1.27)"/>
+<use href="#block2" transform="translate(294 152) scale(1.11 1.16)"/>
+<use href="#block4" transform="translate(294 195) scale(1.11 0.89)"/>
+<use href="#block4" transform="translate(294 228) scale(1.11 0.95)"/>
+<use href="#block0" transform="translate(294 263) scale(1.11 0.95)"/>
+<use href="#block3" transform="translate(294 298) scale(1.11 1.22)"/>
+<use href="#block0" transform="translate(294 343) scale(1.11 0.86)"/>
+<use href="#block4" transform="translate(294 375) scale(1.11 1.16)"/>
+<use href="#block1" transform="translate(294 418) scale(1.11 0.92)"/>
+<use href="#block4" transform="translate(353 -281) scale(1.17 0.86)"/>
+<use href="#block0" transform="translate(353 -249) scale(1.17 1.14)"/>
+<use href="#block4" transform="translate(353 -207) scale(1.17 0.89)"/>
+<use href="#block4" transform="translate(353 -174) scale(1.17 1.00)"/>
+<use href="#block2" transform="translate(353 -137) scale(1.17 1.16)"/>
+<use href="#block2" transform="translate(353 -94) scale(1.17 1.08)"/>
+<use href="#block0" transform="translate(353 -54) scale(1.17 1.05)"/>
+<use href="#block0" transform="translate(353 -15) scale(1.17 1.16)"/>
+<use href="#block2" transform="translate(353 28) scale(1.17 1.11)"/>
+<use href="#block3" transform="translate(353 69) scale(1.17 0.97)"/>
+<use href="#block2" transform="translate(353 105) scale(1.17 1.27)"/>
+<use href="#block0" transform="translate(353 152) scale(1.17 1.16)"/>
+<use href="#block3" transform="translate(353 195) scale(1.17 0.89)"/>
+<use href="#block1" transform="translate(353 228) scale(1.17 0.95)"/>
+<use href="#block1" transform="translate(353 263) scale(1.17 0.95)"/>
+<use href="#block4" transform="translate(353 298) scale(1.17 1.22)"/>
+<use href="#block0" transform="translate(353 343) scale(1.17 0.86)"/>
+<use href="#block4" transform="translate(353 375) scale(1.17 1.16)"/>
+<use href="#block4" transform="translate(353 418) scale(1.17 0.92)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-357 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-299 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-233 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-186 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-127 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-80 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-33 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M20 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M70 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M126 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M186 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M247 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M294 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M353 -452v904" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 -452h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -411h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -365h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -326h830" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 -281h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -249h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -207h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -174h830" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 -137h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -94h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -54h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 -15h830" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 28h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 69h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 105h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 152h830" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 195h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 228h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 263h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 298h830" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-415 343h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 375h830" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-415 418h830" />
+</g></g>
+<clipPath id="clip5"><path d="M-50 344 Q71 288 129 247 T245 116 L356 -50H-50Z"/></clipPath>
+<g clip-path="url(#clip5)"><g transform="translate(122 120) rotate(28) scale(1.08)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block1" transform="translate(-192 -94) scale(1.09 1.11)"/>
+<use href="#block4" transform="translate(-192 -53) scale(1.09 1.03)"/>
+<use href="#block4" transform="translate(-192 -15) scale(1.09 1.24)"/>
+<use href="#block3" transform="translate(-134 -134) scale(1.04 1.08)"/>
+<use href="#block0" transform="translate(-134 -94) scale(1.04 1.11)"/>
+<use href="#block3" transform="translate(-134 -53) scale(1.04 1.03)"/>
+<use href="#block3" transform="translate(-134 -15) scale(1.04 1.24)"/>
+<use href="#block4" transform="translate(-134 31) scale(1.04 1.19)"/>
+<use href="#block3" transform="translate(-134 75) scale(1.04 1.16)"/>
+<use href="#block0" transform="translate(-134 118) scale(1.04 1.30)"/>
+<use href="#block3" transform="translate(-79 -170) scale(1.15 0.97)"/>
+<use href="#block4" transform="translate(-79 -134) scale(1.15 1.08)"/>
+<use href="#block0" transform="translate(-79 -94) scale(1.15 1.11)"/>
+<use href="#block0" transform="translate(-79 -53) scale(1.15 1.03)"/>
+<use href="#block0" transform="translate(-79 -15) scale(1.15 1.24)"/>
+<use href="#block1" transform="translate(-79 31) scale(1.15 1.19)"/>
+<use href="#block0" transform="translate(-79 75) scale(1.15 1.16)"/>
+<use href="#block3" transform="translate(-79 118) scale(1.15 1.30)"/>
+<use href="#block1" transform="translate(-79 166) scale(1.15 1.19)"/>
+<use href="#block4" transform="translate(-79 210) scale(1.15 1.11)"/>
+<use href="#block1" transform="translate(-18 -170) scale(0.98 0.97)"/>
+<use href="#block3" transform="translate(-18 -134) scale(0.98 1.08)"/>
+<use href="#block0" transform="translate(-18 -94) scale(0.98 1.11)"/>
+<use href="#block3" transform="translate(-18 -53) scale(0.98 1.03)"/>
+<use href="#block3" transform="translate(-18 -15) scale(0.98 1.24)"/>
+<path fill="var(--lawn)" d="M-16 33h48v40h-48Z" />
+<use href="#block3" transform="translate(-18 75) scale(0.98 1.16)"/>
+<use href="#block0" transform="translate(-18 118) scale(0.98 1.30)"/>
+<use href="#block4" transform="translate(-18 166) scale(0.98 1.19)"/>
+<use href="#block2" transform="translate(-18 210) scale(0.98 1.11)"/>
+<use href="#block2" transform="translate(-18 251) scale(0.98 1.11)"/>
+<use href="#block3" transform="translate(34 -208) scale(0.94 1.03)"/>
+<use href="#block0" transform="translate(34 -170) scale(0.94 0.97)"/>
+<use href="#block4" transform="translate(34 -134) scale(0.94 1.08)"/>
+<use href="#block0" transform="translate(34 -94) scale(0.94 1.11)"/>
+<use href="#block0" transform="translate(34 -53) scale(0.94 1.03)"/>
+<use href="#block3" transform="translate(34 -15) scale(0.94 1.24)"/>
+<use href="#block0" transform="translate(34 31) scale(0.94 1.19)"/>
+<use href="#block0" transform="translate(34 75) scale(0.94 1.16)"/>
+<use href="#block2" transform="translate(34 118) scale(0.94 1.30)"/>
+<use href="#block3" transform="translate(34 166) scale(0.94 1.19)"/>
+<use href="#block2" transform="translate(34 210) scale(0.94 1.11)"/>
+<use href="#block0" transform="translate(34 251) scale(0.94 1.11)"/>
+<use href="#block0" transform="translate(84 -243) scale(1.02 0.95)"/>
+<use href="#block1" transform="translate(84 -208) scale(1.02 1.03)"/>
+<use href="#block2" transform="translate(84 -170) scale(1.02 0.97)"/>
+<use href="#block1" transform="translate(84 -134) scale(1.02 1.08)"/>
+<use href="#block1" transform="translate(84 -94) scale(1.02 1.11)"/>
+<use href="#block3" transform="translate(84 -53) scale(1.02 1.03)"/>
+<use href="#block1" transform="translate(84 -15) scale(1.02 1.24)"/>
+<use href="#block1" transform="translate(84 31) scale(1.02 1.19)"/>
+<use href="#block0" transform="translate(84 75) scale(1.02 1.16)"/>
+<use href="#block1" transform="translate(84 118) scale(1.02 1.30)"/>
+<use href="#block2" transform="translate(84 166) scale(1.02 1.19)"/>
+<use href="#block3" transform="translate(84 210) scale(1.02 1.11)"/>
+<use href="#block4" transform="translate(84 251) scale(1.02 1.11)"/>
+<use href="#block2" transform="translate(138 -291) scale(1.02 1.30)"/>
+<use href="#block0" transform="translate(138 -243) scale(1.02 0.95)"/>
+<use href="#block1" transform="translate(138 -208) scale(1.02 1.03)"/>
+<use href="#block1" transform="translate(138 -170) scale(1.02 0.97)"/>
+<use href="#block4" transform="translate(138 -134) scale(1.02 1.08)"/>
+<use href="#block1" transform="translate(138 -94) scale(1.02 1.11)"/>
+<use href="#block2" transform="translate(138 -53) scale(1.02 1.03)"/>
+<use href="#block2" transform="translate(138 -15) scale(1.02 1.24)"/>
+<use href="#block1" transform="translate(138 31) scale(1.02 1.19)"/>
+<use href="#block3" transform="translate(138 75) scale(1.02 1.16)"/>
+<use href="#block0" transform="translate(138 118) scale(1.02 1.30)"/>
+<use href="#block1" transform="translate(138 166) scale(1.02 1.19)"/>
+<use href="#block2" transform="translate(138 210) scale(1.02 1.11)"/>
+<use href="#block1" transform="translate(138 251) scale(1.02 1.11)"/>
+<path fill="var(--lawn)" d="M194 -289h54v44h-54Z" />
+<use href="#block1" transform="translate(192 -243) scale(1.09 0.95)"/>
+<use href="#block2" transform="translate(192 -208) scale(1.09 1.03)"/>
+<use href="#block4" transform="translate(192 -170) scale(1.09 0.97)"/>
+<use href="#block1" transform="translate(192 -134) scale(1.09 1.08)"/>
+<use href="#block1" transform="translate(192 -94) scale(1.09 1.11)"/>
+<use href="#block0" transform="translate(192 -53) scale(1.09 1.03)"/>
+<use href="#block2" transform="translate(192 -15) scale(1.09 1.24)"/>
+<use href="#block2" transform="translate(192 31) scale(1.09 1.19)"/>
+<use href="#block4" transform="translate(192 75) scale(1.09 1.16)"/>
+<use href="#block0" transform="translate(192 118) scale(1.09 1.30)"/>
+<use href="#block4" transform="translate(192 166) scale(1.09 1.19)"/>
+<use href="#block1" transform="translate(192 210) scale(1.09 1.11)"/>
+<use href="#block0" transform="translate(192 251) scale(1.09 1.11)"/>
+<use href="#block4" transform="translate(250 -291) scale(1.04 1.30)"/>
+<use href="#block0" transform="translate(250 -243) scale(1.04 0.95)"/>
+<use href="#block2" transform="translate(250 -208) scale(1.04 1.03)"/>
+<use href="#block1" transform="translate(250 -170) scale(1.04 0.97)"/>
+<use href="#block2" transform="translate(250 -134) scale(1.04 1.08)"/>
+<use href="#block2" transform="translate(250 -94) scale(1.04 1.11)"/>
+<use href="#block4" transform="translate(250 -53) scale(1.04 1.03)"/>
+<path fill="var(--lawn)" d="M252 -13h51v42h-51Z" />
+<use href="#block1" transform="translate(250 31) scale(1.04 1.19)"/>
+<use href="#block2" transform="translate(250 75) scale(1.04 1.16)"/>
+<use href="#block4" transform="translate(250 118) scale(1.04 1.30)"/>
+<use href="#block1" transform="translate(250 166) scale(1.04 1.19)"/>
+<use href="#block2" transform="translate(250 210) scale(1.04 1.11)"/>
+<use href="#block0" transform="translate(250 251) scale(1.04 1.11)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-304 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-257 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-192 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-134 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-79 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-18 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M34 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M84 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M138 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M192 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M250 -291v583" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-304 -291h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 -243h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 -208h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 -170h609" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-304 -134h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 -94h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 -53h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 -15h609" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-304 31h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 75h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 118h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 166h609" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-304 210h609" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-304 251h609" />
+</g></g>
+<clipPath id="clip6"><path d="M-50 473 L181 458 Q278 452 348 430L270 660H-50Z"/></clipPath>
+<g clip-path="url(#clip6)"><g transform="translate(118 540) rotate(1) scale(1)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block2" transform="translate(-187 -199) scale(1.00 1.05)"/>
+<use href="#block0" transform="translate(-187 -160) scale(1.00 0.95)"/>
+<use href="#block0" transform="translate(-187 -125) scale(1.00 1.08)"/>
+<use href="#block2" transform="translate(-187 -85) scale(1.00 0.86)"/>
+<use href="#block2" transform="translate(-187 -53) scale(1.00 0.95)"/>
+<use href="#block3" transform="translate(-187 -18) scale(1.00 1.24)"/>
+<use href="#block1" transform="translate(-187 28) scale(1.00 1.30)"/>
+<path fill="var(--lawn)" d="M-185 78h49v41h-49Z" />
+<use href="#block2" transform="translate(-134 -199) scale(1.19 1.05)"/>
+<use href="#block4" transform="translate(-134 -160) scale(1.19 0.95)"/>
+<path fill="var(--lawn)" d="M-132 -123h59v36h-59Z" />
+<use href="#block2" transform="translate(-134 -85) scale(1.19 0.86)"/>
+<use href="#block0" transform="translate(-134 -53) scale(1.19 0.95)"/>
+<use href="#block4" transform="translate(-134 -18) scale(1.19 1.24)"/>
+<use href="#block0" transform="translate(-134 28) scale(1.19 1.30)"/>
+<use href="#block2" transform="translate(-134 76) scale(1.19 1.22)"/>
+<use href="#block3" transform="translate(-71 -199) scale(0.94 1.05)"/>
+<use href="#block0" transform="translate(-71 -160) scale(0.94 0.95)"/>
+<use href="#block4" transform="translate(-71 -125) scale(0.94 1.08)"/>
+<use href="#block4" transform="translate(-71 -85) scale(0.94 0.86)"/>
+<use href="#block1" transform="translate(-71 -53) scale(0.94 0.95)"/>
+<use href="#block1" transform="translate(-71 -18) scale(0.94 1.24)"/>
+<use href="#block4" transform="translate(-71 28) scale(0.94 1.30)"/>
+<use href="#block3" transform="translate(-71 76) scale(0.94 1.22)"/>
+<use href="#block2" transform="translate(-21 -199) scale(0.94 1.05)"/>
+<use href="#block0" transform="translate(-21 -160) scale(0.94 0.95)"/>
+<use href="#block0" transform="translate(-21 -125) scale(0.94 1.08)"/>
+<use href="#block1" transform="translate(-21 -85) scale(0.94 0.86)"/>
+<use href="#block4" transform="translate(-21 -53) scale(0.94 0.95)"/>
+<use href="#block3" transform="translate(-21 -18) scale(0.94 1.24)"/>
+<use href="#block2" transform="translate(-21 28) scale(0.94 1.30)"/>
+<path fill="var(--lawn)" d="M-19 78h46v41h-46Z" />
+<use href="#block2" transform="translate(29 -199) scale(0.91 1.05)"/>
+<use href="#block2" transform="translate(29 -160) scale(0.91 0.95)"/>
+<use href="#block1" transform="translate(29 -125) scale(0.91 1.08)"/>
+<use href="#block3" transform="translate(29 -85) scale(0.91 0.86)"/>
+<use href="#block4" transform="translate(29 -53) scale(0.91 0.95)"/>
+<use href="#block4" transform="translate(29 -18) scale(0.91 1.24)"/>
+<use href="#block3" transform="translate(29 28) scale(0.91 1.30)"/>
+<use href="#block2" transform="translate(29 76) scale(0.91 1.22)"/>
+<use href="#block4" transform="translate(77 -199) scale(1.00 1.05)"/>
+<use href="#block2" transform="translate(77 -160) scale(1.00 0.95)"/>
+<use href="#block1" transform="translate(77 -125) scale(1.00 1.08)"/>
+<use href="#block1" transform="translate(77 -85) scale(1.00 0.86)"/>
+<use href="#block4" transform="translate(77 -53) scale(1.00 0.95)"/>
+<use href="#block3" transform="translate(77 -18) scale(1.00 1.24)"/>
+<use href="#block1" transform="translate(77 28) scale(1.00 1.30)"/>
+<use href="#block0" transform="translate(77 76) scale(1.00 1.22)"/>
+<use href="#block0" transform="translate(130 -199) scale(1.02 1.05)"/>
+<use href="#block0" transform="translate(130 -160) scale(1.02 0.95)"/>
+<use href="#block4" transform="translate(130 -125) scale(1.02 1.08)"/>
+<use href="#block4" transform="translate(130 -85) scale(1.02 0.86)"/>
+<use href="#block0" transform="translate(130 -53) scale(1.02 0.95)"/>
+<use href="#block1" transform="translate(130 -18) scale(1.02 1.24)"/>
+<use href="#block1" transform="translate(130 28) scale(1.02 1.30)"/>
+<use href="#block3" transform="translate(130 76) scale(1.02 1.22)"/>
+<use href="#block1" transform="translate(184 -199) scale(0.92 1.05)"/>
+<use href="#block1" transform="translate(184 -160) scale(0.92 0.95)"/>
+<use href="#block1" transform="translate(184 -125) scale(0.92 1.08)"/>
+<use href="#block3" transform="translate(184 -85) scale(0.92 0.86)"/>
+<use href="#block1" transform="translate(184 -53) scale(0.92 0.95)"/>
+<use href="#block2" transform="translate(184 -18) scale(0.92 1.24)"/>
+<use href="#block2" transform="translate(184 28) scale(0.92 1.30)"/>
+<use href="#block3" transform="translate(184 76) scale(0.92 1.22)"/>
+<use href="#block1" transform="translate(233 -199) scale(1.13 1.05)"/>
+<use href="#block4" transform="translate(233 -160) scale(1.13 0.95)"/>
+<use href="#block1" transform="translate(233 -125) scale(1.13 1.08)"/>
+<use href="#block0" transform="translate(233 -85) scale(1.13 0.86)"/>
+<use href="#block1" transform="translate(233 -53) scale(1.13 0.95)"/>
+<use href="#block1" transform="translate(233 -18) scale(1.13 1.24)"/>
+<use href="#block2" transform="translate(233 28) scale(1.13 1.30)"/>
+<use href="#block3" transform="translate(233 76) scale(1.13 1.22)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-292 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-237 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-187 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-134 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-71 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-21 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M29 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M77 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M130 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M184 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M233 -199v399" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-292 -199h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 -160h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 -125h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 -85h585" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-292 -53h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 -18h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 28h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 76h585" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-292 121h585" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-292 153h585" />
+</g></g>
+<clipPath id="clip7"><path d="M551 373L608 358 Q625 347 688 362 L980 427V660H660Z"/></clipPath>
+<g clip-path="url(#clip7)"><g transform="translate(751 521) rotate(-19) scale(1)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block0" transform="translate(-373 -274) scale(1.19 1.00)"/>
+<use href="#block1" transform="translate(-373 -237) scale(1.19 1.03)"/>
+<use href="#block0" transform="translate(-373 -199) scale(1.19 1.19)"/>
+<use href="#block3" transform="translate(-373 -155) scale(1.19 1.05)"/>
+<use href="#block4" transform="translate(-373 -116) scale(1.19 1.30)"/>
+<use href="#block2" transform="translate(-373 -68) scale(1.19 1.19)"/>
+<use href="#block4" transform="translate(-373 -24) scale(1.19 1.11)"/>
+<use href="#block1" transform="translate(-310 -274) scale(1.17 1.00)"/>
+<use href="#block1" transform="translate(-310 -237) scale(1.17 1.03)"/>
+<use href="#block1" transform="translate(-310 -199) scale(1.17 1.19)"/>
+<use href="#block3" transform="translate(-310 -155) scale(1.17 1.05)"/>
+<use href="#block4" transform="translate(-310 -116) scale(1.17 1.30)"/>
+<use href="#block1" transform="translate(-310 -68) scale(1.17 1.19)"/>
+<use href="#block3" transform="translate(-310 -24) scale(1.17 1.11)"/>
+<use href="#block2" transform="translate(-310 17) scale(1.17 1.03)"/>
+<use href="#block2" transform="translate(-248 -274) scale(0.98 1.00)"/>
+<use href="#block0" transform="translate(-248 -237) scale(0.98 1.03)"/>
+<use href="#block2" transform="translate(-248 -199) scale(0.98 1.19)"/>
+<use href="#block3" transform="translate(-248 -155) scale(0.98 1.05)"/>
+<use href="#block0" transform="translate(-248 -116) scale(0.98 1.30)"/>
+<use href="#block4" transform="translate(-248 -68) scale(0.98 1.19)"/>
+<use href="#block1" transform="translate(-248 -24) scale(0.98 1.11)"/>
+<use href="#block0" transform="translate(-248 17) scale(0.98 1.03)"/>
+<use href="#block3" transform="translate(-196 -274) scale(0.92 1.00)"/>
+<use href="#block1" transform="translate(-196 -237) scale(0.92 1.03)"/>
+<use href="#block0" transform="translate(-196 -199) scale(0.92 1.19)"/>
+<use href="#block2" transform="translate(-196 -155) scale(0.92 1.05)"/>
+<use href="#block4" transform="translate(-196 -116) scale(0.92 1.30)"/>
+<use href="#block3" transform="translate(-196 -68) scale(0.92 1.19)"/>
+<use href="#block0" transform="translate(-196 -24) scale(0.92 1.11)"/>
+<use href="#block2" transform="translate(-196 17) scale(0.92 1.03)"/>
+<use href="#block3" transform="translate(-196 55) scale(0.92 0.89)"/>
+<use href="#block3" transform="translate(-147 -274) scale(1.17 1.00)"/>
+<use href="#block3" transform="translate(-147 -237) scale(1.17 1.03)"/>
+<use href="#block0" transform="translate(-147 -199) scale(1.17 1.19)"/>
+<use href="#block2" transform="translate(-147 -155) scale(1.17 1.05)"/>
+<use href="#block1" transform="translate(-147 -116) scale(1.17 1.30)"/>
+<use href="#block3" transform="translate(-147 -68) scale(1.17 1.19)"/>
+<use href="#block0" transform="translate(-147 -24) scale(1.17 1.11)"/>
+<use href="#block2" transform="translate(-147 17) scale(1.17 1.03)"/>
+<use href="#block2" transform="translate(-147 55) scale(1.17 0.89)"/>
+<use href="#block1" transform="translate(-85 -274) scale(0.98 1.00)"/>
+<use href="#block0" transform="translate(-85 -237) scale(0.98 1.03)"/>
+<use href="#block2" transform="translate(-85 -199) scale(0.98 1.19)"/>
+<use href="#block2" transform="translate(-85 -155) scale(0.98 1.05)"/>
+<use href="#block4" transform="translate(-85 -116) scale(0.98 1.30)"/>
+<use href="#block4" transform="translate(-85 -68) scale(0.98 1.19)"/>
+<use href="#block1" transform="translate(-85 -24) scale(0.98 1.11)"/>
+<use href="#block1" transform="translate(-85 17) scale(0.98 1.03)"/>
+<use href="#block1" transform="translate(-85 55) scale(0.98 0.89)"/>
+<use href="#block4" transform="translate(-85 88) scale(0.98 0.92)"/>
+<use href="#block2" transform="translate(-33 -274) scale(1.09 1.00)"/>
+<use href="#block4" transform="translate(-33 -237) scale(1.09 1.03)"/>
+<use href="#block0" transform="translate(-33 -199) scale(1.09 1.19)"/>
+<use href="#block2" transform="translate(-33 -155) scale(1.09 1.05)"/>
+<use href="#block0" transform="translate(-33 -116) scale(1.09 1.30)"/>
+<use href="#block1" transform="translate(-33 -68) scale(1.09 1.19)"/>
+<use href="#block2" transform="translate(-33 -24) scale(1.09 1.11)"/>
+<path fill="var(--lawn)" d="M-31 19h54v34h-54Z" />
+<path fill="var(--lawn)" d="M-31 57h54v29h-54Z" />
+<use href="#block3" transform="translate(-33 88) scale(1.09 0.92)"/>
+<use href="#block0" transform="translate(-33 122) scale(1.09 0.97)"/>
+<use href="#block1" transform="translate(25 -274) scale(0.98 1.00)"/>
+<use href="#block2" transform="translate(25 -237) scale(0.98 1.03)"/>
+<use href="#block4" transform="translate(25 -199) scale(0.98 1.19)"/>
+<use href="#block1" transform="translate(25 -155) scale(0.98 1.05)"/>
+<use href="#block2" transform="translate(25 -116) scale(0.98 1.30)"/>
+<use href="#block4" transform="translate(25 -68) scale(0.98 1.19)"/>
+<use href="#block2" transform="translate(25 -24) scale(0.98 1.11)"/>
+<use href="#block1" transform="translate(25 17) scale(0.98 1.03)"/>
+<use href="#block4" transform="translate(25 55) scale(0.98 0.89)"/>
+<use href="#block3" transform="translate(25 88) scale(0.98 0.92)"/>
+<use href="#block3" transform="translate(25 122) scale(0.98 0.97)"/>
+<use href="#block0" transform="translate(77 -274) scale(1.23 1.00)"/>
+<use href="#block2" transform="translate(77 -237) scale(1.23 1.03)"/>
+<use href="#block3" transform="translate(77 -199) scale(1.23 1.19)"/>
+<use href="#block4" transform="translate(77 -155) scale(1.23 1.05)"/>
+<use href="#block3" transform="translate(77 -116) scale(1.23 1.30)"/>
+<use href="#block4" transform="translate(77 -68) scale(1.23 1.19)"/>
+<use href="#block3" transform="translate(77 -24) scale(1.23 1.11)"/>
+<use href="#block1" transform="translate(77 17) scale(1.23 1.03)"/>
+<use href="#block1" transform="translate(77 55) scale(1.23 0.89)"/>
+<use href="#block3" transform="translate(77 88) scale(1.23 0.92)"/>
+<use href="#block4" transform="translate(77 122) scale(1.23 0.97)"/>
+<use href="#block0" transform="translate(77 158) scale(1.23 1.14)"/>
+<use href="#block1" transform="translate(142 -274) scale(1.06 1.00)"/>
+<use href="#block3" transform="translate(142 -237) scale(1.06 1.03)"/>
+<use href="#block3" transform="translate(142 -199) scale(1.06 1.19)"/>
+<use href="#block4" transform="translate(142 -155) scale(1.06 1.05)"/>
+<use href="#block3" transform="translate(142 -116) scale(1.06 1.30)"/>
+<use href="#block1" transform="translate(142 -68) scale(1.06 1.19)"/>
+<use href="#block2" transform="translate(142 -24) scale(1.06 1.11)"/>
+<use href="#block2" transform="translate(142 17) scale(1.06 1.03)"/>
+<use href="#block4" transform="translate(142 55) scale(1.06 0.89)"/>
+<use href="#block1" transform="translate(142 88) scale(1.06 0.92)"/>
+<use href="#block0" transform="translate(142 122) scale(1.06 0.97)"/>
+<use href="#block4" transform="translate(142 158) scale(1.06 1.14)"/>
+<use href="#block3" transform="translate(198 -274) scale(0.94 1.00)"/>
+<use href="#block2" transform="translate(198 -237) scale(0.94 1.03)"/>
+<use href="#block0" transform="translate(198 -199) scale(0.94 1.19)"/>
+<use href="#block2" transform="translate(198 -155) scale(0.94 1.05)"/>
+<use href="#block2" transform="translate(198 -116) scale(0.94 1.30)"/>
+<use href="#block0" transform="translate(198 -68) scale(0.94 1.19)"/>
+<use href="#block1" transform="translate(198 -24) scale(0.94 1.11)"/>
+<use href="#block2" transform="translate(198 17) scale(0.94 1.03)"/>
+<use href="#block4" transform="translate(248 -274) scale(1.21 1.00)"/>
+<use href="#block2" transform="translate(248 -237) scale(1.21 1.03)"/>
+<use href="#block1" transform="translate(248 -199) scale(1.21 1.19)"/>
+<use href="#block1" transform="translate(248 -155) scale(1.21 1.05)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-373 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-310 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-248 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-196 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-147 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-85 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-33 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M25 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M77 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M142 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M198 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M248 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M312 -274v548" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-373 -274h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 -237h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 -199h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 -155h747" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-373 -116h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 -68h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 -24h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 17h747" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-373 55h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 88h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 122h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 158h747" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-373 200h747" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-373 235h747" />
+</g></g>
+<clipPath id="clip8"><path d="M885 294L980 436V181L974 39L804 207Z"/></clipPath>
+<g clip-path="url(#clip8)"><g transform="translate(911 241) rotate(12) scale(1)">
+<path fill="var(--plot)" d="M-600-600H600V600H-600Z" />
+<use href="#block1" transform="translate(-221 -175) scale(1.13 1.00)"/>
+<use href="#block0" transform="translate(-221 -138) scale(1.13 0.97)"/>
+<use href="#block2" transform="translate(-221 -102) scale(1.13 1.19)"/>
+<use href="#block1" transform="translate(-221 -58) scale(1.13 1.05)"/>
+<use href="#block0" transform="translate(-221 -19) scale(1.13 0.86)"/>
+<use href="#block2" transform="translate(-221 13) scale(1.13 1.24)"/>
+<use href="#block2" transform="translate(-221 59) scale(1.13 0.89)"/>
+<use href="#block4" transform="translate(-221 92) scale(1.13 1.30)"/>
+<use href="#block4" transform="translate(-221 140) scale(1.13 0.97)"/>
+<path fill="var(--lawn)" d="M-159 -173h44v33h-44Z" />
+<use href="#block0" transform="translate(-161 -138) scale(0.91 0.97)"/>
+<use href="#block1" transform="translate(-161 -102) scale(0.91 1.19)"/>
+<use href="#block2" transform="translate(-161 -58) scale(0.91 1.05)"/>
+<use href="#block4" transform="translate(-161 -19) scale(0.91 0.86)"/>
+<use href="#block2" transform="translate(-161 13) scale(0.91 1.24)"/>
+<use href="#block0" transform="translate(-161 59) scale(0.91 0.89)"/>
+<use href="#block2" transform="translate(-161 92) scale(0.91 1.30)"/>
+<use href="#block0" transform="translate(-161 140) scale(0.91 0.97)"/>
+<use href="#block1" transform="translate(-113 -175) scale(0.96 1.00)"/>
+<use href="#block0" transform="translate(-113 -138) scale(0.96 0.97)"/>
+<use href="#block3" transform="translate(-113 -102) scale(0.96 1.19)"/>
+<use href="#block1" transform="translate(-113 -58) scale(0.96 1.05)"/>
+<use href="#block0" transform="translate(-113 -19) scale(0.96 0.86)"/>
+<use href="#block1" transform="translate(-113 13) scale(0.96 1.24)"/>
+<use href="#block1" transform="translate(-113 59) scale(0.96 0.89)"/>
+<use href="#block0" transform="translate(-113 92) scale(0.96 1.30)"/>
+<use href="#block4" transform="translate(-113 140) scale(0.96 0.97)"/>
+<use href="#block0" transform="translate(-62 -175) scale(0.98 1.00)"/>
+<use href="#block4" transform="translate(-62 -138) scale(0.98 0.97)"/>
+<use href="#block2" transform="translate(-62 -102) scale(0.98 1.19)"/>
+<use href="#block3" transform="translate(-62 -58) scale(0.98 1.05)"/>
+<use href="#block3" transform="translate(-62 -19) scale(0.98 0.86)"/>
+<use href="#block3" transform="translate(-62 13) scale(0.98 1.24)"/>
+<use href="#block2" transform="translate(-62 59) scale(0.98 0.89)"/>
+<use href="#block0" transform="translate(-62 92) scale(0.98 1.30)"/>
+<use href="#block0" transform="translate(-62 140) scale(0.98 0.97)"/>
+<use href="#block1" transform="translate(-10 -175) scale(1.17 1.00)"/>
+<use href="#block0" transform="translate(-10 -138) scale(1.17 0.97)"/>
+<use href="#block2" transform="translate(-10 -102) scale(1.17 1.19)"/>
+<use href="#block1" transform="translate(-10 -58) scale(1.17 1.05)"/>
+<use href="#block3" transform="translate(-10 -19) scale(1.17 0.86)"/>
+<use href="#block1" transform="translate(-10 13) scale(1.17 1.24)"/>
+<use href="#block2" transform="translate(-10 59) scale(1.17 0.89)"/>
+<use href="#block4" transform="translate(-10 92) scale(1.17 1.30)"/>
+<use href="#block2" transform="translate(-10 140) scale(1.17 0.97)"/>
+<use href="#block0" transform="translate(52 13) scale(1.13 1.24)"/>
+<use href="#block1" transform="translate(52 59) scale(1.13 0.89)"/>
+<use href="#block3" transform="translate(52 92) scale(1.13 1.30)"/>
+<use href="#block2" transform="translate(52 140) scale(1.13 0.97)"/>
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-221 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-161 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-113 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-62 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-10 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M52 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M112 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M172 -175v351" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-221 -175h442" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-221 -138h442" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-221 -102h442" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-221 -58h442" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-221 -19h442" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-221 13h442" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-221 59h442" />
+<path fill="none" stroke="var(--road)" stroke-width="2.8" d="M-221 92h442" />
+<path fill="none" stroke="var(--road)" stroke-width="4.7" d="M-221 140h442" />
+</g></g>
+<path fill="none" stroke="var(--roadline)" stroke-width="10" d="M-50 344 Q71 288 129 247 T245 116 L356 -50" />
+<path fill="none" stroke="var(--road)" stroke-width="8" d="M-50 344 Q71 288 129 247 T245 116 L356 -50" />
+<path fill="none" stroke="var(--roadline)" stroke-width="10" d="M456 -50 L513 72 Q534 116 601 140 L790 193 Q826 203 859 254 L980 436" />
+<path fill="none" stroke="var(--road)" stroke-width="8" d="M456 -50 L513 72 Q534 116 601 140 L790 193 Q826 203 859 254 L980 436" />
+<path fill="none" stroke="var(--roadline)" stroke-width="10" d="M-50 473 L181 458 Q278 452 348 430 L573 361 Q619 347 688 362 L980 427" />
+<path fill="none" stroke="var(--road)" stroke-width="8" d="M-50 473 L181 458 Q278 452 348 430 L573 361 Q619 347 688 362 L980 427" />
+<path fill="none" stroke="var(--roadline)" stroke-width="10" d="M297 640 L432 460 Q457 430 459 370 L462 268 Q462 239 443 215 L306 -50" />
+<path fill="none" stroke="var(--road)" stroke-width="8" d="M297 640 L432 460 Q457 430 459 370 L462 268 Q462 239 443 215 L306 -50" />
+<clipPath id="park0"><path d="M-10 0H146L136 41Q123 81 60 105L9 121Q-4 125-10 141Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M-10 0H146L136 41Q123 81 60 105L9 121Q-4 125-10 141Z" />
+<g clip-path="url(#park0)">
+<path fill="var(--trees)" d="M19 0 19 7 16 16 12 19 4 20 -3 23 -12 15 -15 15 -18 8 -20 0 -23 -6 -16 -13 -11 -19 -4 -24 4 -19 11 -19 16 -11 20 -8z" />
+<path fill="var(--trees)" d="M10 31 11 35 10 38 5 42 2 43 -2 40 -6 42 -7 38 -11 35 -11 31 -11 27 -8 23 -6 22 -2 19 2 22 5 23 10 23 9 27z" />
+<path fill="var(--trees)" d="M11 62 11 67 11 70 5 74 2 75 -2 74 -5 73 -11 70 -12 66 -10 62 -10 58 -9 55 -7 53 -2 51 2 48 6 51 8 53 13 58z" />
+<path fill="var(--trees)" d="M17 93 17 98 11 101 7 108 2 110 -3 107 -7 108 -14 103 -13 99 -14 93 -16 88 -13 84 -9 81 -3 78 3 80 7 81 11 84 13 88z" />
+<path fill="var(--trees)" d="M40 0 39 6 37 11 32 12 28 16 23 16 17 14 13 9 10 4 9 0 11 -5 14 -11 17 -13 22 -12 28 -15 32 -12 35 -9 38 -6z" />
+<path fill="var(--trees)" d="M37 31 35 35 34 40 32 42 27 43 23 42 19 41 16 38 13 35 13 31 13 27 15 24 18 18 23 19 27 19 31 18 36 22 38 26z" />
+<path fill="var(--trees)" d="M37 62 37 65 35 70 32 71 27 75 23 74 18 71 16 69 12 66 13 62 14 57 15 54 18 53 23 51 27 49 30 52 33 54 36 58z" />
+<path fill="var(--trees)" d="M50 93 47 101 40 106 38 112 29 117 21 119 12 113 5 107 6 101 3 93 1 84 8 80 13 73 20 70 29 70 35 74 45 77 50 85z" />
+<path fill="var(--trees)" d="M72 0 70 6 66 14 60 14 54 21 47 15 41 17 36 13 33 6 29 0 30 -6 37 -12 40 -14 46 -16 53 -16 61 -18 65 -12 66 -7z" />
+<path fill="var(--trees)" d="M65 31 63 35 61 40 56 42 53 45 47 44 43 44 41 39 38 36 36 31 39 27 41 22 43 21 47 18 52 16 58 20 59 22 62 26z" />
+<path fill="var(--trees)" d="M72 62 70 68 68 74 61 79 54 79 46 81 41 79 33 74 30 70 30 62 29 54 36 49 38 43 46 40 53 41 60 42 63 47 72 55z" />
+<path fill="var(--trees)" d="M64 93 60 97 58 102 56 102 52 105 48 106 43 104 40 101 38 97 39 93 39 88 41 85 45 81 48 83 52 80 57 84 59 85 63 89z" />
+<path fill="var(--trees)" d="M94 0 91 6 90 12 85 17 78 15 72 20 66 15 63 10 59 6 56 0 61 -7 61 -12 65 -15 72 -16 78 -15 84 -18 88 -11 94 -7z" />
+<path fill="var(--trees)" d="M91 31 89 35 85 42 83 45 78 44 72 46 67 43 63 41 61 37 57 31 60 27 64 21 67 17 72 17 78 17 83 19 85 19 91 25z" />
+<path fill="var(--trees)" d="M96 62 95 71 93 78 87 81 79 86 71 87 63 80 60 78 52 70 53 62 52 53 54 45 62 42 70 40 79 43 86 43 93 49 94 54z" />
+<path fill="var(--trees)" d="M92 93 95 99 91 104 83 107 78 113 71 114 66 111 62 106 59 100 53 93 58 87 60 81 64 76 72 77 78 77 85 74 92 81 91 86z" />
+<path fill="var(--trees)" d="M126 0 120 9 118 12 113 18 105 23 96 19 89 22 81 16 75 7 73 0 81 -8 82 -13 90 -16 95 -25 104 -25 113 -16 116 -15 119 -8z" />
+<path fill="var(--trees)" d="M122 31 121 38 115 48 112 52 104 57 95 57 87 50 84 44 77 38 80 31 78 24 82 15 88 14 97 6 104 11 113 10 119 17 125 23z" />
+<path fill="var(--trees)" d="M117 62 114 67 115 74 109 76 103 80 97 78 91 77 86 75 85 68 81 62 83 57 89 49 91 47 97 43 103 48 108 49 112 52 114 57z" />
+<path fill="var(--trees)" d="M116 93 113 98 110 104 108 105 102 105 98 110 93 105 91 104 88 98 83 93 87 88 90 84 93 79 97 79 102 79 108 82 110 85 112 88z" />
+<path fill="var(--trees)" d="M141 0 139 5 136 11 133 16 128 19 122 17 118 16 112 10 111 6 109 0 111 -6 111 -12 117 -15 122 -15 128 -14 133 -14 137 -13 142 -5z" />
+<path fill="var(--trees)" d="M139 31 138 36 134 39 132 45 127 44 123 44 118 43 114 40 111 35 111 31 112 27 115 22 117 19 123 15 127 18 132 20 134 21 138 26z" />
+<path fill="var(--trees)" d="M136 62 136 65 133 68 129 71 127 71 123 73 119 72 117 69 114 66 115 62 116 58 117 56 120 53 123 52 127 52 129 53 132 55 136 58z" />
+<path fill="var(--trees)" d="M137 93 137 97 135 99 130 104 127 103 123 103 119 101 115 101 113 96 116 93 114 90 118 86 119 84 123 82 127 81 130 85 133 87 136 89z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M10-11 Q58 2 61 46T109 87 M-7 92L35 61 75 31T122-10 M36 60Q54 102 33 142 M136 33L80 48T45 36" />
+</g>
+<clipPath id="park1"><path d="M82 135Q96 118 129 116L232 90L256 124L185 212L109 188Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M82 135Q96 118 129 116L232 90L256 124L185 212L109 188Z" />
+<g clip-path="url(#park1)">
+<path fill="var(--trees)" d="M111 133 107 140 104 146 99 150 94 152 86 154 81 147 77 145 70 139 70 133 71 127 76 122 81 118 86 114 93 116 101 118 104 120 108 127z" />
+<path fill="var(--trees)" d="M138 124 139 130 137 133 131 139 125 138 119 141 114 141 110 135 106 129 106 124 108 118 110 115 114 108 119 109 125 110 131 109 133 113 136 119z" />
+<path fill="var(--trees)" d="M255 102 254 112 255 121 244 130 236 135 225 126 214 124 205 118 205 111 198 102 200 93 206 80 215 80 224 74 236 73 243 81 255 84 253 91z" />
+<path fill="var(--trees)" d="M194 192 191 198 191 204 183 206 177 208 169 213 164 208 157 207 152 199 155 192 153 186 156 179 164 174 170 174 176 174 183 174 188 177 193 185z" />
+<path fill="var(--trees)" d="M216 198 213 204 213 210 206 215 201 217 195 215 189 214 184 209 179 204 183 198 180 191 185 187 191 182 195 181 201 183 206 185 209 187 214 191z" />
+<path fill="var(--trees)" d="M166 174 168 178 165 182 163 184 159 183 155 183 152 184 149 180 147 178 147 174 147 170 150 168 151 166 155 163 159 163 162 166 165 167 168 171z" />
+<path fill="var(--trees)" d="M128 181 127 187 128 191 121 195 116 196 110 200 104 198 100 192 99 187 98 181 94 176 100 171 105 165 110 166 116 165 122 168 127 172 129 175z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M102 129L191 207M126 194L225 96 M145 105L219 168 M87 153L166 155 170 179T228 172" />
+</g>
+<path fill="var(--river)" stroke="var(--waterline)" stroke-width="1" d="M160 133Q172 111 199 115T207 134Q193 143 195 156T173 162T160 133Z" />
+<clipPath id="park2"><path d="M535 -23L597 11L565 92Q558 129 519 93L464-16Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M535 -23L597 11L565 92Q558 129 519 93L464-16Z" />
+<g clip-path="url(#park2)">
+<path fill="var(--trees)" d="M567 10 565 21 565 33 555 39 543 36 533 40 521 33 513 26 509 22 512 10 513 0 516 -10 522 -15 532 -16 543 -20 554 -16 563 -7 564 1z" />
+<path fill="var(--trees)" d="M553 74 552 81 552 86 545 92 539 93 532 95 525 91 520 85 517 80 517 74 520 67 521 60 528 56 532 55 539 52 545 60 553 61 553 66z" />
+<path fill="var(--trees)" d="M587 30 585 35 584 40 579 45 575 43 569 47 564 45 560 39 557 36 558 30 557 25 558 22 564 19 569 17 574 15 579 17 582 21 587 24z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M545-5L523 95 M504 44L559 64T582 57" />
+</g>
+<clipPath id="park3"><path d="M744 195L788 202Q825 209 842 239L894 314L839 357L776 315L741 255Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M744 195L788 202Q825 209 842 239L894 314L839 357L776 315L741 255Z" />
+<g clip-path="url(#park3)">
+<path fill="var(--trees)" d="M763 206 762 215 756 222 745 226 738 228 728 228 719 233 716 223 712 216 707 206 708 199 710 188 718 183 729 177 737 177 747 187 753 191 757 197z" />
+<path fill="var(--trees)" d="M785 219 787 229 781 232 774 241 768 240 759 247 749 240 745 236 742 227 741 219 736 211 746 205 751 198 759 197 767 191 776 196 781 200 786 211z" />
+<path fill="var(--trees)" d="M844 228 843 234 837 238 834 244 827 246 821 244 815 242 809 238 808 234 809 228 806 221 809 217 815 215 821 212 827 209 833 215 838 215 841 221z" />
+<path fill="var(--trees)" d="M845 312 837 322 836 331 828 340 818 336 809 341 801 333 794 330 784 321 789 312 792 301 794 297 799 288 809 282 819 282 829 288 833 294 844 302z" />
+<path fill="var(--trees)" d="M893 320 895 327 893 334 885 343 875 344 867 344 857 345 852 334 846 328 842 320 845 312 853 306 859 297 866 297 875 295 882 296 889 304 895 310z" />
+<path fill="var(--trees)" d="M856 349 854 356 851 360 845 364 840 367 834 367 829 365 825 362 821 355 822 349 819 343 821 338 829 332 834 332 841 334 845 334 852 339 855 343z" />
+<path fill="var(--trees)" d="M891 276 893 283 889 286 885 292 878 291 872 295 866 292 862 289 856 282 856 276 858 270 863 264 866 259 872 261 878 261 885 259 888 264 891 269z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M737 248Q774 230 805 286T879 326 M761 304L856 238 M762 190L840 355 M809 185L778 249Q790 278 820 257T894 245" />
+</g>
+<clipPath id="park4"><path d="M330 398Q329 384 344 381L450 347L446 413L418 493L338 469Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M330 398Q329 384 344 381L450 347L446 413L418 493L338 469Z" />
+<g clip-path="url(#park4)">
+<path fill="var(--trees)" d="M337 454 337 460 333 464 329 467 323 470 317 472 310 467 308 465 301 460 300 454 306 448 307 445 313 438 317 439 323 436 329 442 333 444 338 447z" />
+<path fill="var(--trees)" d="M455 374 457 380 451 385 448 388 442 392 436 392 430 390 427 384 422 380 422 374 426 368 427 363 432 361 436 360 441 357 446 360 452 362 456 369z" />
+<path fill="var(--trees)" d="M375 375 374 379 372 382 370 384 365 386 361 385 358 387 353 384 353 380 350 375 352 371 354 368 358 366 361 363 365 362 369 364 371 366 375 371z" />
+<path fill="var(--trees)" d="M412 487 409 493 404 499 399 504 394 508 388 508 381 504 375 498 371 495 371 487 375 481 377 473 381 470 388 470 394 472 400 472 407 474 409 482z" />
+<path fill="var(--trees)" d="M353 447 351 451 349 454 344 458 341 458 336 458 332 457 328 457 327 452 326 447 327 443 330 439 332 435 336 436 340 435 343 437 348 438 350 443z" />
+<path fill="var(--trees)" d="M453 458 450 464 445 470 442 471 437 473 431 476 426 472 420 470 420 463 417 458 418 452 422 447 426 442 431 439 437 444 444 443 449 448 449 453z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M327 428L383 427 440 410 M375 484L383 427 372 367 M351 362L383 427 419 490 M327 469L383 427 428 349" />
+</g>
+<path fill="var(--lawn)" stroke="var(--path)" stroke-width="3" d="M382 406A21 21 0 1 1 381 406Z" />
+<path fill="var(--river)" stroke="var(--waterline)" stroke-width="1" d="M382 416A11 11 0 1 1 381 416Z" />
+<clipPath id="park5"><path d="M757 603C759 560 800 570 826 543S849 448 953 479V619Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M757 603C759 560 800 570 826 543S849 448 953 479V619Z" />
+<g clip-path="url(#park5)">
+<path fill="var(--trees)" d="M802 500 801 505 802 512 797 515 791 517 785 517 779 512 777 510 771 505 769 500 774 495 777 489 780 488 785 485 791 483 797 486 802 488 805 495z" />
+<path fill="var(--trees)" d="M809 539 805 545 801 551 797 558 791 560 785 559 778 556 774 550 769 545 769 539 767 533 772 526 777 521 785 519 791 518 798 521 801 525 808 532z" />
+<path fill="var(--trees)" d="M816 578 810 586 808 594 803 603 792 600 784 600 773 605 770 598 762 587 759 578 764 570 765 558 773 554 783 550 792 551 801 558 806 562 811 570z" />
+<path fill="var(--trees)" d="M814 617 807 626 805 634 801 634 793 641 784 642 777 639 770 634 762 625 766 617 768 609 770 602 778 593 784 590 792 591 801 598 804 602 808 610z" />
+<path fill="var(--trees)" d="M805 656 805 661 801 665 795 670 791 671 785 673 781 670 778 665 776 661 773 656 776 651 776 645 780 644 786 643 791 639 796 645 798 646 801 651z" />
+<path fill="var(--trees)" d="M855 500 852 509 844 512 839 520 832 523 825 523 819 522 811 512 810 507 804 500 807 493 813 487 817 480 825 481 832 478 841 483 845 487 853 494z" />
+<path fill="var(--trees)" d="M859 539 857 550 851 561 846 560 834 567 824 565 816 569 805 559 802 550 803 539 802 527 808 521 814 517 825 509 834 506 846 516 856 518 862 528z" />
+<path fill="var(--trees)" d="M846 578 844 583 839 586 837 591 832 593 826 595 823 590 818 588 815 584 813 578 813 572 819 568 822 565 827 562 832 563 837 562 842 569 845 572z" />
+<path fill="var(--trees)" d="M865 617 857 628 853 638 845 643 834 642 823 647 813 641 807 639 795 627 803 617 797 606 804 598 814 590 824 584 834 586 846 592 851 601 856 606z" />
+<path fill="var(--trees)" d="M846 656 844 661 842 668 836 670 832 674 826 674 821 673 815 668 815 662 811 656 815 650 816 646 820 640 826 637 832 638 837 641 844 645 843 650z" />
+<path fill="var(--trees)" d="M896 500 888 507 888 514 883 518 874 519 866 522 857 518 853 516 845 507 848 500 849 493 855 487 859 477 866 477 874 476 883 480 885 485 894 492z" />
+<path fill="var(--trees)" d="M903 539 903 551 892 561 884 570 875 568 865 567 853 566 846 561 845 550 841 539 838 529 844 521 853 515 864 510 876 508 884 513 891 516 900 530z" />
+<path fill="var(--trees)" d="M895 578 894 587 884 592 880 597 874 601 867 599 859 599 850 591 847 584 851 578 847 571 851 561 860 559 866 558 873 554 882 559 887 564 888 570z" />
+<path fill="var(--trees)" d="M887 617 883 623 882 628 877 630 873 631 867 632 862 630 859 627 855 623 857 617 858 612 859 606 862 602 867 604 873 604 877 604 881 608 887 612z" />
+<path fill="var(--trees)" d="M901 656 894 664 892 672 885 685 876 689 864 688 853 678 844 673 838 668 836 656 837 647 846 639 853 634 865 629 875 623 885 630 892 640 896 645z" />
+<path fill="var(--trees)" d="M939 500 941 508 932 517 927 526 917 533 905 530 894 522 886 520 878 510 881 500 883 489 887 478 895 470 906 476 915 473 924 476 936 481 942 488z" />
+<path fill="var(--trees)" d="M940 539 939 548 935 555 923 564 916 570 907 562 898 566 888 557 887 548 886 539 881 530 888 519 897 513 907 512 916 516 923 516 930 523 934 528z" />
+<path fill="var(--trees)" d="M939 578 939 587 928 594 922 598 915 599 907 602 899 603 892 594 890 587 886 578 889 569 891 563 898 556 906 555 915 551 923 553 932 564 937 569z" />
+<path fill="var(--trees)" d="M929 617 925 623 923 628 918 633 914 631 908 632 904 630 897 627 893 622 896 617 896 612 898 606 902 601 908 603 914 600 920 601 923 606 925 612z" />
+<path fill="var(--trees)" d="M935 656 933 664 925 669 923 678 915 676 907 676 901 676 895 670 889 662 890 656 890 649 894 642 900 636 907 634 915 634 920 639 929 639 932 649z" />
+<path fill="var(--trees)" d="M979 500 975 508 971 516 964 524 956 530 947 526 938 525 929 518 929 511 925 500 929 492 930 484 939 480 948 471 956 470 967 475 973 481 973 493z" />
+<path fill="var(--trees)" d="M970 539 972 546 968 550 963 555 955 560 949 560 941 556 936 553 931 545 934 539 936 533 936 527 941 520 948 521 955 517 963 523 967 528 970 533z" />
+<path fill="var(--trees)" d="M969 578 970 585 968 591 960 595 955 600 949 595 944 596 935 592 933 584 935 578 934 571 936 567 941 560 949 559 956 562 962 559 967 564 969 572z" />
+<path fill="var(--trees)" d="M974 617 971 625 966 629 961 635 955 637 948 635 942 633 938 631 931 624 929 617 932 611 937 606 941 600 948 596 956 594 962 599 968 603 972 609z" />
+<path fill="var(--trees)" d="M972 656 974 663 970 668 961 674 956 679 949 679 943 676 935 668 935 663 934 656 931 649 934 641 942 641 948 639 955 634 961 637 969 643 969 648z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M760 603Q816 591 858 538T942 483 M813 615Q845 531 905 584T968 550 M864 475Q875 550 934 566" />
+</g>
+<clipPath id="park6"><path d="M-30 381L58 349L78 423L-10 445Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M-30 381L58 349L78 423L-10 445Z" />
+<g clip-path="url(#park6)">
+<path fill="var(--trees)" d="M30 362 32 370 23 374 19 382 12 387 5 382 -3 382 -10 378 -14 369 -17 362 -14 355 -9 347 -4 346 4 343 11 340 19 345 25 350 26 355z" />
+<path fill="var(--trees)" d="M43 400 36 408 35 414 27 425 20 427 12 427 2 424 -2 418 -8 407 -5 400 -9 392 0 386 3 382 12 376 20 375 30 376 35 387 36 392z" />
+<path fill="var(--trees)" d="M85 419 88 427 83 437 73 438 66 442 57 443 48 444 42 432 42 427 36 419 41 410 45 402 48 398 58 399 66 398 74 401 79 405 85 411z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M-11 428L67 379M20 355L45 445" />
+</g>
+<clipPath id="park7"><path d="M254 537L284 499L341 524L314 602L243 590Z"/></clipPath>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="3.5" d="M254 537L284 499L341 524L314 602L243 590Z" />
+<g clip-path="url(#park7)">
+<path fill="var(--trees)" d="M273 512 270 518 269 522 262 527 256 534 249 531 242 531 236 524 235 519 233 512 232 504 238 498 242 497 249 495 257 493 261 497 270 501 273 506z" />
+<path fill="var(--trees)" d="M354 514 352 522 347 529 342 531 336 532 328 539 320 536 312 528 312 522 309 514 310 507 312 502 319 495 328 492 336 496 344 497 350 499 350 506z" />
+<path fill="var(--trees)" d="M328 588 322 595 319 602 316 604 308 605 301 606 295 607 291 602 286 594 282 588 289 580 289 574 296 573 301 568 309 565 315 572 320 573 327 580z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M257 560L330 561M275 491L312 613" />
+</g>
+<clipPath id="park8"><path d="M347 59L421 36L441 122L365 142Z"/></clipPath>
+<path fill="var(--lawn)" stroke="var(--road)" stroke-width="3.5" d="M347 59L421 36L441 122L365 142Z" />
+<g clip-path="url(#park8)">
+<path fill="var(--trees)" d="M395 62 393 67 393 72 389 74 384 75 379 74 374 72 371 70 368 67 368 62 368 58 372 53 376 49 380 47 384 49 388 48 393 54 394 57z" />
+<path fill="var(--trees)" d="M432 47 431 52 428 55 424 59 420 61 416 61 412 58 408 56 407 51 407 47 405 43 408 38 412 37 416 37 420 33 424 35 429 39 428 42z" />
+<path fill="var(--trees)" d="M384 131 380 139 373 145 370 153 362 156 354 154 348 151 339 146 333 138 331 131 336 123 339 115 344 114 354 111 362 111 370 114 379 117 379 123z" />
+<path fill="var(--trees)" d="M459 106 460 111 457 114 453 117 448 119 443 118 439 116 435 116 435 111 431 106 433 101 437 97 438 95 443 94 448 92 453 95 456 96 457 101z" />
+<path fill="none" stroke="var(--path)" stroke-width="2" d="M338 70L437 44M358 128L451 108" />
+</g>
+<g transform="translate(392 88) rotate(-14)">
+<rect x="-34" y="-21" width="68" height="42" rx="21" fill="var(--field)" stroke="var(--path)" stroke-width="3"/>
+<path fill="none" stroke="var(--path)" stroke-width="0.8" d="M-21 -13h42v26h-42z M0 -13v26 M0 -4a4 4 0 1 1-.01 0 M-21-6h6v12h-6M21 -6h-6v12h6" />
+</g>
+<g transform="translate(815 268) rotate(48)">
+<rect x="-34" y="-21" width="68" height="42" rx="21" fill="var(--field)" stroke="var(--path)" stroke-width="3"/>
+<path fill="none" stroke="var(--path)" stroke-width="0.8" d="M-21 -13h42v26h-42z M0 -13v26 M0 -4a4 4 0 1 1-.01 0 M-21-6h6v12h-6M21 -6h-6v12h6" />
+</g>
+<path fill="var(--park)" stroke="var(--road)" stroke-width="4" d="M137 381C160 310 211 291 284 266L350 253L365 297L180 400Z" />
+<path fill="var(--lawn)" stroke="var(--road)" stroke-width="4" d="M474 324C569 291 561 212 595 193L616 238L540 333Z" />
+<path fill="var(--park)" d="M658 110Q686 71 669-12H745L747 98L672 131Z" />
+<path fill="var(--trees)" d="M204 490Q204 576 236 594L239 622H131L181 474Z" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M-10 194L99 254 Q128 267 152 262L378 204Q424 184 440 155L503 40L544 -28" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M-10 194L99 254 Q128 267 152 262L378 204Q424 184 440 155L503 40L544 -28" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M-20 516L137 518 Q241 518 256 459L319 277L244 108 L203 -10" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M-20 516L137 518 Q241 518 256 459L319 277L244 108 L203 -10" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M-15 125L80 179L254 201L419 169L553 94L632 -22" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M-15 125L80 179L254 201L419 169L553 94L632 -22" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M905 -20L799 198L730 343L682 485Q666 539 631 565L553 619" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M905 -20L799 198L730 343L682 485Q666 539 631 565L553 619" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M570 230L933 134M675 5L914 283L951 312M730 349L937 253" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M570 230L933 134M675 5L914 283L951 312M730 349L937 253" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M260 660L403 512Q447 471 499 481L739 551L928 481" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M260 660L403 512Q447 471 499 481L739 551L928 481" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M76 648L52 489L81 382L31 234L-30 210" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M76 648L52 489L81 382L31 234L-30 210" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M24 635L87 529L66 449L162 380L185 447" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M24 635L87 529L66 449L162 380L185 447" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M226 616L328 450L434 479L635 427L659 652" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M226 616L328 450L434 479L635 427L659 652" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M483 585L554 500L568 412L517 320L619 239L676 335L693 450L753 620" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M483 585L554 500L568 412L517 320L619 239L676 335L693 450L753 620" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M422 282L465 268L576 334L669 374L846 389L967 343" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M422 282L465 268L576 334L669 374L846 389L967 343" />
+<path fill="none" stroke="var(--roadline)" stroke-width="7.5" d="M484 547L710 472L977 452" />
+<path fill="none" stroke="var(--road)" stroke-width="5.5" d="M484 547L710 472L977 452" />
+<path fill="none" stroke="var(--roadline)" stroke-width="75" d="M137 664 C202 589 194 539 193 461 S218 350 304 322 C394 292 467 340 520 270 C567 207 527 151 651 144 C792 136 691 29 768 -51" />
+<path fill="none" stroke="var(--road)" stroke-width="73" d="M137 664 C202 589 194 539 193 461 S218 350 304 322 C394 292 467 340 520 270 C567 207 527 151 651 144 C792 136 691 29 768 -51" />
+<path fill="none" stroke="var(--lawn)" stroke-width="60" d="M137 664 C202 589 194 539 193 461 S218 350 304 322 C394 292 467 340 520 270 C567 207 527 151 651 144 C792 136 691 29 768 -51" />
+<path fill="none" stroke="var(--path)" stroke-width="55" d="M137 664 C202 589 194 539 193 461 S218 350 304 322 C394 292 467 340 520 270 C567 207 527 151 651 144 C792 136 691 29 768 -51" />
+<path fill="none" stroke="var(--waterline)" stroke-width="46" d="M137 664 C202 589 194 539 193 461 S218 350 304 322 C394 292 467 340 520 270 C567 207 527 151 651 144 C792 136 691 29 768 -51" />
+<path fill="none" stroke="var(--river)" stroke-width="44" d="M137 664 C202 589 194 539 193 461 S218 350 304 322 C394 292 467 340 520 270 C567 207 527 151 651 144 C792 136 691 29 768 -51" />
+<path fill="var(--park)" d="M649 142 C691 140 705 134 716 120Q686 147 649 142Z" />
+<path fill="var(--river)" d="M211 352C184 390 169 392 167 424S176 447 178 475Q196 447 211 352Z" />
+<path fill="var(--park)" stroke="var(--lawn)" stroke-width="1" d="M361 312C394 293 443 315 475 297C437 324 399 309 361 312Z" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M-60 408Q77 376 179 408L419 479Q438 485 453 506L520 624" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M190 -44L224 59L281 228L328 372L371 446L502 644" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M400 -22L465 145L485 234L513 329L586 511L637 658" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M-45 336L278 213Q301 206 323 204L614 174Q682 170 744 146L951 66" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M-9 24L108 96L215 165Q246 184 270 196L431 266Q453 275 481 272L770 239Q802 235 828 261L972 374" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M-12 574L187 551Q219 545 246 524L289 490Q322 461 401 450L618 407L932 376" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M775 633L739 459L713 354L614 223L563 151L496 -52" />
+<path fill="none" stroke="var(--roadline)" stroke-width="11" d="M890 670L844 395L875 242Q880 190 846 113L787 -30" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M-60 408Q77 376 179 408L419 479Q438 485 453 506L520 624" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M190 -44L224 59L281 228L328 372L371 446L502 644" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M400 -22L465 145L485 234L513 329L586 511L637 658" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M-45 336L278 213Q301 206 323 204L614 174Q682 170 744 146L951 66" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M-9 24L108 96L215 165Q246 184 270 196L431 266Q453 275 481 272L770 239Q802 235 828 261L972 374" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M-12 574L187 551Q219 545 246 524L289 490Q322 461 401 450L618 407L932 376" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M775 633L739 459L713 354L614 223L563 151L496 -52" />
+<path fill="none" stroke="var(--road)" stroke-width="8.8" d="M890 670L844 395L875 242Q880 190 846 113L787 -30" />
+<path fill="none" stroke="var(--edge)" stroke-width="12" d="M96-17L119 58 Q128 84 162 90L301 112Q334 117 377 135L486 183Q516 198 538 221L669 358Q694 387 743 406L894 444L981 461" />
+<path fill="none" stroke="var(--edge)" stroke-width="12" d="M-20 271L69 306Q97 315 131 319L226 331Q282 338 316 357L467 437Q493 451 538 451L737 450Q784 450 811 426L878 363Q919 314 961 324" />
+<path fill="none" stroke="var(--artery)" stroke-width="10" d="M96-17L119 58 Q128 84 162 90L301 112Q334 117 377 135L486 183Q516 198 538 221L669 358Q694 387 743 406L894 444L981 461" />
+<path fill="none" stroke="var(--white)" stroke-width="1.5" d="M96-17L119 58 Q128 84 162 90L301 112Q334 117 377 135L486 183Q516 198 538 221L669 358Q694 387 743 406L894 444L981 461" />
+<path fill="none" stroke="var(--artery)" stroke-width="10" d="M-20 271L69 306Q97 315 131 319L226 331Q282 338 316 357L467 437Q493 451 538 451L737 450Q784 450 811 426L878 363Q919 314 961 324" />
+<path fill="none" stroke="var(--white)" stroke-width="1.5" d="M-20 271L69 306Q97 315 131 319L226 331Q282 338 316 357L467 437Q493 451 538 451L737 450Q784 450 811 426L878 363Q919 314 961 324" />
+<circle cx="275" cy="212" r="9" stroke="var(--road)" stroke-width="4.5" fill="var(--park)"/>
+<circle cx="328" cy="369" r="9" stroke="var(--road)" stroke-width="4.5" fill="var(--park)"/>
+<circle cx="518" cy="446" r="9" stroke="var(--road)" stroke-width="4.5" fill="var(--park)"/>
+<circle cx="844" cy="384" r="9" stroke="var(--road)" stroke-width="4.5" fill="var(--park)"/>
+<circle cx="479" cy="274" r="9" stroke="var(--road)" stroke-width="4.5" fill="var(--park)"/>
+<circle cx="741" cy="445" r="9" stroke="var(--road)" stroke-width="4.5" fill="var(--park)"/>
+</svg>

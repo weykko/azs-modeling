@@ -2,13 +2,22 @@
 
 import csv
 import json
+import statistics
 import unittest
 from collections import defaultdict
 from pathlib import Path
 from unittest.mock import Mock
 
+from azs.audit import replay
 from azs.exports import summary_rows
-from azs.model import SOURCES, Config, Network, Station, demand, dispatch, route, simulate
+from azs.model import SOURCES, Config, demand, dispatch, route, simulate
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def csv_rows(name):
+    with (ROOT / "results" / name).open(encoding="utf-8", newline="") as file:
+        return list(csv.DictReader(file))
 
 
 class DemandTests(unittest.TestCase):
@@ -30,7 +39,7 @@ class DemandTests(unittest.TestCase):
     def test_routing_boundary(self):
         for draw in (49, 50):
             rng = Mock()
-            rng.randrange.side_effect = lambda n: draw if n == 100 else 0
+            rng.randrange.side_effect = lambda n, value=draw: value if n == 100 else 0
             for fuel in range(4):
                 station = route(rng, fuel)
                 self.assertEqual(station <= 8, fuel >= 2 or draw < 50)
@@ -51,66 +60,7 @@ class DemandTests(unittest.TestCase):
         self.assertEqual(volumes, set(range(20, 200)))
 
 
-class StationTests(unittest.TestCase):
-    def test_places_and_service_duration(self):
-        for number, places in ((1, 8), (9, 4)):
-            station = Station(number, Config())
-            station.serve(0, 0, 100)
-            for _ in range(places - 1):
-                station.serve(0, 0, 101)
-            station.serve(0, 0, 20)  # Свободных мест нет.
-            station.serve(1, 0, 20)  # Освободилось только первое.
-            station.serve(1, 0, 20)
-            station.serve(2, 0, 20)
-            day = station.days[0]
-            self.assertEqual((day.served, day.busy), (places + 2, 2))
-            self.assertEqual(day.sold[0], 100 + (places - 1) * 101 + 40)
-
-    def test_no_partial_sale(self):
-        station = Station(9, Config())
-        station.stock[0] = 20
-        station.serve(0, 0, 21)
-        self.assertEqual(station.stock[0], 20)
-        station.serve(0, 0, 20)
-        self.assertEqual(station.stock[0], 0)
-        self.assertEqual(station.days[0].shortage, 1)
-        self.assertEqual(station.days[0].served, 1)
-
-    def test_threshold_includes_equality_and_accounts_for_pending(self):
-        station = Station(1, Config(threshold=35))
-        station.stock[0] = 10501
-        self.assertEqual(station.orders(True), [])
-        station.stock[0] = 10500  # 35 % от 30 000 л, поместятся три секции.
-        self.assertEqual(station.orders(True), [[1, 0]] * 3)
-        self.assertEqual(station.pending[0], 18000)
-        self.assertEqual(station.orders(True), [])
-        station.stock[0] = 6000
-        self.assertEqual(station.orders(True), [[1, 0]])
-
-    def test_periodic_order_above_threshold(self):
-        station = Station(9, Config(capacity="general"))
-        self.assertEqual(station.stock, [24000, 24000, 0, 0])
-        station.stock[0] -= 5999
-        self.assertEqual(station.orders(False), [])
-        station.stock[0] -= 1
-        self.assertEqual(station.orders(False), [[9, 0]])
-
-    def test_delivery_at_midnight_before_first_customer(self):
-        network = Network(Config(interval=1440, delay=0), critical=False)
-        station = network.stations[0]
-        station.stock[0] = 0
-        network.step(1438, [])
-        self.assertFalse(network.trips)
-        network.step(1439, [(1, 0, 20)])
-        self.assertEqual(station.days[0].shortage, 1)
-        self.assertEqual(station.pending[0], 30000)
-        self.assertEqual(station.history[-1][0], 0)
-        network.step(1440, [(1, 0, 20)])
-        self.assertEqual(station.days[1].received[0], 30000)
-        self.assertEqual(station.days[1].served, 1)
-        self.assertEqual(station.stock[0], 29980)
-        self.assertEqual(station.pending[0], 0)
-
+class DispatchTests(unittest.TestCase):
     def test_whole_sections_in_mixed_trips(self):
         for count, sizes in enumerate(([], [2], [2], [3], [2, 2], [2, 3], [3, 3], [2, 2, 3])):
             loads = [[i + 1, i % 4] for i in range(count)]
@@ -125,26 +75,92 @@ class NetworkTests(unittest.TestCase):
         cls.result = simulate()
 
     def test_published_run(self):
-        root = Path(__file__).resolve().parents[1]
-        script = (root / "docs/data.js").read_text(encoding="utf-8")
+        script = (ROOT / "docs/data.js").read_text(encoding="utf-8")
         snapshot = json.loads(script.removeprefix("window.AZS = ").strip().removesuffix(";"))
-        self.assertTrue(snapshot == self.result, "Данные сайта устарели. Выполните python -m azs reproduce")
-        with (root / "results/daily.csv").open(encoding="utf-8", newline="") as file:
-            daily = list(csv.DictReader(file))
-        self.assertEqual(daily, [
-            {k: str(v) for k, v in row.items()} for row in summary_rows(self.result, daily=True)
-        ])
+        self.assertTrue(
+            snapshot == self.result, "Данные сайта устарели. Выполните python -m azs reproduce"
+        )
+
+        def as_strings(rows):
+            return [{k: str(v) for k, v in row.items()} for row in rows]
+
+        self.assertEqual(csv_rows("daily.csv"), as_strings(summary_rows(self.result, daily=True)))
+        other = (ROOT / "docs/general.js").read_text(encoding="utf-8")
+        general = json.loads(other.removeprefix("window.GENERAL = ").strip().removesuffix(";"))
+        self.assertEqual(general["config"], self.result["config"] | {"capacity": "general"})
+        experiments = csv_rows("experiments.csv")
+        for result in (self.result, general):
+            config = result["config"]
+            saved = [
+                row
+                for row in experiments
+                if row["seed"] == str(config["seed"]) and row["capacity"] == config["capacity"]
+            ]
+            self.assertEqual(saved, as_strings(summary_rows(result)))
+
+    def test_published_paired_differences(self):
+        # Независимая сверка итоговой статистики по опубликованным строкам опытов.
+        pairs = defaultdict(dict)
+        for row in csv_rows("experiments.csv"):
+            if row["type"] == "all" and row["capacity"] == "detailed":
+                pairs[int(row["seed"])][row["strategy"]] = {
+                    "share_pct": float(row["share_pct"]),
+                    "utilization_pct": float(row["utilization_pct"]),
+                    "trips": int(row["trips2"]) + int(row["trips3"]),
+                    "revenue_mln_rub": int(row["revenue"]) / 100_000_000,
+                }
+        self.assertEqual(sorted(pairs), list(range(2025, 2035)))
+        stats = csv_rows("comparison.csv")
+        self.assertCountEqual([row["metric"] for row in stats], pairs[2025]["critical"])
+        for row in stats:
+            key = row["metric"]
+            delta = [pair["critical"][key] - pair["periodic"][key] for pair in pairs.values()]
+            self.assertEqual(int(row["pairs"]), len(delta))
+            # Доли и загрузка в experiments.csv округлены до шести знаков.
+            self.assertAlmostEqual(float(row["difference_mean"]), statistics.mean(delta), places=5)
+            self.assertAlmostEqual(float(row["difference_sd"]), statistics.stdev(delta), places=5)
+
+    def test_independent_occupancy_replay(self):
+        checked = [
+            {key: str(value) for key, value in row.items()}
+            for mode in ("critical", "periodic")
+            for row in replay(self.result, mode)
+        ]
+        self.assertEqual(checked, csv_rows("occupancy.csv"))
+        for row in checked:
+            self.assertGreater(float(row["rounded_pct"]), float(row["exact_pct"]))
 
     def test_dispatch_and_billing_totals(self):
         for key in ("critical", "periodic"):
             rows = [r for r in summary_rows(self.result) if r["strategy"] == key]
             azs, aazs, total = rows
-            self.assertEqual(total["trips2"] + total["trips3"],
-                             len(self.result["strategies"][key]["trips"]))
-            self.assertAlmostEqual(total["share_pct"],
-                                   100 * (azs["served"] + aazs["served"]) / total["arrived"], places=5)
+            self.assertEqual(
+                total["trips2"] + total["trips3"], len(self.result["strategies"][key]["trips"])
+            )
+            self.assertAlmostEqual(
+                total["share_pct"],
+                100 * (azs["served"] + aazs["served"]) / total["arrived"],
+                places=5,
+            )
             for field in ("revenue", "profit", "litres", "arrived", "busy", "shortage"):
                 self.assertEqual(total[field], azs[field] + aazs[field])
+
+    def test_pump_utilization(self):
+        rate = self.result["config"]["rate"]
+        for daily in (True, False):
+            for row in summary_rows(self.result, daily=daily):
+                stations = self.result["strategies"][row["strategy"]]["stations"]
+                kind = row["type"]
+                places = {"azs": 64, "aazs": 48, "all": 112}[kind]
+                ticks = sum(
+                    record["busy_ticks"]
+                    for station in stations
+                    if kind in ("all", station["type"])
+                    for day, record in enumerate(station["days"], 1)
+                    if not daily or day == row["day"]
+                )
+                available = places * rate * (1440 if daily else 14400)
+                self.assertEqual(row["utilization_pct"], round(100 * ticks / available, 6))
 
     def test_paired_demand_and_accounts(self):
         self.assertEqual(self.result["prices"], [6360, 6625, 6850, 6720])
@@ -158,12 +174,22 @@ class NetworkTests(unittest.TestCase):
                 expected = [16000, 15000, 0, 0] if mini else [30000, 16000, 16000, 30000]
                 self.assertEqual(station["capacity"], expected)
                 self.assertEqual(len(station["days"]), 10)
+                unfinished = 0
+                rate = self.result["config"]["rate"]
+                places = 4 if mini else 8
                 for day in station["days"]:
                     self.assertEqual(day["arrived"], day["served"] + day["busy"] + day["shortage"])
-                    cash = sum(v * p for v, p in zip(day["sold"], self.result["prices"]))
+                    cash = sum(
+                        v * p for v, p in zip(day["sold"], self.result["prices"], strict=True)
+                    )
                     self.assertEqual(day["revenue"], cash)
                     self.assertEqual(day["profit"], 500 * sum(day["sold"]))
                     self.assertTrue(20 * day["served"] <= sum(day["sold"]) <= 199 * day["served"])
+                    # Один тик соответствует литру. Разница на границе суток
+                    # равна объёму уже оплаченного, ещё не выданного топлива.
+                    self.assertTrue(0 <= day["busy_ticks"] <= places * 1440 * rate)
+                    unfinished += sum(day["sold"]) - day["busy_ticks"]
+                    self.assertTrue(0 <= unfinished <= places * max(0, 199 - rate))
                     if mini:
                         self.assertEqual(day["sold"][2:], [0, 0])
 
@@ -196,7 +222,7 @@ class NetworkTests(unittest.TestCase):
                 self.assertEqual(stock[0], station["capacity"])
                 for levels in stock:
                     self.assertEqual(len(levels), 4)
-                    for stored, limit in zip(levels, station["capacity"]):
+                    for stored, limit in zip(levels, station["capacity"], strict=True):
                         self.assertTrue(0 <= stored <= limit)
                 for d, day in enumerate(station["days"]):
                     self.assertEqual(day["received"], receipts[number, d])

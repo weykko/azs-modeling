@@ -10,13 +10,20 @@
   <script src="mode.js" defer></script>
   <script src="data.js" defer></script>
   <script src="general.js" defer></script>
+  <link rel="stylesheet" href="map.css">
+  <script src="shared.js" defer></script>
+  <script src="pages/map.js" defer></script>
+  <script src="pages/stations.js" defer></script>
+  <script src="pages/supplies.js" defer></script>
+  <script src="pages/compare.js" defer></script>
+  <script src="dialogs.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <aside>
     <a class="brand" href="#overview"><img src="icon.svg" width="37" height="37" alt="">Сеть АЗС</a>
     <nav aria-label="Разделы">
-      <a href="#overview" data-icon="overview">Обзор</a>
+      <a href="#overview" data-icon="overview">Карта</a>
       <a href="#stations" data-icon="pump">Станции</a>
       <a href="#supplies" data-icon="truck">Поставки</a>
       <a href="#compare" data-icon="compare">Сравнение</a>
@@ -29,21 +36,23 @@
         <dt>Колонок</dt><dd>56</dd>
       </dl>
     </div>
+    <img class="model-art" alt="" src="station.svg">
     <button class="about" data-icon="info">О модели</button>
   </aside>
   <main>
     <header>
-      <h1 id="title" tabindex="-1">Обзор сети</h1>
+      <h1 id="title" tabindex="-1">Карта сети</h1>
       <div class="actions">
         <label class="period" data-icon="calendar">
           <select id="period" aria-label="Период"></select>
         </label>
-        <button id="options" data-icon="adjust"><span>Параметры</span></button>
+        <button id="options" aria-label="Параметры" data-icon="adjust"><span>Параметры</span></button>
         <button id="export" class="round" data-icon="download" aria-label="Скачать данные" title="Скачать данные"></button>
         <button class="about round" data-icon="info" aria-label="О модели"></button>
       </div>
     </header>
     <div class="context">
+      <span class="strategy-title">Снабжение</span>
       <div class="segmented" role="group" aria-label="Стратегия снабжения">
         <button data-mode="critical">По уровню</button>
         <button data-mode="periodic">По времени</button>

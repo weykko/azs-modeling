@@ -1,0 +1,28 @@
+[project]
+name = "azs-modeling"
+version = "2.0.0"
+description = "Парное моделирование стратегий снабжения сети АЗС"
+requires-python = ">=3.11"
+dependencies = [
+    "simpy==4.1.2",
+    "fastapi==0.168.3",
+    "pydantic==2.14.4",
+    "uvicorn==0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2",
+    "ruff==0.17.8",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["tmp", "out"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
