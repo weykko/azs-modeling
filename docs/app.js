@@ -9,28 +9,37 @@ function render() {
     if (a.hash === "#" + page) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
-  $("#period").value = day;
+  updatePeriod();
   $$("[data-mode]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === mode));
   const cfg = data.config;
-  $(".strategy-title").hidden = page === "compare";
-  $(".segmented").hidden = page === "compare";
+  document.body.dataset.page = page;
   const rules = [`Порог ${cfg.threshold} %`, `Интервал ${cfg.interval} мин`];
-  const text = [page === "compare" ? rules.join(" · ") : rules[Number(mode === "periodic")],
+  const text = [rules[Number(mode === "periodic")],
     `Доставка ${cfg.delay} мин`];
   if (cfg.capacity === "general") text.push("42 / 24 тыс. л");
   if (cfg.seed !== window.AZS.config.seed || cfg.rate !== window.AZS.config.rate)
     text.push(`Зерно ${cfg.seed} · ${cfg.rate} л/мин`);
   $("#rule").textContent = text.join(" · ");
-  $("#content").innerHTML = {overview, stations, supplies, compare}[page]();
+  const content = $("#content");
+  const opened = $$("main details").map(el => el.open);
+  const samePage = before.page === page;
+  content.innerHTML = {overview, stations, supplies, compare}[page]();
+  $("#side").replaceChildren(content.querySelector(".side-detail"));
   if (page === "overview") inspectStation();
   if (page === "stations" || page === "overview") {
     updateTime();
-    $("#timebar").oninput = event => {
+    function seek(value) {
       motion.cancel();
       stop();
-      hour = +event.target.value;
+      hour = value;
       updateTime();
-    };
+    }
+    if (page === "overview") {
+      $("#prev-hour").onclick = () => seek(hour - 1);
+      $("#next-hour").onclick = () => seek(hour + 1);
+      $("#show-results").onclick = showResults;
+    }
+    $("#timebar").oninput = event => seek(+event.target.value);
     $("#play").onclick = () => {
       motion.cancel();
       play();
@@ -45,6 +54,12 @@ function render() {
     journal();
     $("#destination").onchange = () => journal();
   }
+  if (samePage) {
+    $$("main details").forEach((el, i) => { el.open = Boolean(opened[i]); });
+  } else {
+    $("#workspace").scrollTop = 0;
+    $("#side").scrollTop = 0;
+  }
   motion.present(before);
 }
 
@@ -55,6 +70,8 @@ function selectDay(next) {
 }
 
 function navigate() {
+  closePeriod();
+  if ($("#results").open) $("#results").close();
   const key = location.hash.slice(1);
   page = Object.hasOwn(pages, key) ? key : "overview";
   render();
@@ -64,8 +81,6 @@ function navigate() {
 $$("[data-icon]").forEach(el => el.insertAdjacentHTML("afterbegin", icon(el.dataset.icon)));
 $$("[data-close]").forEach(b => b.onclick = () => b.closest("dialog").close());
 $$(".about").forEach(b => b.onclick = showModel);
-$("#period").innerHTML = choice(0, "10 дней") + days.map(d => choice(d, "День " + d)).join("");
-$("#period").onchange = event => selectDay(+event.target.value);
 $("#options").onclick = () => {
   stop();
   fillForm(data.config);
@@ -85,7 +100,17 @@ $$("[data-mode]").forEach(b => b.onclick = () => {
   mode = b.dataset.mode;
   render();
 });
-$("#content").onclick = event => {
+$("#report").onclick = event => {
+  const bar = event.target.closest("[data-day]");
+  if (bar) {
+    selectDay(day === +bar.dataset.day ? 0 : +bar.dataset.day);
+    showResults();
+    $("#report .bars").closest("details").open = true;
+    $(`#report [data-day="${bar.dataset.day}"]`).focus({preventScroll: true});
+  }
+};
+
+$("#content").onclick = $("#side").onclick = event => {
   const b = event.target.closest("button");
   if (!b) return;
   const d = b.dataset;
@@ -107,6 +132,7 @@ $("#content").onclick = event => {
     stationId = +d.station;
     render();
     $("#station").focus();
+    $("#workspace").scrollTop = 0;
     window.scrollTo(0, 0);
   }
   if (d.index) {
@@ -118,8 +144,8 @@ $("#content").onclick = event => {
     const isChart = b.closest(".bars");
     const section = b.closest("details");
     selectDay(day === +d.day ? 0 : +d.day);
-    if (section) $(".bars").closest("details").open = true;
-    $(`${isChart ? ".bars" : "table"} [data-day="${d.day}"]`)?.focus({preventScroll: true});
+    if (section) $("#content .daily").open = true;
+    $(`#content ${isChart ? ".bars" : "table"} [data-day="${d.day}"]`)?.focus({preventScroll: true});
   }
 };
 window.addEventListener("hashchange", navigate);

@@ -1,5 +1,67 @@
 "use strict";
 
+// Период общий для всех разделов. Меню не занимает место в потоке страницы.
+const periodButton = $("#period");
+const periodMenu = $("#period-menu");
+periodMenu.innerHTML = `<button data-period="0">Все 10 дней ${icon("check")}</button>
+  <div class="day-grid">${days.map(d =>
+    `<button data-period="${d}" aria-label="День ${d}">${d}</button>`).join("")}</div>`;
+
+function updatePeriod() {
+  $("#period span").textContent = day ? period() : "10 дней";
+  periodButton.setAttribute("aria-label", "Период, " + period());
+  $$("[data-period]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.period === day));
+}
+
+function closePeriod() {
+  periodMenu.hidden = true;
+  periodButton.setAttribute("aria-expanded", "false");
+}
+
+function positionPeriod() {
+  if (periodMenu.hidden) return;
+  const anchor = periodButton.getBoundingClientRect();
+  const left = anchor.left + (anchor.width - periodMenu.offsetWidth) / 2;
+  periodMenu.style.left = Math.max(8, Math.min(left, innerWidth - periodMenu.offsetWidth - 8)) + "px";
+  periodMenu.style.top = anchor.bottom + 14 + "px";
+}
+
+periodButton.onclick = () => {
+  if (!periodMenu.hidden) return closePeriod();
+  periodMenu.hidden = false;
+  periodButton.setAttribute("aria-expanded", "true");
+  positionPeriod();
+  periodMenu.querySelector('[aria-pressed="true"]').focus({preventScroll: true});
+};
+periodMenu.onclick = event => {
+  const b = event.target.closest("[data-period]");
+  if (!b) return;
+  closePeriod();
+  periodButton.focus({preventScroll: true});
+  if (day !== +b.dataset.period) selectDay(+b.dataset.period);
+};
+periodMenu.onkeydown = event => {
+  const move = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -5, ArrowDown: 5}[event.key];
+  if (!move) return;
+  event.preventDefault();
+  const index = +event.target.dataset.period;
+  const next = index === 0 && move > 0 ? 1 : Math.min(10, Math.max(0, index + move));
+  periodMenu.querySelector(`[data-period="${next}"]`).focus();
+};
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && !periodMenu.hidden) {
+    closePeriod();
+    periodButton.focus({preventScroll: true});
+  }
+});
+for (const type of ["pointerdown", "focusin"]) {
+  document.addEventListener(type, event => {
+    if (!periodMenu.hidden && !event.target.closest("#period, #period-menu")) closePeriod();
+  });
+}
+window.addEventListener("resize", positionPeriod);
+window.addEventListener("scroll", closePeriod);
+
 function openDetails(title, html) {
   stop();
   $("#detailTitle").textContent = title;

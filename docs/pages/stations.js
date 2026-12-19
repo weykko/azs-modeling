@@ -7,7 +7,7 @@ function stations() {
   if (!indices.includes(fuel)) fuel = 0;
   const total = aggregate([s]);
   const [from, to] = bounds();
-  return `<section class="station">
+  return `<div class="side-detail station">
     <div class="top">
       <select id="station" aria-label="Выбрать станцию">${list.map(item =>
         choice(item.id, nameOf(item.id), stationId)).join("")}</select>
@@ -15,30 +15,32 @@ function stations() {
     </div>
     <div class="tanks" role="group" aria-label="Показать динамику запаса">
       ${indices.map(i => `<button data-fuel="${i}" aria-pressed="${i === fuel}">
-        <b>${fuels[i]}</b><span class="tank"><i></i></span><span class="amount"></span>
+        <b>${fuels[i]}</b><span class="amount"></span><span class="tank"><i></i></span>
         <small>из ${num(s.capacity[i])} л</small></button>`).join("")}
     </div>
+  </div>
+  <section class="station">
     <div class="top"><h2>Запас ${fuels[fuel]}, л</h2><output id="time" for="timebar"></output></div>
     ${line(s, from, to)}
     <div class="controls">
       <button id="play" class="primary round" aria-label="Воспроизвести">${icon("play")}</button>
       <input type="range" id="timebar" min="${from}" max="${to}" value="${hour}" aria-label="Модельное время">
     </div>
-    <p>Остатки на границе каждого часа. ${mode === "critical" ? "Пунктир показывает порог заказа." : ""}</p>
+    ${mode === "critical" ? `<p class="threshold">Порог заказа · ${data.config.threshold} %</p>` : ""}
   </section>
   <section><h2>${nameOf(s.id)} · ${period().toLowerCase()}</h2>
     ${metrics([["Доля обслуженных", percent(total.share)], ["Загрузка мест", percent(total.utilization)], ["Выручка", cash(total.revenue)]])}
     ${fuelTable(total, indices)}
     <p>Валовая прибыль при марже 5 ₽/л — ${cash(total.profit)}.</p>
   </section>
-  <section><h2>Все станции</h2>
+  <details class="all-stations"><summary>Все станции</summary>
     ${table(["Станция", "Клиенты", "Обслужено", "Доля", "Нет мест", "Нет топлива", "Выручка"],
       list.map(item => {
         const a = aggregate([item]);
         return [`<button class="link" data-station="${item.id}">${nameOf(item.id)}</button>`,
           num(a.arrived), num(a.served), percent(a.share), num(a.busy), num(a.shortage), cash(a.revenue)];
       }), "Все станции")}
-  </section>`;
+  </details>`;
 }
 
 function line(s, from, to) {

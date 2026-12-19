@@ -15,7 +15,7 @@
     z-index: -1;
     inset: .2rem auto .2rem .2rem;
     width: calc(50% - .2rem);
-    border-radius: .67rem;
+    border-radius: inherit;
     background: var(--bg-cell);
     box-shadow: 0 1px 4px #0002;
     transition: transform .31s var(--spring);
@@ -28,22 +28,20 @@
   @media (hover: hover) {
     .site-title a:hover .icon, .score a:hover .icon { translate: 3px 0; }
   }
-  @media (min-width: 56.251rem) {
-    nav { position: relative; isolation: isolate; grid-auto-rows: 1fr; }
-    nav a[aria-current] { background: transparent; }
-    nav::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      inset: 0 0 auto;
-      height: calc((100% - 1.05rem) / 4);
-      background: var(--selected);
-      border-radius: .8rem;
-      transform: translateY(calc(var(--tab-index, 0) * (100% + .35rem)));
-      transition: transform .32s var(--ease-out);
-    }
+  nav { isolation: isolate; }
+  nav::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: var(--pad) auto var(--pad) var(--pad);
+    width: calc((100% - 2 * var(--pad)) / 4);
+    background: var(--selected);
+    border-radius: inherit;
+    transform: translateX(calc(var(--tab-index, 0) * 100%));
+    transition: transform .32s var(--ease-out);
   }
-
+  nav a[aria-current] { background: transparent; }
+  .arc { transition: stroke-dashoffset .17s linear; }
   /* Масштабируем вместе с предупреждением относительно точки привязки метки. */
   .city .marker { transform-origin: 0 0; }
   .marker span { transition: transform .25s var(--spring), box-shadow .24s var(--ease-out); }
@@ -57,6 +55,7 @@
     .stack { transform-origin: left center; }
   }
   details[open] > :not(summary) { animation: expand-row .25s var(--ease-out); }
+  #period-menu:not([hidden]) { animation: expand-row .18s var(--ease-out); }
 
   /* display и overlay позволяют диалогу закончить закрытие в верхнем слое. */
   dialog {

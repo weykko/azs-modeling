@@ -4,22 +4,24 @@ function supplies() {
   const total = shipping(run());
   const daily = days.map(d => shipping(run(), d));
   const twoLabel = "2 секции", threeLabel = "3 секции";
-  return `${metrics([["Рейсы", num(total.trips.length)], ["Заказано, л", num(total.loads * 6000)],
-    ["Свободных секций", num(total.empty)]])}
+  return `<div class="side-detail delivery-total"><h2>${period()}</h2>
+    ${metrics([["Рейсы", num(total.trips.length)], ["Заказано, л", num(total.loads * 6000)],
+    ["Свободных секций", num(total.empty)]])}</div>
   <section>
     <h2>Рейсы по дням</h2>
     ${bars(daily.map(d => [d.two, d.three]), [twoLabel, threeLabel], "")}
+    <details class="daily"><summary>Данные по дням</summary>
     ${table(["День", twoLabel, threeLabel, "Всего", "Заказано, л", "Получено, л"],
       daily.map((d, i) => [`<button class="link" data-day="${i+1}" aria-pressed="${day===i+1}">${i+1}</button>`,
         num(d.two), num(d.three), num(d.trips.length), num(d.loads * 6000),
         num(sum(aggregate(run().stations, i + 1).received))]), "Число рейсов за сутки")}
-    <p>Рейс учитывается в день заказа. Доставка занимает ${data.config.delay} мин. Поставка на границе суток относится к следующему дню.</p>
+    <p>Рейс учитывается в день заказа. Доставка занимает ${data.config.delay} мин. Поставка на границе суток относится к следующему дню.</p></details>
   </section>
   <section>
     <div class="top"><h2>Журнал рейсов</h2>
       <select id="destination" aria-label="Пункт назначения"><option value="0">Все станции</option>
       ${run().stations.map(s => choice(s.id, nameOf(s.id))).join("")}</select></div>
-    <p>В каждой загруженной секции 6 000 л. Время заказа указано на конец минуты.</p>
+    <p>В секции 6 000 л. Заказ учитывается в конце минуты.</p>
     <div id="journal"></div>
   </section>`;
 }

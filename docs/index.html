@@ -22,48 +22,47 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <aside>
-    <a class="brand" href="#overview"><img src="icon.svg" width="37" height="37" alt="">Сеть АЗС</a>
+  <aside class="toolbar">
+    <div class="identity">
+      <a class="brand" href="#overview"><img src="icon.svg" width="32" height="32" alt="">Сеть АЗС</a>
+      <button class="about round" data-icon="info" aria-label="О модели" title="О модели"></button>
+    </div>
     <nav aria-label="Разделы">
       <a href="#overview" data-icon="overview">Карта</a>
       <a href="#stations" data-icon="pump">Станции</a>
       <a href="#supplies" data-icon="truck">Поставки</a>
       <a href="#compare" data-icon="compare">Сравнение</a>
     </nav>
-    <div class="sidebar-info">
-      <h2>В сети</h2>
-      <dl>
-        <dt>АЗС</dt><dd>8</dd>
-        <dt>Мини-ААЗС</dt><dd>12</dd>
-        <dt>Колонок</dt><dd>56</dd>
-      </dl>
+    <div class="actions">
+      <button id="period" class="period" data-icon="calendar" aria-controls="period-menu" aria-expanded="false">
+        <span>10 дней</span>
+      </button>
+      <button id="options" class="round" aria-label="Параметры" title="Параметры" data-icon="adjust"></button>
+      <button id="export" class="round" data-icon="download" aria-label="Скачать данные" title="Скачать данные"></button>
     </div>
-    <img class="model-art" alt="" src="station.svg">
-    <button class="about" data-icon="info">О модели</button>
+    <div id="period-menu" role="group" aria-label="Период" hidden></div>
   </aside>
   <main>
-    <header>
-      <h1 id="title" tabindex="-1">Карта сети</h1>
-      <div class="actions">
-        <label class="period" data-icon="calendar">
-          <select id="period" aria-label="Период"></select>
-        </label>
-        <button id="options" aria-label="Параметры" data-icon="adjust"><span>Параметры</span></button>
-        <button id="export" class="round" data-icon="download" aria-label="Скачать данные" title="Скачать данные"></button>
-        <button class="about round" data-icon="info" aria-label="О модели"></button>
-      </div>
-    </header>
     <div class="context">
-      <span class="strategy-title">Снабжение</span>
       <div class="segmented" role="group" aria-label="Стратегия снабжения">
         <button data-mode="critical">По уровню</button>
         <button data-mode="periodic">По времени</button>
       </div>
       <span id="rule"></span>
     </div>
-    <div id="content"></div>
+    <div id="side"></div>
+    <div id="workspace">
+      <h1 id="title" tabindex="-1">Карта сети</h1>
+      <div id="content"></div>
+    </div>
     <noscript>Чтобы посмотреть результаты, включите JavaScript в браузере.</noscript>
   </main>
+  <dialog id="results" aria-labelledby="summaryTitle">
+    <div class="top"><h2 id="summaryTitle">Итоги сети</h2>
+      <button data-close data-icon="close" class="round" aria-label="Закрыть"></button>
+    </div>
+    <div id="report"></div>
+  </dialog>
   <dialog id="settings" aria-labelledby="configTitle">
     <div class="top"><h2 id="configTitle">Параметры модели</h2>
       <button data-close data-icon="close" class="round" aria-label="Закрыть"></button></div>

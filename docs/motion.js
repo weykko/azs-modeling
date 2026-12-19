@@ -50,7 +50,7 @@ const motion = (() => {
 
   function selectStation(before, pin) {
     reveal($(".site-title"), 4);
-    reveal($(".site-stats"), 4);
+    reveal($(".reserve"), 4);
     fills(before);
     animate(pin.querySelector("span"), [
       {scale: .88}, {scale: 1.09, offset: .54}, {scale: 1}
@@ -66,9 +66,8 @@ const motion = (() => {
     cancel();
     if (reduced.matches) return;
     if (changed) {
-      reveal($("#content"), 10);
-      reveal($("#title"), 4);
-      animate($("nav [aria-current] .icon"), [{scale: .9}, {scale: 1.1}, {scale: 1}], 300);
+      reveal($("#side"), 0);
+      if (page !== "overview") reveal($("#content"), 0);
       // Метки появляются от центра к краям карты один раз при открытии раздела.
       $$(".marker").forEach(pin => {
         const radius = Math.hypot(parseFloat(pin.style.left) - 50, parseFloat(pin.style.top) - 50);

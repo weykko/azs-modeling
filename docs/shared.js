@@ -2,6 +2,10 @@
 
 // Иконки построены на одной сетке и не требуют внешних ресурсов.
 const paths = {
+  check: "M5 12l4 4L19 6",
+  chevron: "M9 5l7 7-7 7",
+  previous: "M14 6l-6 6 6 6",
+  next: "M10 6l6 6-6 6",
   overview: "M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17",
   pump: "M2 21h14M4 21V5q0-2 2-2h6q2 0 2 2v16M4 11h10m0 2h2q1 0 1 1v3a2 2 0 0 0 4 0V8l-4-4m4 7h-1q-2 0-2-2V6",
   truck: "M3 17H2V6h13v11H8m7-8h4l3 4v4h-1m-5 0h-1m-7 0a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Zm13 0a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Z",
@@ -115,6 +119,11 @@ function updateTime() {
     `День ${Math.floor(hour / 24) + 1}, ${pad(hour % 24)}:00`;
   $("#time").textContent = label;
   $("#timebar").value = hour;
+  $("#timebar").style.setProperty("--elapsed", (hour - from) * 100 / (to - from) + "%");
+  if (page === "overview") {
+    $("#prev-hour").disabled = hour <= from;
+    $("#next-hour").disabled = hour >= to;
+  }
   $("#timebar").setAttribute("aria-valuetext", label);
   if (page === "overview") return updateMap();
   $(".cursor").style.left = 100 * (hour - from) / (to - from) + "%";
