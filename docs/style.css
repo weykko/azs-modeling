@@ -1,6 +1,6 @@
 /* Семантические цвета и шрифт из apple-style.css с поправкой на фон схемы. */
 :root {
-  color-scheme: light dark;
+  color-scheme: only light;
   --bg-cell: #ffffff;
   --bg-grouped: #f5f5f7;
   --label: #1d1d1f;
@@ -19,23 +19,22 @@
   --panel: clamp(20rem, 26vw, 24rem);
   --gutter: clamp(1.6rem, 4vw, 4.75rem);
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg-cell: #1c1c1e;
-    --bg-grouped: #0d0d0f;
-    --label: #f9f9fc;
-    --label-2: #bfc2cb;
-    --placeholder: #bfc2cb;
-    --fill-2: #303237;
-    --accent: #379bff;
-    --accent-text: #7cbaff;
-    --accent-fill: #0764c8;
-    --separator: #3d4046;
-    --selected: #1b3655;
-    --sky: #192b42;
-    --blue: #509bff;
-    --aqua: #54d7c9;
-  }
+:root[data-theme="dark"] {
+  color-scheme: only dark;
+  --bg-cell: #1c1c1e;
+  --bg-grouped: #0d0d0f;
+  --label: #f9f9fc;
+  --label-2: #bfc2cb;
+  --placeholder: #bfc2cb;
+  --fill-2: #303237;
+  --accent: #379bff;
+  --accent-text: #7cbaff;
+  --accent-fill: #0764c8;
+  --separator: #3d4046;
+  --selected: #1b3655;
+  --sky: #192b42;
+  --blue: #509bff;
+  --aqua: #54d7c9;
 }
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -248,6 +247,20 @@ body:not([data-page=overview]) #content > section,
 }
 #body p { line-height: 1.55; color: var(--label); }
 #setup { margin-top: 1rem; }
+#appearance { margin: 1.15rem 0 0; padding: 0; border: 0; min-width: 0; }
+#appearance legend { font-weight: 600; font-size: 1.06rem; padding: 0 0 .55rem; }
+#appearance > div {
+  display: grid; grid-template-columns: repeat(3, 1fr); background: var(--fill-2);
+  border-radius: 2rem; padding: .2rem;
+}
+#appearance label { position: relative; min-width: 0; cursor: pointer; }
+#appearance input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+#appearance span {
+  display: grid; place-items: center; border-radius: 2rem; min-height: 44px;
+  font-size: clamp(.78rem, 3.45vw, .94rem); font-weight: 500;
+}
+#appearance input:checked + span { background: var(--bg-cell); box-shadow: 0 1px 4px #0002; font-weight: 600; }
+#appearance input:focus-visible + span { outline: 3px solid var(--accent); }
 #setup label { display: flex; justify-content: space-between; align-items: center; gap: .6rem;
   font-size: .96rem; padding-block: .6rem; border-bottom: 1px solid var(--separator); }
 #setup input { width: 9rem; text-align: right; }
@@ -287,7 +300,7 @@ body:not([data-page=overview]) #content > section,
   .lineplot .axis { font-size: .75rem; }
   dialog { padding: 1.15rem; }
   #body td, #body th { padding-inline: .38rem; font-size: .83rem; }
-  #setup label:first-child { flex-wrap: wrap; }
+  #setup label:first-of-type { flex-wrap: wrap; }
   #setup select { max-width: 100%; }
   #setup input { width: 7.8rem; }
 }

@@ -85,6 +85,7 @@ $("#options").onclick = () => {
   stop();
   fillForm(data.config);
   $("#settings").showModal();
+  $("#settings").scrollTop = 0;
 };
 $("#settings").onclose = () => controller?.abort();
 $("#defaults").onclick = () => fillForm(window.AZS.config);

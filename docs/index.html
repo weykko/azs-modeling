@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>Сеть АЗС — результаты моделирования</title>
   <link rel="icon" href="icon.svg">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="style.css">
   <script src="mode.js" defer></script>
   <script src="data.js" defer></script>
@@ -64,9 +65,18 @@
     <div id="report"></div>
   </dialog>
   <dialog id="settings" aria-labelledby="configTitle">
-    <div class="top"><h2 id="configTitle">Параметры модели</h2>
+    <div class="top"><h2 id="configTitle">Параметры</h2>
       <button data-close data-icon="close" class="round" aria-label="Закрыть"></button></div>
+    <fieldset id="appearance">
+      <legend>Тема сайта</legend>
+      <div>
+        <label><input type="radio" name="appearance" value="system" checked><span>Системная</span></label>
+        <label><input type="radio" name="appearance" value="light"><span>Светлая</span></label>
+        <label><input type="radio" name="appearance" value="dark"><span>Тёмная</span></label>
+      </div>
+    </fieldset>
     <form id="setup">
+      <h3>Модель</h3>
       <label>Ёмкости резервуаров
         <select name="capacity">
           <option value="detailed">По маркам топлива</option>

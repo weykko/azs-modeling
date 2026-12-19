@@ -8,13 +8,11 @@
   --rim: rgba(255,255,255,.95);
   --depth: 0 2px 5px #1118270c, 0 9px 32px #28344e14, 0 0 0 1px #1928410a;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --float: rgba(36,36,39,.93);
-    --rim: rgba(255,255,255,.12);
-    --alert: #ff9f5a;
-    --depth: 0 6px 24px #0003;
-  }
+:root[data-theme="dark"] {
+  --float: rgba(36,36,39,.93);
+  --rim: rgba(255,255,255,.12);
+  --alert: #ff9f5a;
+  --depth: 0 6px 24px #0003;
 }
 .toolbar, .identity, .actions, .time-controls, .map-key, .map-key span, .reserve {
   display: flex; align-items: center;
