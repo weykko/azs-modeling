@@ -43,6 +43,7 @@ setup.onsubmit = async event => {
   for (const key of Object.keys(config)) if (key !== "capacity") config[key] = +config[key];
   if (window.LOCAL_MODEL) {
     controller = new AbortController();
+    setup.setAttribute("aria-busy", "true");
     $("#status").textContent = "SimPy рассчитывает обе стратегии…";
     const fields = [...setup.elements];
     fields.forEach(field => field.disabled = true);
@@ -65,6 +66,7 @@ setup.onsubmit = async event => {
         "Не удалось выполнить расчёт. Проверьте параметры и запущен ли локальный сервер.";
       return;
     } finally {
+      setup.removeAttribute("aria-busy");
       controller = null;
       fields.forEach(field => field.disabled = false);
     }

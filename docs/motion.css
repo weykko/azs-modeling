@@ -1,0 +1,104 @@
+/* Состояния без поддержки анимации остаются в базовых стилях. */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --ease-out: cubic-bezier(.22, .8, .22, 1);
+    --spring: cubic-bezier(.26, 1.24, .44, 1);
+  }
+
+  /* Общая подложка перемещается между вариантами снабжения. */
+  .segmented { position: relative; isolation: isolate; }
+  .segmented button { flex: 1 1 0; }
+  .segmented button[aria-pressed=true] { background: none; box-shadow: none; }
+  .segmented::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: .2rem auto .2rem .2rem;
+    width: calc(50% - .2rem);
+    border-radius: .67rem;
+    background: var(--bg-cell);
+    box-shadow: 0 1px 4px #0002;
+    transition: transform .31s var(--spring);
+  }
+  .segmented:has(button:last-child[aria-pressed=true])::before { transform: translateX(100%); }
+
+  nav a:active .icon, #play:active .icon { scale: .85; }
+  nav .icon, #play .icon { transition: scale .22s var(--spring); }
+  .site-title a .icon, .score a .icon { transition: translate .25s var(--ease-out); }
+  @media (hover: hover) {
+    .site-title a:hover .icon, .score a:hover .icon { translate: 3px 0; }
+  }
+  @media (min-width: 56.251rem) {
+    nav { position: relative; isolation: isolate; grid-auto-rows: 1fr; }
+    nav a[aria-current] { background: transparent; }
+    nav::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0 0 auto;
+      height: calc((100% - 1.05rem) / 4);
+      background: var(--selected);
+      border-radius: .8rem;
+      transform: translateY(calc(var(--tab-index, 0) * (100% + .35rem)));
+      transition: transform .32s var(--ease-out);
+    }
+  }
+
+  /* Масштабируем вместе с предупреждением относительно точки привязки метки. */
+  .city .marker { transform-origin: 0 0; }
+  .marker span { transition: transform .25s var(--spring), box-shadow .24s var(--ease-out); }
+  .marker:active span { scale: .91; }
+  .tank-list .track div { transition: width .15s ease-out, background-color .15s; }
+  .cursor { transition: left .14s linear; }
+  #timebar:active { cursor: grabbing; }
+  .lineplot:has(+ .controls #timebar:active) .cursor { transition: none; }
+  .stack { transform-origin: center bottom; transition: opacity .2s; }
+  @media (max-width: 35rem) {
+    .stack { transform-origin: left center; }
+  }
+  details[open] > :not(summary) { animation: expand-row .25s var(--ease-out); }
+
+  /* display и overlay позволяют диалогу закончить закрытие в верхнем слое. */
+  dialog {
+    --rest: translateY(10px) scale(.97);
+    opacity: 0;
+    transform: var(--rest);
+    transition: opacity .18s, transform .2s var(--ease-out),
+      display .2s allow-discrete, overlay .2s allow-discrete;
+  }
+  dialog[open] {
+    opacity: 1;
+    transform: none;
+    transition-duration: .22s, .34s, .34s, .34s;
+  }
+  dialog::backdrop {
+    opacity: 0;
+    transition: opacity .2s, display .2s allow-discrete, overlay .2s allow-discrete;
+  }
+  dialog[open]::backdrop { opacity: 1; }
+  @starting-style {
+    dialog[open] { opacity: 0; transform: var(--rest); }
+    dialog[open]::backdrop { opacity: 0; }
+  }
+  @media (max-width: 35rem) {
+    dialog { --rest: translateY(28px); }
+  }
+
+  #setup[aria-busy=true] #status::before {
+    content: "";
+    display: inline-block;
+    width: .9rem;
+    height: .9rem;
+    margin-right: .55rem;
+    vertical-align: -.15rem;
+    border: 2px solid var(--separator);
+    border-top-color: var(--accent-text);
+    border-radius: 50%;
+    animation: running .85s linear infinite;
+  }
+}
+@keyframes running { to { transform: rotate(1turn); } }
+@keyframes expand-row {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: none; }
+}

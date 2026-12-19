@@ -1,6 +1,7 @@
 "use strict";
 
 function render() {
+  const before = motion.snapshot();
   stop();
   $("#title").textContent = pages[page];
   document.title = pages[page] + " — Сеть АЗС";
@@ -25,11 +26,15 @@ function render() {
   if (page === "stations" || page === "overview") {
     updateTime();
     $("#timebar").oninput = event => {
+      motion.cancel();
       stop();
       hour = +event.target.value;
       updateTime();
     };
-    $("#play").onclick = play;
+    $("#play").onclick = () => {
+      motion.cancel();
+      play();
+    };
     if (page === "stations") $("#station").onchange = event => {
       stationId = +event.target.value;
       render();
@@ -40,6 +45,7 @@ function render() {
     journal();
     $("#destination").onchange = () => journal();
   }
+  motion.present(before);
 }
 
 function selectDay(next) {
@@ -75,6 +81,7 @@ $("#export").onclick = () => {
   $("#json").onclick = () => download(JSON.stringify(data), "json", "application/json");
 };
 $$("[data-mode]").forEach(b => b.onclick = () => {
+  if (mode === b.dataset.mode) return;
   mode = b.dataset.mode;
   render();
 });
@@ -83,11 +90,15 @@ $("#content").onclick = event => {
   if (!b) return;
   const d = b.dataset;
   if (d.pin) {
+    if (stationId === +d.pin) return;
+    const before = motion.snapshot();
     stationId = +d.pin;
     inspectStation();
     updateMap();
+    motion.selectStation(before, b);
   }
   if (d.fuel !== undefined) {
+    if (fuel === +d.fuel) return;
     fuel = +d.fuel;
     render();
     $(`[data-fuel="${fuel}"]`).focus({preventScroll: true});
